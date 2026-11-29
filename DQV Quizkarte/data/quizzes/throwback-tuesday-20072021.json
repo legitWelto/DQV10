@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-20072021",
+  "date": "2021-07-20",
+  "title": "Throwback Tuesday - 20.07.2021",
+  "intro": "Im Dezember 2016 ging es im Spezial-Cup wissenschaftlich zur Sache. Arne Mentzendorff schrieb das entsprechende Set, bei dem im Schnitt knapp ein Drittel der 60 Punkte erreicht wurde. Im heutigen Archivausschnitt habt ihr immerhin noch die Chance auf 10 Richtige:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2021/07/throwback-tuesday-20072021",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-20072021-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Die Teilbarkeit durch welche Zahl kann man im Dezimalsystem mithilfe der „alternierenden Quersumme“ feststellen?",
+      "answer": "11"
+    },
+    {
+      "number": 2,
+      "question": "Bei einem magischen Quadrat mit 3x3 Feldern soll man die Zahlen von 1 bis 9 bekanntlich so eintragen, dass sich in jeder Zeile, Spalte und Diagonale die Summe 15 ergibt. Welche Summe müsste sich jeweils bei einem magischen Quadrat mit 4x4 Feldern ergeben, bei dem die Zahlen 1 bis 16 eingetragen werden?",
+      "answer": "34 (= ¼*(1+2+...+16)"
+    },
+    {
+      "number": 3,
+      "question": "Die Größe welcher Naturkonstante konnte mit dem Millikan’schen Öltröpfchenversuch präzise bestimmt werden?",
+      "answer": "Elementarladung"
+    },
+    {
+      "number": 4,
+      "question": "Wie nennt man Legierungen von Quecksilber mit anderen Metallen?",
+      "answer": "Amalgame"
+    },
+    {
+      "number": 5,
+      "question": "Der Engländer Robert Hooke war im 17. Jahrhundert einer der ersten, der Forschungen mit dem Mikroskop betrieb. Welchen Begriff führte er auf Grund dessen in die Biologie ein, dass er sich bei seinen Beobachtungen an den Grundriss eines Klosters erinnert fühlte?",
+      "answer": "Zelle"
+    },
+    {
+      "number": 6,
+      "question": "Welcher französische Biologe (1744-1829) lehrte, dass Organismen Eigenschaften vererben können, die sie während ihres Lebens erworben haben? Er gilt damit als früher Evolutionstheoretiker, auch wenn sich seine Ansicht gegen die Darwins nicht durchsetzen konnte.",
+      "answer": "Jean-Baptiste de Lamarck"
+    },
+    {
+      "number": 7,
+      "question": "Wie nennt man die auf die Amerikaner John B. Watson und Burrhus F. Skinner zurückgehende Richtung der Psychologie, die nur die von einem außenstehenden Beobachter feststellbaren Verhaltensweisen berücksichtigt und auf Begriffe wie Selbstwahrnehmung und Empfindung verzichtet?",
+      "answer": "Behaviorismus"
+    },
+    {
+      "number": 8,
+      "question": "Welcher im August 2016 verstorbene Pädagoge führte die „didaktische Analyse“ ein, mit der die Bedeutung eines Unterrichtsgegenstandes für die Schüler mithilfe von fünf Leitfragen untersucht werden soll?",
+      "answer": "Wolfgang Klafki"
+    },
+    {
+      "number": 9,
+      "question": "In welcher bayrischen Stadt findet seit 1951 jährlich eine Tagung von Nobelpreisträgern der naturwissenschaftlichen Disziplinen statt?",
+      "answer": "Lindau (Bodensee)"
+    },
+    {
+      "number": 10,
+      "question": "Von wem stammt der Ausspruch: „Phantasie ist wichtiger als Wissen. Wissen ist begrenzt, Phantasie aber umfasst die ganze Welt“?",
+      "answer": "Albert Einstein"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-09022023",
+  "date": "2023-02-09",
+  "title": "10 am Donnerstag - 09.02.2023",
+  "intro": "Ihr habt es ja bestimmt kommen sehen - ohne großen Hintergedanken fiel während des Finales der DQV-Online-Liga am vergangenen Samstag das Wort \"Nuss\" und schon jagte ein kreativer Quiz-Gedanke den nächsten. Guido Marquardt war am schnellsten und hat seine nussigen zehn Fragen auf die Pole-Position stellen können:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2023/02/10-am-donnerstag-09022023",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-09022023-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welcher frühere US-Präsident, geboren in Georgia, war (unter anderem) Erdnussfarmer?",
+      "answer": "James Earl „Jimmy“ Carter Jr."
+    },
+    {
+      "number": 2,
+      "question": "Welches Unternehmen ist benannt nach dem ostfriesisch-plattdeutschen Begriff für „Erdnuss“? Es wurde in Emden gegründet, hat seinen Firmensitz aber inzwischen in Schwerte, nachdem es von der Felix GmbH & Co. KG übernommen wurde.",
+      "answer": "ültje GmbH"
+    },
+    {
+      "number": 3,
+      "question": "Das Felix-Nussbaum-Haus ist ein Museum in Osnabrück, das 1998 nach Plänen welches mittlerweile weltberühmten Architekten errichtet wurde?",
+      "answer": "Daniel Libeskind"
+    },
+    {
+      "number": 4,
+      "question": "Das Universum in der Nussschale / The Universe in a Nutshell ist eines der bekanntesten populärwissenschaftlichen Werke von Stephen Hawking. „In a nutshell“ bedeutet im Englischen so viel wie „kurz zusammengefasst“. Schon im Lateinischen heißt es „in nuce“. Welches Werk eines berühmten Dichters aber inspirierte wohl Hawking zu seinem „Universe in a Nutshell“-Titel? In dem gesuchten Werk heißt es: „O God, I could be bounded in a nutshell and count myself a king of infinite space – were it not that I have bad dreams.“",
+      "answer": "Hamlet / The Tragicall Historie of Hamlet, Prince of Denmarke"
+    },
+    {
+      "number": 5,
+      "question": "Der Tanz der Zuckerfee ist eines der bekanntesten Stücke aus Tschaikowskis Ballett Der Nussknacker . Welches ungewöhnliche Instrument, das wie ein Tasteninstrument gespielt wird, seine Töne jedoch wie ein Schlaginstrument produziert, kommt in diesem Stück zum Einsatz?",
+      "answer": "Celesta"
+    },
+    {
+      "number": 6,
+      "question": "Der Weihnachtsklassiker Drei Haselnüsse für Aschenbrödel von 1973 ist eine CSSR/DDR-Koproduktion. Welcher vielbeschäftigte Charakterdarsteller, der z. B. auch Nazis wie Hermann Göring (in Mephisto ) und Julius Streicher (in Comedian Harmonists ) verkörperte, spielt darin den König? Er verstarb 2018.",
+      "answer": "Rolf Hoppe"
+    },
+    {
+      "number": 7,
+      "question": "Dass Erdnüsse auf Englisch „Peanuts“ heißen, ist vermutlich den meisten bekannt. In Großbritannien allerdings werden Erdnüsse in bestimmten Fällen als „Monkey Nuts“, also wörtlich „Affennüsse“ bezeichnet. Was genau unterscheidet denn Peanuts und Monkey Nuts?",
+      "answer": "Während „Peanuts“ für geschälte Erdnüsse genutzt wird, sind „Monkey Nuts“ Erdnüsse IN DER SCHALE (oder sinngemäß)"
+    },
+    {
+      "number": 8,
+      "question": "Was stellen die Figuren dar, mit denen man sich bei den Spielen Nuss voraus! (Ravensburger) und Schnapp die Nuss! (Schmidt Spiele) über das Spielbrett bewegt?",
+      "answer": "Eichhörnchen"
+    },
+    {
+      "number": 9,
+      "question": "Manche mögen im Kopf haben, dass Erdnüsse keine Nüsse seien. Sie werden oft zu den Hülsenfrüchten gezählt; da sie geschlossen bleiben, zählen sie botanisch wohl dennoch zu den Nussfrüchten. Keine Nüsse sind hingegen diese hartschaligen Samen einer Kapselfrucht, die fast immer aus Brasilien, Bolivien oder Peru kommen und in der EU mittlerweile aufgrund eines hohen Schimmelpilzrisikos streng importbeschränkt sind. Welche „Nüsse“, nach denen auch der Effekt benannt ist, dass sich in Mischungen wie z. B. Müsli die größten Exemplare immer oben finden, sind gesucht?",
+      "answer": "Paranüsse"
+    },
+    {
+      "number": 10,
+      "question": "Christiane Nüsslein-Volhard erhielt 1995 den Medizin-Nobelpreis für ihre Forschungen über die genetische Kontrolle der frühen Embryonalentwicklung. Eier von Exemplaren welcher Tierfamilie nutzte sie dabei zur Identifizierung und Systematisierung von Genen und somit auch als Basis für ihre Gradiententheorie? Ausnahmsweise dürfte die aus dem Altgriechischen stammende Bezeichnung sogar bekannter sein als die deutsche.",
+      "answer": "(Schwarzbäuchige) Taufliege / Drosophila (melanogaster)"
+    }
+  ],
+  "schemaVersion": 1
+}

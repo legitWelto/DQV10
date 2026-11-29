@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-16052023",
+  "date": "2023-05-16",
+  "title": "Throwback Tuesday - 16.05.2023",
+  "intro": "Der Dezember eines jeden Jahres steht bei uns quiztechnisch (zumindest, was den Spezialcup betrifft) im Zeichen der Wissenschaft. Letztes Jahr, also vor noch gar nicht allzu langer Zeit, zeichneten Stefanie Schebella und Jörg Schenk für dieses monothematische Quizset verantwortlich, aus dem ihr heute zehn Fragen nachspielen könnt:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2023/05/throwback-tuesday-16052023",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-16052023-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welche zwei ganzzahligen Lösungen hat die Gleichung x 2 -10x+21=0 ? (halbe Punkte)",
+      "answer": "3 und 7 (halbe Punkte)"
+    },
+    {
+      "number": 2,
+      "question": "Die Astronomische Einheit (AE) gibt die mittlere Entfernung zwischen welchen beiden Objekten an?",
+      "answer": "Erde, Sonne (keine halben Punkte)"
+    },
+    {
+      "number": 3,
+      "question": "Durch den Klimawandel wieder im Fokus, da hier viel CO2 gebunden ist: Wie heißt in den Geowissenschaften ein Untergrund, dessen Temperatur für mindestens zwei Jahre ununterbrochen unter 0 °C liegt?",
+      "answer": "PERMAFROSTboden"
+    },
+    {
+      "number": 4,
+      "question": "Auguste Comté begründete Mitte des 19.Jahrhunderts welche Wissenschaft, die die Voraussetzungen, Abläufe und Folgen des Zusammenlebens von Menschen untersucht?",
+      "answer": "Soziologie"
+    },
+    {
+      "number": 5,
+      "question": "Welche nach einem österreichischen Kinderarzt benannte Form des Autismus ist nach ICD-11 keine anerkannte Diagnose mehr? Im Gegensatz zum Kanner-Syndrom geht diese nicht mit einer kognitiven Entwicklungsverzögerung einher.",
+      "answer": "ASPERGER-Syndrom / ASPERGER-Autismus"
+    },
+    {
+      "number": 6,
+      "question": "Bei der isothermen Zustandsänderung ist es die Temperatur, bei der isobaren der Druck. Welche Größe ist bei der adiabatischen Zustandsänderung konstant?",
+      "answer": "WÄRME / WÄRMEmenge, -umsatz, -energie (\"Enthalpie\" gilt nicht)"
+    },
+    {
+      "number": 7,
+      "question": "In welcher Stadt in Bayern treffen sich seit 1951 Nobelpreisträger jährlich mit ausgewählten Nachwuchswissenschaftler:innen?",
+      "answer": "LINDAU am Bodensee"
+    },
+    {
+      "number": 8,
+      "question": "Welches X muss hier eingesetzt werden? Die ausgestorbene Gattung X lebte vor ca. 4,2 bis 2 Mio. Jahren und wird neben dem Homo und dem Paranthropus den Homini zugeordnet. Das 1974 in Äthiopien gefundene Fossil Lucy wurde als Vertreter des X afarensis klassifiziert.",
+      "answer": "Australopithecus"
+    },
+    {
+      "number": 9,
+      "question": "Die Chandrasekar-Grenze legt die obere Masse für einen bestimmten Sterntyp auf ca. 1,46 Sonnenmassen fest. Um welchen Sterntyp handelt es sich?",
+      "answer": "Weißer Zwerg"
+    },
+    {
+      "number": 10,
+      "question": "Wie bezeichnet man in der Sprachwissenschaft die kleinste bedeutungstragende sprachliche Einheit? Beispielsweise wäre das L in „Lage“ eine solche Einheit, die den Begriff inhaltlich von „Tage“ abgrenzt. Die Einheit ist nicht zu verwechseln mit einem Morphem, das eine konstante Bedeutung oder grammatikalische Funktion hat.",
+      "answer": "Phonem"
+    }
+  ],
+  "schemaVersion": 1
+}

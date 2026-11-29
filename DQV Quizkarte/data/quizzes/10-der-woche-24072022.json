@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-24072022",
+  "date": "2022-07-24",
+  "title": "10 der Woche - 24.07.2022",
+  "intro": "Heute wird gemendelt - passend zum 200. Geburtstag von Gregor Johann Mendel in der vergangenen Woche nimmt Euch David Haselbach auf eine Studienreise in die Genetik mit:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2022/07/10-der-woche-24072022",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-24072022-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "In welcher tschechischen Stadt, die heute nach Einwohnern die zweitgrößte des Landes ist, befand sich der Klostergarten, in dem Mendel seine wegweisenden Kreuzungs-Experimente durchführte?",
+      "answer": "Brünn / Brno"
+    },
+    {
+      "number": 2,
+      "question": "Die erste Mendelsche Regel besagt, dass bei der Kreuzung zweier reinerbiger Individuen, die sich nur in einem Merkmal unterscheiden, alle Nachkommen der nächsten Generation die gleiche Ausprägung des Merkmals haben. Welchen Namen trägt diese Regel folgerichtig?",
+      "answer": "Uniformitätsregel / Reziprozitätsregel"
+    },
+    {
+      "number": 3,
+      "question": "Ein wichtiges Grundprinzip der Vererbung ist, dass die DNA vor der Zellteilung präzise kopiert wird. Die Enzyme, die diese Ver viel fältigung übernehmen, werden als DNA-XXX bezeichnet. Wofür steht XXX?",
+      "answer": "Polymerasen"
+    },
+    {
+      "number": 4,
+      "question": "Nicht nur der Zellkern besitzt DNA, sondern auch welches weitere menschliches Zellorganell? Es ist wohl aus bakteriellen Vorläufern entstanden und wurde in die Urzelle aufgenommen, wobei es sein Erbgut teilweise behielt.",
+      "answer": "Mitochondrium / Mitochondrion / veraltet: Chondriosom"
+    },
+    {
+      "number": 5,
+      "question": "Eine wichtige Methode der molekularen Genetik stammt vom Nobelpreisträger Kary Banks Mullis. Sie ermöglicht selbst kleinste Mengen von DNA zu vervielfältigen. Wie lautet der Name der mittlerweile überaus bekannten Methode, in deren Bezeichnung auch die Antwort auf Frage drei eine Rolle spielt?",
+      "answer": "Polymerase-Kettenreaktion / polymerase chain reaction / PCR"
+    },
+    {
+      "number": 6,
+      "question": "Dem zentralen Dogma der Molekularbiologie nach entsteht als Genprodukt ein Eiweiß. Dabei wird die Information der DNA erst in RNA überführt und schließlich zum Zusammenbau eines Eiweißes interpretiert. Mit welchen beiden aus dem Lateinischen stammenden linguistisch anmutenden Begriffen werden diese beiden Prozesse bezeichnet?",
+      "answer": "Transkription und Translation"
+    },
+    {
+      "number": 7,
+      "question": "Nobelpreis-Lernkontrolle ;-) - Die präzise Veränderung des Erbguts wird heute durch eine Methode namens CRISPR ermöglicht. Welche beiden Wissenschaftlerinnen entdeckten die molekulare Basis des Prozesses bei der Untersuchung der Virusabwehr von Bakterien und erhielten dafür 2020 den Chemie-Nobelpreis?",
+      "answer": "Jennifer Anne Doudna Cate und Emmanuelle Marie Charpentier"
+    },
+    {
+      "number": 8,
+      "question": "Ein erster Durchbruch der Methode wurde bei einer Krankheit erzielt, die zur Veränderung der Form der roten Blutkörperchen führt. In ihrer mischerbigen Form sorgt diese Krankheit für eine Immunität gegen Malaria, was wohl erklärt, warum sie trotz des schweren Verlaufs der reinerbigen Form noch weit verbreitet ist. Welche Krankheit ist gesucht?",
+      "answer": "Sichelzellkrankheit / Sichelzell(en)anämie / Drepanozytose"
+    },
+    {
+      "number": 9,
+      "question": "Ein wichtiges Prinzip der Vererbung ist, dass die 2m lange DNA einer jeden Zelle in einen nur wenige Mikrometer großen Zellkern passen muss. Dazu wird die DNA unter anderem um einen Proteinkomplex gewickelt und bildet damit das sognannte Chromatin. Wie heißt der Proteinkomplex?",
+      "answer": "Histon"
+    },
+    {
+      "number": 10,
+      "question": "Und am Ende zurück zu Mendel: Außerhalb der Erbse machte er auch Versuche mit dem Habichtskraut, das genauso wie z.B. die Sonnenblume und der Löwenzahn zu welcher Pflanzenfamilie gehört?",
+      "answer": "Korbblütler / Asteraceae / Compositae / auch: Körbchenblütler / Korbblütengewächse / Asterngewächse / Köpfchenblütler"
+    }
+  ],
+  "schemaVersion": 1
+}

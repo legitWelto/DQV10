@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-23022020",
+  "date": "2020-02-23",
+  "title": "10 der Woche - 23.02.2020",
+  "intro": "",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2020/02/10-der-woche-23022020",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-23022020-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "2020 gibt es mal wieder einen Schalttag. Aber wieso gerade am 29. Februar, also mitten im Jahr und nicht am Jahresende? Wäre es nicht logischer alle vier Jahre einen 32. Dezember einzuführen? Warum wird der Schalttag genau am 29. Februar eingefügt?",
+      "answer": "Der Februar war im Julianischen Kalender noch der letzte Monat eines Jahres. Dies kann man an der Bezeichnung der Monate September - Dezember erkennen (lat. septem, octo, novem und decem entspricht den Zahlworten sieben, acht, neun und zehn). Damit wäre der Januar der elfte Monat des Jahres und der 29. Februar der letzte Tag des Jahres gewesen."
+    },
+    {
+      "number": 2,
+      "question": "Alle vier Jahre gibt es ein Schaltjahr bzw. einen Schalttag? Naja, fast! Es gibt eine Ausnahme von der Regel - einer bestimmten Regel folgend fällt auch mal ein Schalttag weg und es folgt auch nach drei Normaljahren der 01. März auf den 28. Februar. In welchen Jahren ist dies der Fall?",
+      "answer": "Die genaue Erdumlaufzeit um die Sonne beträgt nicht 365,25 Tage, sondern 365 Tage, fünf Stunden, 48 Minuten und 46 Sekunden. Daher gibt es Jahre, die aus der Schaltjahresreihe fallen: Keine Schaltjahre sind Jahre, die auf -00 enden (z.B. 1900 und 2100). Eine Ausnahme von dieser Ausnahme gibt es in Jahren, die auf -00 enden UND restlos dürch 400 teilbar sind. Daher gab es z.B. im Jahr 2000 den Schalttag am 29. Februar."
+    },
+    {
+      "number": 3,
+      "question": "​3. Wenn man sich nicht immer daran erinnern kann oder will, wann nun ein Schaltjahr ist, kann man sich aktuell (bis auf die Ausnahmejahre in 2.) an zwei sportlichen Großereignissen orientieren. Welche beiden festen Größen im TV-Kalender sind gemeint? In diesem Jahrtausend fiel z.B. die Austragung des einen Ereignisses in Griechenland und der Sieg beim anderen durch das griechische Team im gleichen Jahr zusammen.",
+      "answer": "Olympische Sommerspiele und Fußballeuropameisterschaft der Herren"
+    },
+    {
+      "number": 4,
+      "question": "Die Entwickler einer besonders in Büros verbreiteten Software hatten wohl anfangs auch keine Ahnung von der in Frage 2 thematisierten Ausnahme von der Regel und legten in der ersten Version ihres Programms ein Jahr als Schaltjahr fest, das in Wirklichkeit gar keins war. Sie mussten diesen Fehler später korrigieren und einen anderen Datumswert als Bezug nehmen. Wie heißt das gesuchte Programm, mit dem man bei fundierten Kenntnissen fast alles mit großen Datenmengen machen kann?",
+      "answer": "Microsoft Excel"
+    },
+    {
+      "number": 5,
+      "question": "Mit Hilfe dieses Programms und einer geeigneten Formel kann man auch berechnen, wie viele Tage zwischen dem 29. Februar 2020 und dem letzten Schalttag vergangen sind. Es kann aber auch ohne diese Formelhilfe gelingen, wenn man die Grundrechenarten benutzt. Wie viele Tage nach einem Schalttag folgt denn der nächste?",
+      "answer": "1461 Tage (4 ganze \"normale\" Jahre = 4 * 365 Tage = 1460 Tage zzgl. ein weiterer Tag)"
+    },
+    {
+      "number": 6,
+      "question": "Menschen, die am 29. Februar geboren sind, sind selten. Und noch seltener sind Prominente, die an einem Schalttag geboren wurden. Eine Prominente ist die 1988 in Marburg geborene Gewinnerin der ersten Staffel von Germany`s Next Topmodel, die heute vor allem als Moderatorin arbeitet. Wie lautet ihr Name?",
+      "answer": "Lena Johanna Gercke"
+    },
+    {
+      "number": 7,
+      "question": "Genauso selten sind Menschen, die an einem 29. Februar gestorben sind. 2012 musste die Welt von David Thomas „Davy“ Jones Abschied nehmen. Der 1945 geborene britische Schauspieler, Perkussionist und Sänger wurde als Mitglied welcher US-amerikanischen Pop-Rock-Band bekannt, deren einziger Nr.-1-Hit in Deutschland 1966 I'm a Believer war?",
+      "answer": "The Monkees"
+    },
+    {
+      "number": 8,
+      "question": "1940 fand die 12. Oscar-Verleihung an einem Schalttag statt. Mit 13 Nominierungen und acht Prämierungen (davon zwei Ehren- Oscars) war der Film Vom Winde verweht der große Gewinner des Abends, wobei mit Sydney Howard erstmals ein Drehbuchautor posthum mit dem Oscar ausgezeichnet wurde. Ein weiteres Novum stellte der Preis von Hattie McDaniel als beste Nebendarstellerin dar. Welche Premiere wurde mit ihrer Auszeichnung begangen?",
+      "answer": "sie wurde als erste afroamerikanische Schauspielerin mit einem Oscar ausgezeichnet"
+    },
+    {
+      "number": 9,
+      "question": "Der 29. Februar ist eine Ausnahme von der Regel, aber kein Einzelfall. Einen absoluten Einzelfall der Geschichte stellt aber der 30. Februar 1712 dar, als ein europäisches Land in Folge umständlicher Regelungen und politischer Verwicklungen nicht einen sondern gleich zwei Schalttage beim schrittweisen Übergang vom julianischen zum gregorianischen Kalender einführte. Wie heißt dieses Land, dessen derzeitiges Staatsoberhaupt in direkter Linie von einen französischen Marschall abstammt?",
+      "answer": "Schweden (vgl. hierzu https://de.wikipedia.org/wiki/30._Februar )"
+    },
+    {
+      "number": 10,
+      "question": "Ein weiteres \"Kuriosum\" im Kalender ist Der 35. Mai . Welcher 1899 in Dresden geborene Schriftsteller setzte diesem Tag ein literarisches Denkmal?",
+      "answer": "Emil Erich Kästner"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,82 @@
+# DQV „10 der Woche“ als Quizkarten
+
+Eine kleine P5.js-Oberfläche mit statischem JSON-Archiv. Ein kleines Manifest stellt die Menüs Jahr → Monat → Quiz bereit. Die Fragen eines Sets werden erst geladen, wenn das Quiz ausgewählt wird. Die Antworten erscheinen nach dem Umdrehen der aktuellen Karte; danach wird sie als richtig oder falsch gewertet. Für richtige Antworten gibt es einen Punkt.
+
+## Starten
+
+Im Projektordner einen lokalen Webserver starten:
+
+```sh
+python -m http.server 8000
+```
+
+Dann `http://localhost:8000` im Browser öffnen. `data/manifest.json` enthält nur die Menü-Metadaten. Die Fragen liegen einzeln unter `data/quizzes/` und werden bei Auswahl eines Quiz geladen. Die Seite fragt das DQV-Archiv nicht live ab. P5.js wird über jsDelivr eingebunden.
+
+Der Spielfortschritt wird lokal im Browser gespeichert. Das Menü markiert abgeschlossene Quiz-Sets grün. Die Gesamtpunkte summieren den jeweils besten Punktestand pro Quiz; der Durchschnitt zeigt die mittlere Prozentquote der besten Ergebnisse. Der Speicher bleibt auf diesem Browser und Gerät.
+
+## GitHub Pages und Jimdo
+
+Der Workflow `.github/workflows/deploy-pages.yml` veröffentlicht den Ordner `DQV Quizkarte` bei jedem Push auf `main`. Im GitHub-Repository muss unter **Settings → Pages → Build and deployment** einmal **GitHub Actions** als Quelle ausgewählt werden. Die Seite wird danach unter `https://legitwelto.github.io/DQV10/` erreichbar sein.
+
+Jimdo kann die veröffentlichte Seite über ein Widget/HTML-Element einbetten:
+
+```html
+<iframe
+  src="https://legitwelto.github.io/DQV10/"
+  title="DQV Quizkarten"
+  loading="lazy"
+  style="display:block;width:100%;height:900px;border:0"
+></iframe>
+```
+
+## Archiv neu einlesen
+
+Der Importer verwendet nur die Python-Standardbibliothek. Standardmäßig sucht er nach bis zu 20 neuen Quiz-Sets und übernimmt bereits vorhandene Sets unverändert:
+
+```sh
+python tools/parse_dqv.py
+```
+
+Für das gesamte verlinkte Archiv. Bereits importierte Sets werden auch hier übersprungen:
+
+```sh
+python tools/parse_dqv.py --all
+```
+
+Vorhandene Sets erneut einlesen und aktualisieren:
+
+```sh
+python tools/parse_dqv.py --all --refresh-existing
+```
+
+Für einen bereits erzeugten Export versucht der Reparaturlauf, Sets mit weniger als zehn Frage-Antwort-Paaren erneut zu parsen:
+
+```sh
+python tools/parse_dqv.py --repair-incomplete
+```
+
+Der Import erzeugt `data/manifest.json` und eine JSON-Datei pro Quiz unter `data/quizzes/`. Zum Begrenzen der neu importierten Sets kann `--limit 50` verwendet werden; mit `--output pfad/manifest.json` lässt sich ein anderes Manifest-Ziel wählen. Eine Quiz-Datei enthält Titel, Datum, Einleitung, Quellenlinks und gepaarte Fragen und Antworten. Wenn die Seitenstruktur einzelne Fragen nicht automatisch zuordnet, meldet das Skript die URL und die erkannte Anzahl, statt unvollständige Paare stillschweigend zu verbergen.
+
+Das mitgelieferte Archiv ist ein statischer Stand vom 26.11.2026 und enthält 1.122 eingelesene Quiz-Sets. Sieben im Monatsarchiv verlinkte Seiten waren beim Import nicht erreichbar. Historische Beiträge mit weniger als zehn erkannten Frage-Antwort-Paaren bleiben mit ihrer tatsächlichen Zahl enthalten; der Parser meldet solche Abweichungen beim Import.
+
+## JSON-Format
+
+```json
+{
+  "schemaVersion": 2,
+  "source": "https://www.quizverein.de/10-der-woche",
+  "generatedAt": "2026-11-26T12:00:00+00:00",
+  "quizzes": [
+    {
+      "id": "beitrag-slug",
+      "date": "2026-11-22",
+      "title": "10 der Woche · 22.11.2026",
+      "questionCount": 10,
+      "sample": false,
+      "file": "quizzes/beitrag-slug.json"
+    }
+  ]
+}
+```
+
+Die referenzierte Datei `data/quizzes/beitrag-slug.json` enthält die Einleitung, Quellenlinks und Fragen dieses Quiz-Sets.

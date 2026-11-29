@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-08022022",
+  "date": "2022-02-08",
+  "title": "Throwback Tuesday - 08.02.2022",
+  "intro": "Eine Wissenschaft für sich? Nun ja, eher eine ordentliche Durchmischung der Disziplinen war es, die Niels Lindner im Dezember 2017 in seinem Spezial-Cup „Wissenschaft“ bot. Da dürfte für fast jede:n was dabei sein – inklusive Wissen, das uns seit ca. zwei Jahren beinahe alltäglich ist.",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2022/02/throwback-tuesday-08022022",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-08022022-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Mit welchem griechischen Philosophen der Antike verbindet man z. B. die Zahlentripel (3, 4, 5), (5, 12, 13) und (8, 15, 17)?",
+      "answer": "Pythagoras von Samos"
+    },
+    {
+      "number": 2,
+      "question": "„Handle nur nach derjenigen Maxime, durch die du zugleich wollen kannst, dass sie ein allgemeines Gesetz werde.“ Welche aus zwei Wörtern bestehende Bezeichnung trägt dieses ethische Prinzip?",
+      "answer": "Kategorischer Imperativ"
+    },
+    {
+      "number": 3,
+      "question": "Mit welchem lateinischen Kunstwort (wörtlich übersetzt: „Luftlösung“) wird ein heterogenes Gemisch aus festen oder flüssigen Schwebeteilchen in einem Gas bezeichnet? Ganz elementare Beispiele sind Nebel oder Rauch.",
+      "answer": "Aerosol"
+    },
+    {
+      "number": 4,
+      "question": "Welchen Namen trägt die vorherrschende Wirtschaftspolitik und -theorie im Europa des 16. bis 18. Jahrhunderts?",
+      "answer": "Merkantilismus"
+    },
+    {
+      "number": 5,
+      "question": "Welcher nach einem großen europäischen Konzern benannte Effekt in der Verhaltensökonomik besagt, dass der Wert eines selbst hergestellten Produkts höher eingeschätzt wird als der eines fertig gekauften Produkts?",
+      "answer": "IKEA-Effekt"
+    },
+    {
+      "number": 6,
+      "question": "Eine Person wird auf eine Krankheit getestet. Wenn die Testperson gesund ist, der Test aber auf Krankheit plädiert, kann man das natürlich als Fehlalarm bezeichnen. Wie wird ein solches Ergebnis eines binären Klassifikators in der Sprache der Statistik genannt?",
+      "answer": "falsch positiv"
+    },
+    {
+      "number": 7,
+      "question": "Welche Pseudowissenschaft beschäftigt sich mit Tieren, für deren Existenz nur schwache oder zweifelhafte Belege existieren?",
+      "answer": "Kryptozoologie / Kryptobiologie"
+    },
+    {
+      "number": 8,
+      "question": "Wie wird das rote Pigment bezeichnet, das aus der trigonalen Modifikation von Quecksilbersulfid besteht?",
+      "answer": "Zinnober / Cinnabarit"
+    },
+    {
+      "number": 9,
+      "question": "Das 1925 gegründete Institut für Leibesübungen, später Deutsche Hochschule für Körperkultur, bestand bis 1990 und beherbergte die erste Professur für Sportwissenschaften in Deutschland. In welcher Stadt befand sich diese Sporthochschule?",
+      "answer": "Leipzig"
+    },
+    {
+      "number": 10,
+      "question": "Gesucht ist ein ein eher kleines Fachgebiet Z innerhalb der Musikwissenschaften. Die bedeutendsten Einrichtungen sind das Insitute of Z Studies in New York und das Institut für Z-forschung in Graz. Das einzige regelmäßige Symposium ist das alle zwei Jahre stattfindende Darmstädter Z- forum. Experten sind u. a. Charles Delaunay, Alfons M. Dauer, Dan Morgenstern und Wolfram Knauer. Für welche Musikrichtung steht Z?",
+      "answer": "Jazz"
+    }
+  ],
+  "schemaVersion": 1
+}

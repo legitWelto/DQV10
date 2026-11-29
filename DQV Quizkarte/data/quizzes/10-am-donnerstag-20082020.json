@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-20082020",
+  "date": "2020-08-20",
+  "title": "10 am Donnerstag - 20.08.2020",
+  "intro": "Heute befasst sich Michael Luig mit einem Thema, das in Deutschland bald der Kategorie \"Geschichte\" angehören wird - mehr dazu in Frage 1:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2020/08/10-am-donnerstag-20082020",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-20082020-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Kernkraftwerke gibt es bislang auch in Deutschland, allerdings sind ihre Tage gezählt. Bis wann müssen alle in Deutschland befindlichen Kernkraftwerke spätestens abgeschaltet werden?",
+      "answer": "31.12.2022 / Ende 2022"
+    },
+    {
+      "number": 2,
+      "question": "Einige Kernkraftwerke wurden zwar geplant und gebaut, gingen aber nie in Betrieb und wurden zum Teil zweckentfremdet. Welchen aus zwei Wörtern bestehenden Beinamen erhielt das Kernkraftwerk in Kalkar am Niederrhein, auf dessen Gelände inzwischen ein Freizeitpark seine Pforten geöffnet hat?",
+      "answer": "\"Schneller Brüter\""
+    },
+    {
+      "number": 3,
+      "question": "Eines unserer Nachbarländer kommt ganz ohne (selbst produzierte) Atomenergie aus, was aber durchaus anders geplant war. In welchem Staat wurde das Kernkraftwerk Zwentendorf fertiggestellt, aber aufgrund einer Volksabstimmung nie in Betrieb genommen?",
+      "answer": "Österreich"
+    },
+    {
+      "number": 4,
+      "question": "In einem Technik-Thriller beschreibt Marc Elsberg die Folgen des Zusammenbruchs des europäischen Stromnetzes, das auch zu GAUs in einigen AKWs führt. Wie lautet der Titel des 2012 erschienenen Romans?",
+      "answer": "Blackout (- Morgen ist es zu spät)"
+    },
+    {
+      "number": 5,
+      "question": "Apropos GAU bzw. Super-GAU - Es gibt für Stör- bzw. Unfällen in kerntechnischen Anlagen eine internationale Bewertungsskala, deren Abkürzung wie ein weiblicher Vorname klingt. Wie lautet sie?",
+      "answer": "INES (International Nuclear and Radiological Event Scale)"
+    },
+    {
+      "number": 6,
+      "question": "Die höchste Stufe dieser Skala ist die 7 (Katastrophe von Tschernobyl, Nuklearkatarstrophe von Fukushima). Die höchste gemeldete Stufe auf deutschem Gebiet war bisher die 3 (jedoch zunächst als Stufe 4 eingeordnet). In der Nähe welcher Stadt in Mecklenburg-Vorpommern fand dieser \"Ernste Störfall\" 1975 statt?",
+      "answer": "Greifswald (KKW Greifswald bzw. KKW Lubmin oder KKW Nord)"
+    },
+    {
+      "number": 7,
+      "question": "Ereignisse nach der oben gefragten Skala werden die an die Internationale Atomenergie-Organisation gemeldet. In welcher europäischen Stadt hat diese ihren Hauptsitz?",
+      "answer": "Wien"
+    },
+    {
+      "number": 8,
+      "question": "Kommen wir noch einmal zurück zum Atomausstieg in Deutschland. Wie viele Kernkraftwerke sind aktuell in Deutschland noch in Betrieb?",
+      "answer": "6 (Grundremmingen C, Grohnde, Brokdorf, Isar/ Ohu 2, Emsland, Neckarwestheim 2)"
+    },
+    {
+      "number": 9,
+      "question": "1985 wurde das erste jemals in Deutschland in Betrieb genommene Kernkraftwerk wieder abgeschaltet und mittlerweile auch zurückgebaut. In welchem Bundesland hatte das Kernkraftwerk Kahl 1962 seinen Betrieb aufgenommen?",
+      "answer": "Bayern"
+    },
+    {
+      "number": 10,
+      "question": "Zum Schluss noch eine ganz harte Nuss: Vom 01.12.1954 bis zum 29.04.2002 war das weltweit erste wirtschaftlich genutzte Kernkraftwerk in Betrieb. Heute ist es ein Museum. In der Nähe welcher \"Wissenschaftsstadt\" befindet es sich?",
+      "answer": "Obninsk (nahe Moskau)"
+    }
+  ],
+  "schemaVersion": 1
+}

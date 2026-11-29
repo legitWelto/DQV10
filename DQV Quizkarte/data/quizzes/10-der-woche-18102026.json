@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-18102026",
+  "date": "2026-10-18",
+  "title": "10 der Woche - 18.10.2026",
+  "intro": "Heute widmen wir uns dem zweifellos wichtigsten Organ (nicht nur) aller Quizzerinnen und Quizzer: Niklas Bayer-Eynck fordert eure grauen Zellen mit zehn Fragen rund um das menschliche Gehirn!",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2026/10/10-der-woche-18102026",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-18102026-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Serotonin, Melatonin, Noradrenalin, Dopamin oder Histamin sind Beispiele für welche Substanzen, die (auch) im Gehirn eine wichtige Rolle bei der Übertragung von Erregung von einer zur anderen Nervenzelle spielen?",
+      "answer": "NEUROTRANSMITTER"
+    },
+    {
+      "number": 2,
+      "question": "Zu diesen Botenstoffen gehört auch GABA, der eine hemmende Funktion hat. Für welches Lebensmittel steht das B in diesem Akronym?",
+      "answer": "BUTTER (Gamma-Aminobuttersäure)"
+    },
+    {
+      "number": 3,
+      "question": "Dura mater, Arachnoidea mater und Pia mater werden auch als die drei Meningen bezeichnet – welcher deutsche Begriff ist hierfür geläufiger?",
+      "answer": "HIRNHAUT / HIRNHÄUTE / HIRN- UND RÜCKENMARKSHAUT / HIRN- UND RÜCKENMARKSHÄUTE"
+    },
+    {
+      "number": 4,
+      "question": "„Oma oben ohne tanzt tropfnass, aber froh, vor Großvater Alberts Haus.“ – Welche Teile des Gehirns kann man sich mit diesem Satz versuchen einzuprägen?",
+      "answer": "HIRNNERVEN (Nervus olfactorius, N. opticus, N. oculomotorius, N. trochlearis, N. trigeminus. N. abducens, N. facialis, N. vestibulocochlearis, N. glossopharyngeus, N. vagus, N. accessorius, N. hypoglossus)"
+    },
+    {
+      "number": 5,
+      "question": "Welche menschliche Fähigkeit wird vor allem im Wernicke- und im Broca-Areal gesteuert?",
+      "answer": "SPRACHE / SPRECHEN"
+    },
+    {
+      "number": 6,
+      "question": "Wie bezeichnet man die Kopplung mehrerer eigentlich physisch getrennter Modalitäten der Wahrnehmung? So gibt es bspw. Menschen, für die jede Zahl oder jeder Buchstabe fest mit einer Farbe und/oder einer räumlichem Position verbunden ist.",
+      "answer": "SYNÄSTHESIE"
+    },
+    {
+      "number": 7,
+      "question": "Welcher Abschnitt des Großhirns befindet sich, von vorne gesehen, hinter dem Frontallappen und seitlich über dem Temporallappen? Hier befinden sich vor allem Areale, die für somatosensorische Funktionen, räumliches Denken oder Rechnen und Lesen zuständig sind.",
+      "answer": "PARIETALLAPPEN / SCHEITELLAPPEN"
+    },
+    {
+      "number": 8,
+      "question": "Eine Meta-Analyse von Forschenden der Universität Wien aus dem Jahr 2013 zeigte eine Zunahme des durchschnittlichen IQs von 30 Punkten zwischen 1909 und 2010 in 31 Ländern. Nach welchem Forscher, dem die Entdeckung dieses Effekts zugeschrieben wird, ist dieser benannt? Der Gesuchte, der 2020 verstarb, war sich zuletzt übrigens sicher, dass die Menschheit nun wieder „dümmer“ wird.",
+      "answer": "James Robert FLYNN"
+    },
+    {
+      "number": 9,
+      "question": "Neben dem Genom, der Gesamtheit aller Gene, und dem Proteom, der Gesamtheit aller Proteine, studiert man auch die Gesamtheit aller Verbindungen innerhalb des Gehirns, die wie genannt wird?",
+      "answer": "KONNEKTOM"
+    },
+    {
+      "number": 10,
+      "question": "Welches aus mehreren Strukturen (bspw. Amygdala, Hippocampus, Fornix und Gyrus cinguli) bestehende System ist vor allem in die Verarbeitung von Emotion und Motivation eingebunden?",
+      "answer": "LIMBISCHES SYSTEM"
+    }
+  ],
+  "schemaVersion": 1
+}

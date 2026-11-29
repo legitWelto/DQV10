@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-14092023",
+  "date": "2023-09-14",
+  "title": "10 am Donnerstag - 14.09.2023",
+  "intro": "Wer hat Lust auf ein wenig Wissenschaft? - Sascha Karasch hat Euch zehn kurze und knackige Fragen zum Experimentieren mitgebracht:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2023/09/10-am-donnerstag-14092023",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-14092023-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Nitrogenium lautet der lateinische Name für welches chemische Element?",
+      "answer": "Stickstoff (N)"
+    },
+    {
+      "number": 2,
+      "question": "Der \"Doppler-Effekt\" ist ein Phänomen, das man im Alltag hauptsächlich in welchem Teilbereich der Physik wahrnehmen kann?",
+      "answer": "Akustik"
+    },
+    {
+      "number": 3,
+      "question": "Welcher Planet unseres Sonnensystems braucht über 243 Erdtage für eine einzige Drehung um seine Achse und hat damit die längste Rotationsdauer?",
+      "answer": "Venus"
+    },
+    {
+      "number": 4,
+      "question": "Welches Erdzeitalter folgte auf das Perm und ging dem Jura voraus, dem wiederum das Kreidezeitalter folgte?",
+      "answer": "Trias"
+    },
+    {
+      "number": 5,
+      "question": "Die gesuchte Bezeichnung tragen klassischerweise neun Elemente im Periodensystem. Zu welchen korrosionsbeständigen Elementen gehören u.a. Osmium, Palladium und Ruthenium?",
+      "answer": "Edelmetalle"
+    },
+    {
+      "number": 6,
+      "question": "Die ersten Hinweise auf das Element Helium wurden 1868 während welches Naturereignisses gefunden?",
+      "answer": "(totale) Sonnenfinsternis"
+    },
+    {
+      "number": 7,
+      "question": "Welcher nach dem Vornamen einer US-amerikanischen Frauenrechtlerin benannte Effekt beschreibt die gezielte Verdrängung und Leugnung des Beitrags von Frauen in der Wissenschaft?",
+      "answer": "Matilda-Effekt"
+    },
+    {
+      "number": 8,
+      "question": "Welche Farbe ist am oberen Rand eines Regenbogens zu sehen?",
+      "answer": "Rot"
+    },
+    {
+      "number": 9,
+      "question": "Die Gattung der mikroskopisch kleinen Einzeller mit dem wissenschaftlichen Namen Paramecium wurde nach welchem Kleidungsstück für den Fuß benannt?",
+      "answer": "Pantoffel(tierchen)"
+    },
+    {
+      "number": 10,
+      "question": "Welcher Wissenschaftler und Nobelpreisträger aus Frankfurt am Main gehörte mit seinen 1938 veröffentlichten Erkenntnissen zur Kernspaltung zu den Wegbereitern des Atomzeitalters?",
+      "answer": "Otto Emil Hahn"
+    }
+  ],
+  "schemaVersion": 1
+}

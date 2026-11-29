@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-31032019",
+  "date": "2019-03-31",
+  "title": "10 der Woche - 31.03.2019",
+  "intro": "Jeden Sonntag gibt es hier geschriebene Quizfragen - heute ist das Thema unserer Fragen auch die Schrift. Thorsten Markgraf möchte dies von Euch wissen:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2019/03/10-der-woche-31032019",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-31032019-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Das seit etwa 3200 v. Chr. von den Ägyptern genutzte Schriftsystems heißt Hieroglyphenschrift. Etwa zeitgleich entwickelten die Sumerer in Mesopotamien auch eine Schrift. Wie wird diese genannt?",
+      "answer": "Keilschrift"
+    },
+    {
+      "number": 2,
+      "question": "Dass das E der häufigste Buchstabe in deutschsprachigen Texten ist, dürfte die wenigsten verwundern. Welcher Buchstabe aber ist der zweithäufigste?",
+      "answer": "N"
+    },
+    {
+      "number": 3,
+      "question": "Bei der am weitesten verbreiteten Blindenschrift können Blinde aus erhobenen Punkten bestehende Zeichen ertasten. Welche Schrift ist gesucht?",
+      "answer": "Brailleschrift"
+    },
+    {
+      "number": 4,
+      "question": "Wie bezeichnet man die Kunst des Schönschreibens von Hand?",
+      "answer": "Kalligrafie / Kalligraphie"
+    },
+    {
+      "number": 5,
+      "question": "​5. Mit β und π, Beta und Pi, hat sicher jeder bereits im Mathematikunterricht in der Schule Bekanntschaft gemacht. Doch wie heißt dieses Zeichen des griechischen Alphabets: ψ?",
+      "answer": "psi"
+    },
+    {
+      "number": 6,
+      "question": "Ob es möglich ist, von der Handschrift eines Menschen auf bestimmte Charakterzüge zu schließen, wird immer noch kontrovers diskutiert. Wie heißt die Wissenschaft, die sich damit befasst?",
+      "answer": "Graphologie"
+    },
+    {
+      "number": 7,
+      "question": "Die Aufnahme neuer Zeichen in die Deutsche Schrift ist doch eher selten. Von daher war der 29.06.2017 ein besonderer Tag. Welches Zeichen wurde an diesem Tag in die amtliche deutsche Rechtschreibung aufgenommen?",
+      "answer": "das große ß"
+    },
+    {
+      "number": 8,
+      "question": "Die beiden Punkte über den Umlauten ä, ö und ü im Deutschen heißen Umlautzeichen. Wie aber heißen die beiden Punkte über einem beliebigen Vokal, welche im Englischen oder Französischen eine veränderte Aussprache anzeigen? Bekanntere Verwendungsbeispiele dieser Punkte finden sich im Englischen \"naïve\", dem Französischen \"Noël\" oder auch im Namen des ehemaligen Vorstandsvorsitzenden von VW Ferdinand Piëch.",
+      "answer": "Trema"
+    },
+    {
+      "number": 9,
+      "question": "Während ein Bindestrich zwei Wörter verbinden kann, wird der längere Gedankenstrich genutzt, um Satzteile voneinander zu trennen. Es gibt aber einen noch längeren waagerechten Strich, welcher im Deutschen (im Gegensatz zum Englischen und Spanischen) nur selten verwendet wird. Man begegnet ihm z.B. in theologischen Texten für die Kennzeichnung von Kapitelgruppen (Gen 6—9) oder gelegentlich bei glatten Währungsbeträgen hinter dem Dezimalkomma (25,— €). Wie heißt dieser Strich?",
+      "answer": "Geviertstrich"
+    },
+    {
+      "number": 10,
+      "question": "Wie nennt man Schriftarten, bei denen jedes Zeichen die gleiche Zeichenbreite hat, ein i also genauso viel Platz einnimmt wie ein m? Diese Schriften finden im Computer beispielsweise noch Anwendung bei Tabellen, welche so einfacher ausgerichtet werden können oder auch bei ASCII-Art, in der aus Schriftzeichen kleine Piktogramme erstellt werden.",
+      "answer": "nichtproportionale Schriftart (auch Festschrittschrift, Festbreitenschrift, Konstantschrift, äquidistante Schrift, dicktengleiche Schrift, Monospace, Fixed Font oder Teletype)"
+    }
+  ],
+  "schemaVersion": 1
+}

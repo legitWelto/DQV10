@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-26042020",
+  "date": "2020-04-26",
+  "title": "10 der Woche - 26.04.2020",
+  "intro": "Am Donnerstag waren wir rund um den Bodensee unterwegs. Heute reisen wir virtuell dann doch weiter in die Ferne. Marco Siemssen kommen zehn Fragen rund um die USA:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2020/04/10-der-woche-26042020",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-26042020-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welcher der 50 US-Bundesstaaten kommt in einer alphabetischen Auflistung an erster Stelle?",
+      "answer": "Alabama (andere Staaten mit \"A\": Alaska, Arizona, Arkansas)"
+    },
+    {
+      "number": 2,
+      "question": "Auf rund 2000 km bildet ein Fluss die amerikanisch-mexikanische Grenze. Wie nennen die Mexikaner diesen Grenzfluss, der in den USA Rio Grande genannt wird? Filmfreunden hilft es vielleicht, an einen Western mit John Wayne zu denken, der den gleichen Titel trägt.",
+      "answer": "Rio Bravo (del Norte)"
+    },
+    {
+      "number": 3,
+      "question": "Die 12-jährige Amtszeit als US-Präsident von Franklin D. Roosevelt kann im Rahmen der aktuellen Verfassung nicht wieder erreicht werden, denn der 22. Zusatzartikel begrenzt mittlerweile ihre Dauer. Wie viele Jahre könnte ein Präsident demnach maximal im Amt sein? (Hinweis: diese theoretisch maximale Zeitspanne kann nur erreicht werden, wenn der neue Amtsinhaber als Nachrücker Präsident wird, z.B. bei Tod des bisherigen Präsidenten)",
+      "answer": "10 Jahre (max. 2 Jahre Restzeit in der Nachrückperiode plus zwei volle Amtszeiten über jeweils vier Jahre. Ist die Restzeit der Nachrückperiode länger als zwei Jahre, gestattet die Verfassung nur eine weitere volle Amtszeit)"
+    },
+    {
+      "number": 4,
+      "question": "Wer war der bisher letzte US-Präsident, der vor seiner Präsidentschaft bereits das Amt des Vizepräsidenten ausgeübt hatte?",
+      "answer": "George H.W. Bush (1981-1989 Vizepräsident unter Reagan, 1989-1993 Präsident)"
+    },
+    {
+      "number": 5,
+      "question": "Wie lauten die ersten fünf Worte von The Star-Spangled Banner , der offiziellen amerikanischen Nationalhymne?",
+      "answer": "O say can you see..."
+    },
+    {
+      "number": 6,
+      "question": "Welcher US-Bundesstaat führte seit der Wiedereinführung der Todesstrafe 1976 mehr als ein Drittel aller im gesamten Land verhängten Exekutionen durch?",
+      "answer": "Texas"
+    },
+    {
+      "number": 7,
+      "question": "Welches US-Unternehmen, das auch als größter privater Arbeitgeber der Welt gilt, führte wie bereits in den vergangenen fünf Jahren auch 2019 wieder die Liste der „Fortune Global 500“ - der umsatzstärksten Unternehmen der Welt - an?",
+      "answer": "Walmart Inc."
+    },
+    {
+      "number": 8,
+      "question": "Aus welcher amerikanischen Stadt kommen die beliebten „Cheese-Steak Sandwiches“?",
+      "answer": "Philadelphia"
+    },
+    {
+      "number": 9,
+      "question": "Die Bevölkerung welches US-Außengebietes hat sich 2012 und 2017 in nichtbindenden Referenden für die Anerkennung als Bundesstaat ausgesprochen?",
+      "answer": "Puerto Rico"
+    },
+    {
+      "number": 10,
+      "question": "Der in den letzten Jahren erfolgreichste US-Amerikaner im Herrentennis ist 2,08m groß und erreicht Aufschlagsgeschwindigkeiten von über 250 km/h. Das längste Match der Tennisgeschichte gewann er 2010 nach über 11 Stunden Spielzeit in Wimbledon, dabei gelang ihm der Weltrekord von 113 Assen in einem Match. Trotzdem kam er in der Weltrangliste im Laufe seiner Karriere bisher nicht über Position 8 hinaus. Von wem ist die Rede?",
+      "answer": "John Robert Isner"
+    }
+  ],
+  "schemaVersion": 1
+}

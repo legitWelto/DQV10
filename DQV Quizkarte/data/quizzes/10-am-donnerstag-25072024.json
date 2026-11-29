@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-25072024",
+  "date": "2024-07-25",
+  "title": "10 am Donnerstag - 25.07.2024",
+  "intro": "Ein beliebtes Quiz-Thema sind Hauptstädte - Alexander Rochhausen war mal wieder weltweit unterwegs und hat Euch dazu zehn Fragen mitgebracht:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2024/07/10-am-donnerstag-25072024",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-25072024-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welchen Namen trug eine heute immer noch existierende Metropole als Hauptstadt des Byzantinischen Reiches von 337 bis 1453?",
+      "answer": "Konstantinopel / Constantinopolis (wegen der genannten Jahre gelten Byzanz und Istanbul nicht)"
+    },
+    {
+      "number": 2,
+      "question": "Die höchstgelegene Hauptstadt der Welt liegt in Südamerika nicht weit entfernt vom Äquator. Wie heißt sie?",
+      "answer": "Quito / San Francisco de Quito"
+    },
+    {
+      "number": 3,
+      "question": "Die Hauptstadt der Demokratischen Republik Kongo ist (ohne Agglomerationen) die einwohnerreichste Hauptstadt Afrikas und heißt...?",
+      "answer": "Kinshasa"
+    },
+    {
+      "number": 4,
+      "question": "Podgorica ist unter den Hauptstädten der Welt mit seinen rund 150.000 Einwohnern eher unter den kleineren zu finden. Von welchem ebenfalls eher kleinen Land ist Podgorica die Hauptstadt?",
+      "answer": "Montenegro"
+    },
+    {
+      "number": 5,
+      "question": "Wie heißt die Hauptstadt des US-Bundesstaates Oregon, in der es bestimmt auch eine Schule gibt?",
+      "answer": "Salem"
+    },
+    {
+      "number": 6,
+      "question": "Welchen von einem Adelsgeschlecht abgeleiteten Namen trägt die Hauptstadt der Bahamas?",
+      "answer": "Nassau"
+    },
+    {
+      "number": 7,
+      "question": "Die Hauptstadt Indonesiens ist Jakarta…noch, denn die Regierung verfolgt die Absicht, die Hauptstadt in eine eigens dafür angelegte Planstadt auf der Insel Borneo zu verlegen. Wie heißt die zukünftige Hauptstadt?",
+      "answer": "Nusantara / Ibu Kota Negara Nusantara"
+    },
+    {
+      "number": 8,
+      "question": "Die bevölkerungsärmste Hauptstadt der Welt ist Ngerulmud mit ca. 300 Einwohnern. In welchem Staat ist die 2006 gegründete Stadt Hauptstadt?",
+      "answer": "Palau / Republik Palau / Belau"
+    },
+    {
+      "number": 9,
+      "question": "50/50 - Die Hauptstadt Australiens ist natürlich Canberra, das war allerdings nicht immer so. Bis 1913 war eine andere Stadt Hauptstadt, die heute noch Hauptstadt eines Bundesstaates ist und in der bereits Olympische Spiele ausgetragen wurden. Welche Stadt ist gesucht?",
+      "answer": "Melbourne"
+    },
+    {
+      "number": 10,
+      "question": "Mal ein wenig abseits der ausgetretenen Wege: Wer in Gareth - der Hauptstadt des Mittelreiches in Aventurien - unterwegs ist, spielt welches 1984 herausgegebene Rollenspiel?",
+      "answer": "Das Schwarze Auge / DSA"
+    }
+  ],
+  "schemaVersion": 1
+}

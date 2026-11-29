@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root {
+  color-scheme: dark;
+  --ink: #f3f0e7;
+  --muted: #9aa5a1;
+  --line: rgba(221, 229, 216, 0.13);
+  --panel: #172323;
+  --accent: #c6fa64;
+  --coral: #ff8a6b;
+  font-family: Manrope, "Segoe UI", sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; min-height: 100%; background: #101a1b; }
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 50% 34%, rgba(45, 83, 72, 0.24), transparent 48%),
+    #101a1b;
+}
+
+#app { min-height: 100vh; position: relative; overflow: hidden; }
+
+.topbar {
+  height: 78px;
+  padding: 0 clamp(20px, 5vw, 76px);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  z-index: 2;
+}
+
+.brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; }
+.brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px 11px 11px 3px; background: var(--accent); color: #18211b; font-weight: 800; font-size: 20px; }
+.brand strong { display: block; letter-spacing: .12em; font-size: 12px; }
+.brand small { display: block; margin-top: 2px; color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: .1em; }
+.topbar-note, .footer-note { color: var(--muted); font: 10px "DM Mono", monospace; letter-spacing: .09em; }
+.topbar-note { display: flex; gap: 8px; align-items: center; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(198, 250, 100, .65); }
+
+#picker { min-height: 230px; padding: 10px clamp(18px, 5vw, 76px) 8px; position: relative; z-index: 3; }
+#scoreboard { display: flex; justify-content: center; gap: 10px; margin: 0 auto 10px; }
+.score-tile { min-width: 120px; padding: 7px 12px; border: 1px solid var(--line); border-radius: 8px; background: rgba(23, 35, 35, .78); text-align: center; }
+.score-tile strong { display: block; color: var(--accent); font: 600 15px "DM Mono", monospace; }
+.score-tile span { display: block; margin-top: 2px; color: var(--muted); font: 8px "DM Mono", monospace; letter-spacing: .08em; }
+#quiz-browser { display: grid; grid-template-columns: .8fr .9fr 1.7fr; gap: 10px; max-width: 1260px; margin: 0 auto; }
+.menu-level { min-width: 0; padding: 8px; border: 1px solid var(--line); border-radius: 10px; background: rgba(23, 35, 35, .78); }
+.menu-level h2 { margin: 0 0 6px; color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
+.menu-options { display: flex; flex-direction: column; gap: 3px; max-height: 112px; overflow-y: auto; scrollbar-color: #536258 transparent; }
+.menu-option { width: 100%; min-height: 25px; display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 4px 7px; border: 1px solid transparent; border-radius: 6px; color: var(--ink); background: transparent; text-align: left; font: 500 10px Manrope, sans-serif; cursor: pointer; }
+.menu-option:hover:not(:disabled) { background: rgba(198, 250, 100, .08); }
+.menu-option:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+.menu-option[aria-pressed="true"] { border-color: rgba(198, 250, 100, .42); background: rgba(198, 250, 100, .1); }
+.menu-option:disabled { color: #687570; cursor: default; }
+.menu-option-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.menu-option-meta { flex: 0 0 auto; color: var(--muted); font: 9px "DM Mono", monospace; }
+.menu-option-meta.completed { color: var(--accent); }
+.menu-hint { padding: 5px 7px; color: #78847e; font-size: 9px; }
+#menu-status { min-height: 14px; margin: 6px 0 0; color: var(--muted); text-align: center; font-size: 10px; }
+
+canvas { display: block; width: 100%; height: auto; }
+.keyboard-hint { position: absolute; bottom: 53px; left: 0; right: 0; margin: 0; text-align: center; color: #7e8b86; font-size: 11px; }
+kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #bdc7c0; background: #1a2726; font: 10px "DM Mono", monospace; }
+.footer-note { position: absolute; bottom: 22px; left: clamp(20px, 5vw, 76px); right: clamp(20px, 5vw, 76px); display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .03em; }
+.footer-note a { color: var(--muted); text-decoration: none; }
+.footer-note a:hover { color: var(--accent); }
+
+@media (max-width: 620px) {
+  .topbar { height: 64px; padding: 0 18px; }
+  #picker { min-height: 265px; padding: 8px 12px 5px; }
+  #scoreboard { gap: 5px; margin-bottom: 7px; }
+  .score-tile { min-width: 0; flex: 1; padding: 6px 4px; }
+  .score-tile strong { font-size: 12px; }
+  .score-tile span { font-size: 7px; }
+  #quiz-browser { grid-template-columns: .75fr .9fr 1.45fr; gap: 5px; }
+  .menu-level { padding: 6px 4px; }
+  .menu-level h2 { font-size: 8px; }
+  .menu-options { max-height: 153px; }
+  .menu-option { gap: 3px; padding: 4px; font-size: 9px; }
+  .menu-option-meta { font-size: 8px; }
+  #menu-status { margin-top: 4px; font-size: 9px; }
+  .topbar-note { font-size: 8px; }
+  .keyboard-hint { bottom: 48px; padding: 0 14px; font-size: 9px; }
+  .footer-note { bottom: 18px; left: 18px; right: 18px; font-size: 8px; }
+}

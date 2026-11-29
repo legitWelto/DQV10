@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-10112020",
+  "date": "2020-11-10",
+  "title": "Throwback Tuesday - 10.11.2020",
+  "intro": "",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2020/11/throwback-tuesday-10112020",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-10112020-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Diese russische Stadt hieß zwischen 1924 und 1991 Swerdlowsk.",
+      "answer": "Was ist Jekaterinburg ?"
+    },
+    {
+      "number": 2,
+      "question": "Seit dem 19. September 2020 ist Volker Wissing Generalsekretär dieser Partei.",
+      "answer": "Was ist die FDP ?"
+    },
+    {
+      "number": 3,
+      "question": "Art nouveau ist ein anderer Name dieser kunstgeschichtlichen Epoche.",
+      "answer": "Was ist der Jugendstil ?"
+    },
+    {
+      "number": 4,
+      "question": "Der bislang einzige Literatur-Nobelpreisträger dieses Landes war 1973 Patrick White.",
+      "answer": "Was ist Australien ?"
+    },
+    {
+      "number": 5,
+      "question": "„Ne me quitte pas“ ist der wohl bekannteste Chanson dieses Belgiers.",
+      "answer": "Wer war Jacques Brel ?"
+    },
+    {
+      "number": 6,
+      "question": "Er moderierte von 2016 bis 2017 eine deutsche Neuauflage von „Jeopardy“ auf RTLplus .",
+      "answer": "Wer ist Joachim Llambi ?"
+    },
+    {
+      "number": 7,
+      "question": "Die meisten Opel -Modelle werden im Vereinigten Königreich unter diesem Markennamen angeboten.",
+      "answer": "Was ist Vauxhall ?"
+    },
+    {
+      "number": 8,
+      "question": "In der Nähe dieses Ortes findet das Lauberhornrennen statt, die längste Abfahrt im alpinen Skisport.",
+      "answer": "Was ist Wengen ?"
+    },
+    {
+      "number": 9,
+      "question": "Die Europäische Stechpalme trägt 2021 diesen Ehrentitel als Nachfolgerin der Gewöhnlichen Robinie .",
+      "answer": "Was ist der Baum des Jahres ?"
+    },
+    {
+      "number": 10,
+      "question": "Mit Zeichensystemen befasst sich diese Wissenschaft, weshalb sie bisweilen auch Zeichentheorie genannt wird.",
+      "answer": "Was ist die Semiotik ?"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-05032017",
+  "date": "2017-03-05",
+  "title": "10 der Woche - 05.03.2017",
+  "intro": "Heute startet auch hier der Deutschland-Cup des Jahres 2017. Die Fragen aus dem Januar stammen von Pascal Bothe:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2017/03/10-der-woche-05032017",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-05032017-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welches Wort bezeichnet eine Lehreinheit an einer Hochschule sowie das \"!\" in der Mathematik?",
+      "answer": "Fakultät"
+    },
+    {
+      "number": 2,
+      "question": "​2. Welches ist aktuell das einzige deutsche Bundesland, in dem die FDP in der Regierung vertreten ist?",
+      "answer": "Rheinland-Pfalz"
+    },
+    {
+      "number": 3,
+      "question": "Zu welcher Pflanzenfamilie gehören viele Obstarten wie Apfel, Birne, Erdbeere, Himbeere, Kirsche und Pflaume?",
+      "answer": "Rosengewächse (Rosaceae)"
+    },
+    {
+      "number": 4,
+      "question": "Der deutsche Klavierbauer Tobias Schmidt konstruierte im Jahr 1792 den Prototyp welchen Gerätes, für das er ein fünf Jahre gültiges Patent erhielt, woraufhin er es zu durchaus beträchtlichen Wohlstand brachte?",
+      "answer": "Guillotine (auch Fallbeil, Fallschwertmaschine Köpfmaschine)"
+    },
+    {
+      "number": 5,
+      "question": "Von welchen beiden Komponisten stammen die beiden wegweisenden deutschen Opern Der Freischütz und Der Wildschütz ?",
+      "answer": "Carl Maria Friedrich Ernst von Weber / Gustav Albert Lortzing"
+    },
+    {
+      "number": 6,
+      "question": "Wer gilt durch die Entwicklung des Z3 im Jahr 1941 als Konstrukteur des ersten funktionsfähigen Computers?",
+      "answer": "Konrad Ernst Otto Zuse"
+    },
+    {
+      "number": 7,
+      "question": "Welcher nordische Gott wird fast ausschließlich mit dem Attribut Mjölnir dargestellt?",
+      "answer": "Thor, Donar"
+    },
+    {
+      "number": 8,
+      "question": "Der bayerische Fußballschiedsrichter Karl Wald kam aus Altersgründen in der Fußball-Bundesliga nur zu einem Einsatz als Linienrichter. Dauerhafte Bekanntheit erlangte er jedoch als Erfinder welcher Regelerneuerung, die er 1970 auf einem Verbandstag in Bayern präsentierte?",
+      "answer": "Elfmeterschiessen"
+    },
+    {
+      "number": 9,
+      "question": "Der deutsche Regisseur Ernst Lubitsch drehte im Jahr 1942 welche nach einem Shakespeare-Zitat benannte Tragikomödie über den Nationalsozialismus, in der Carole Lombard ihre letzte Filmrolle spielte, bevor sie bei einem Flugzeugabsturz verstarb?",
+      "answer": "Sein oder Nichtsein"
+    },
+    {
+      "number": 10,
+      "question": "Wie viele Jahre nach dem Tod des Urhebers erlischt in Deutschland gemäß Urheberrechtsgesetz das Urheberrecht?",
+      "answer": "70 Jahre"
+    }
+  ],
+  "schemaVersion": 1
+}

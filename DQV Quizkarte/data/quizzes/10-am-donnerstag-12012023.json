@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-12012023",
+  "date": "2023-01-12",
+  "title": "10 am Donnerstag - 12.01.2023",
+  "intro": "Für manche von Euch könnten die heutigen Fragen einen Ausflug in die werktägliche Arbeitswelt darstellen. Marco Middendorf hat 10 Fragen aus dem Büro auf seiner To-do-Liste:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2023/01/10-am-donnerstag-12012023",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-12012023-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Wie heißt ein von Wolfgang Dabisch erschaffener Markenname für Korrekturflüssigkeiten und Korrekturfolien, der sich umgangssprachlich als Gattungsname für derartige Produkte etabliert hat?",
+      "answer": "Tipp-Ex"
+    },
+    {
+      "number": 2,
+      "question": "Wie lautet ein im Büroalltag gängiger Scheingallizismus, mit dem man einen regelmäßigen Termin einer kleinen Gruppe bezeichnet? Häufig wird an diesem \"festen Tag\" eine Besprechung abgehalten.",
+      "answer": "Jour fixe"
+    },
+    {
+      "number": 3,
+      "question": "Word, Excel und Powerpoint dürften hinreichend bekannt sein. Aber wie heißt das Programm von Microsoft, mit dem man grafische Darstellungen erzeugen kann? Besonders geeignet ist die Software, um Ablaufdiagramme oder Geschäftsprozesse sichtbar zu machen. Gespeichert werden diese Diagramme als .vsd-Dateien.",
+      "answer": "(Microsoft) Visio"
+    },
+    {
+      "number": 4,
+      "question": "In welchem Stil schreibt man einen Text in einem Textverarbeitungsprogramm, wenn man vorher die Tastenkombination Strg+I (bzw. Command+I für Mac) drückt? Das \"I\" steht hierbei übrigens für \"italic\".",
+      "answer": "kursiv"
+    },
+    {
+      "number": 5,
+      "question": "Wie viele Tastendrücke müssen auf einer QWERTZ-Tastatur ohne irgendeine \"Voreinstellung\" mindestens getätigt werden, um \"BUNDESSTRAẞE 4\" (ohne Anführungszeichen, in genau dieser Schreibweise) zu tippen?",
+      "answer": "18 (Capslock, B, U, N, D, E, S, S, T, R, A, (AltGr, Shift, ß), E, Leertaste, (Shift, 4))"
+    },
+    {
+      "number": 6,
+      "question": "Früher bezeichnete man so einen mehrstufigen Druck, bei dem ein Bild zunächst in Graustufen und danach erst in Farbe gedruckt wurde, um einen höheren Kontrast zu erhalten. Heute bezeichnet man mit diesem Begriff einen beidseitigen Druck. Welches \"doppeldeutige\" Druckverfahren ist gesucht?",
+      "answer": "Duplexdruck"
+    },
+    {
+      "number": 7,
+      "question": "Durch die Corona-Pandemie wurde die Bandbreite an Videokommunikationssoftware immer größer. Wie heißt ein schon seit 1995 bestehender Videokonferenzdienst, der zwischenzeitlich unter dem Namen \"ActiveTouch\" firmierte und 2007 von Cisco übernommen wurde? Der gesuchte Name hat eine gewisse Ähnlichkeit zur Antwort von Frage 1.",
+      "answer": "Webex by Cisco / früher: WebEx Communications Inc."
+    },
+    {
+      "number": 8,
+      "question": "Vielleicht hilfreich, wenn man sich einige Geburtstage von Kollegen und Kolleginnen im Kalender vermerkt hat ist das Geburtstagsparadoxon: Wie hoch ist in etwa die Wahrscheinlichkeit bei zufälligen 23 Personen, dass mindestens zwei dieser Personen am selben Tag im Jahr Geburtstag haben? (Gesucht ist ein ganzer auf -0 endender Prozentwert)",
+      "answer": "50%"
+    },
+    {
+      "number": 9,
+      "question": "Der deutsche Informatiker David Kriesel entdeckte 2013 den jBig2-Bug bei einem großen amerikanischen Unternehmen, das u.a. Kopierer herstellt. Bei verschiedenen Geräten der gesuchten Firma wurden Zahlen beim Scan von Dokumenten aufgrund einer fehlerhaften Mustererkennung durch andere ersetzt. Wie heißt das Unternehmen, dessen Name im Englischen sogar zum Deonym für \"kopieren\" bzw. \"schnelldrucken\" wurde?",
+      "answer": "Xerox Corporation"
+    },
+    {
+      "number": 10,
+      "question": "Gesucht ist ein universeller Verbindungsstandard für die Übertragung von digitalen Audio- und Videosignalen. Hauptsächlich wird er für den Anschluss von Computermonitoren an PCs und Notebooks genutzt, was der Name schon vermuten lässt. Der Steckverbinder hat eine starke Ähnlichkeit zum HDMI-Stecker, besitzt im Gegensatz dazu aber an einer Seite keine Abschrägung. Wie heißt der gesuchte Standard?",
+      "answer": "DisplayPort"
+    }
+  ],
+  "schemaVersion": 1
+}

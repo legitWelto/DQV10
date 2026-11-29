@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-24082021",
+  "date": "2021-08-24",
+  "title": "Throwback Tuesday - 24.08.2021",
+  "intro": "Im April 2018 präsentierten Klaus Herber und Tobias Ritter einen Deutschland-Cup, über den sich knapp 350 Teilnehmende mit durchschnittlich 40,5 Punkten freuen konnten. Wiederholten Grund zur Freude bieten daher hoffentlich diese 10 erlesenen Fragen aus dem damaligen Set des Autorenduos:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2021/08/throwback-tuesday-24082021",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-24082021-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Nachdem Frankreich 1870 Preußen den Krieg erklärt hatte, zogen die französischen Truppen aus dieser Stadt ab, die daraufhin von einheimischem (nicht preußischem!) Militär besetzt und kurz darauf zur Hauptstadt des Landes erklärt wurde. Wie lautet der Name der Stadt?",
+      "answer": "Rom"
+    },
+    {
+      "number": 2,
+      "question": "Der DAX, der Leitindex des deutschen Aktienmarktes, ist ein Produkt (und eingetragene Marke) eines selbst börsennotierten Unternehmens. Wie heißt dieses Unternehmen?",
+      "answer": "Deutsche Börse AG"
+    },
+    {
+      "number": 3,
+      "question": "1992 begann Gunter Demnig mit einem Projekt, für das er europaweit ca. 10 x 10 cm kleine, beschriftete Messingtafeln im Boden befestigt. Ziel dieses Projektes ist das Gedenken an die Opfer des Nationalsozialismus. Wie lautet der Name dieses Projektes (ein Wort)?",
+      "answer": "Stolpersteine"
+    },
+    {
+      "number": 4,
+      "question": "Bill Watterson ließ in diesem Comic einen „Reformator“ und einen „Philosophen“ gegen- und vor allem miteinander antreten, etwa gegen Rosalyn oder Susi Derkins. Wie lautet der Name des Comicstrips?",
+      "answer": "Calvin und Hobbes"
+    },
+    {
+      "number": 5,
+      "question": "Im Dom St. Stephan findet man die weltgrößte Domorgel, bestehend aus fünf Orgeln und fast 18.000 Pfeifen. In welcher Donau-Stadt befindet sich diese Attraktion?",
+      "answer": "Passau"
+    },
+    {
+      "number": 6,
+      "question": "Welche Regisseurin konnte sich 2017 mit dem Film Toni Erdmann als erste Regisseurin überhaupt den Europäischen Filmpreis in der Kategorie „Bester Film“ sichern? Wer's nicht weiß, der darf sich gerne von dieser Frage verabschieden.",
+      "answer": "Maren Ade"
+    },
+    {
+      "number": 7,
+      "question": "Gesucht ist der Name eines mehrfach ausgezeichneten, kleinen und sehr preisgünstigen Einplatinencomputers mit großem Zubehör- und Software-Angebot. Dieser Name enthält neben einer kompotttauglichen auch eine irrationale Komponente.",
+      "answer": "Raspberry Pi"
+    },
+    {
+      "number": 8,
+      "question": "Das „Bulls Eye“ ist auf der Dartscheibe das rote Zentrum, das 50 Punkte zählt. Wie viele der insgesamt 82 Felder auf der Scheibe zählen mehr als diese 50 Punkte?",
+      "answer": "Vier (T17, T18, T19, T20)"
+    },
+    {
+      "number": 9,
+      "question": "Verbindet man die geographischen „Zipfelorte“ (nördlichster/östlichster/ südlichster/westlichster Ort) Deutschlands diagonal auf einer Karte, schneiden sich die Linien in der Nähe welcher Großstadt?",
+      "answer": "Kassel"
+    },
+    {
+      "number": 10,
+      "question": "Der gesuchte Begriff beschreibt die möglichst objektive, teilnehmende Beobachtung und systematische Erforschung von Kulturen oder Gruppen in deren Lebensraum. Bronislaw Malinowski, Ethnologe und Sozialanthropologe, gilt als einer der „Väter“ dieser Methode.",
+      "answer": "Feldforschung"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-06062024",
+  "date": "2024-06-06",
+  "title": "10 am Donnerstag - 06.06.2024",
+  "intro": "Als erstes arbeiten wir ein Jubiläum auf: In Deutschland wurde des 75jährigen Bestehens des Grundgesetzes gedacht. Wie gut Ihr Euch mit diesem Werk auskennt, könnt Ihr heute anhand von zehn Fragen unseres Quizmasters Jürgen Kohlschmidt überprüfen:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2024/06/10-am-donnerstag-06062024",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-06062024-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "An welchem geschichtlich bedeutenden Datum fand die Abstimmung über das Grundgesetz im Parlamentarischen Rat im Jahr 1949 statt?",
+      "answer": "08.05. (vier Jahre zuvor Kriegsende in Europa, \"Tag der Befreiung\")"
+    },
+    {
+      "number": 2,
+      "question": "Wann genau (Uhrzeit und Datum) trat das Grundgesetz in Kraft? Hier gibt es je nach juristischer Auslegung zwei mögliche Antworten.",
+      "answer": "24.05.1949 0:00 Uhr / 23.05.1949 24:00 Uhr"
+    },
+    {
+      "number": 3,
+      "question": "Wer hatte den Auftrag zur Ausarbeitung einer solchen Verfassung gegeben?",
+      "answer": "die 3 westlichen Besatzungsmächte"
+    },
+    {
+      "number": 4,
+      "question": "In welchem Medium wurde das neugeschaffene Grundgesetz erstmals veröffentlicht?",
+      "answer": "Bundesgesetzblatt (Ausgabe Nr.1)"
+    },
+    {
+      "number": 5,
+      "question": "Wie viele Männer gehörten dem 65 Personen zählenden Parlamentarischen Rat an?",
+      "answer": "61"
+    },
+    {
+      "number": 6,
+      "question": "Wer setzte schließlich gegen große Widerstände im Parlamentarischen Rat die Gleichberechtigung von Männern und Frauen in Art. 3 Abs. 2 GG durch?",
+      "answer": "Martha Elisabeth Selbert / geborene Martha Elisabeth Rohde"
+    },
+    {
+      "number": 7,
+      "question": "Das Grundgesetz galt ab 1949 zunächst in den Ländern Bremen, Hamburg, Hessen, Niedersachsen, Nordrhein-Westfalen, Rheinland-Pfalz, Schleswig-Holstein und welchen 4 weiteren Ländern? (0,5 Punkte für drei richtige, 1 Punkt für alle vier)",
+      "answer": "Baden, Bayern, Württemberg-Baden, Württemberg-Hohenzollern"
+    },
+    {
+      "number": 8,
+      "question": "Das Grundgesetz wurde im Jahre 1949 von allen beteiligten Landtagen angenommen und ratifiziert, mit Ausnahme des Freistaates Bayern, wo der Landtag dies auf Vorschlag der CSU-geführten Landesregierung durch Abstimmung ablehnte. Warum gilt das Grundgesetz aber dennoch verbindlich auch in Bayern?",
+      "answer": "Weil in derselben Sitzung in einer weiteren Abstimmung im bayerischen Landtag mit knapper Mehrheit beschlossen wurde, dass das Grundgesetz auch in Bayern gelten solle, falls zwei Drittel der Länder es ratifizieren sollten - was der Fall war. (In einem DQV-Wettbewerb würde diese Frage sicherlich nicht so gespielt werden, da kaum sicher zu bestimmen ist, was als Antwort ausreicht. Aber für den Fakt ist es hier durchaus erlaubt...)"
+    },
+    {
+      "number": 9,
+      "question": "Was ist in Artikel 5 des Grundgesetzes geregelt? Die Nennung eines der genannten (Grund-)Rechte genügt.",
+      "answer": "Meinungsfreiheit / Informationsfreiheit / Pressefreiheit / Rundfunkfreiheit / Filmfreiheit / Kunstfreiheit / Freiheit von Wissenschaft / Freiheit von Forschung / Freiheit von Lehre"
+    },
+    {
+      "number": 10,
+      "question": "Wer trat am 01.01.1957 dem Geltungsbereich des Grundgesetzes bei?",
+      "answer": "Saarland"
+    }
+  ],
+  "schemaVersion": 1
+}

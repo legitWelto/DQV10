@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-31052022",
+  "date": "2022-05-31",
+  "title": "Throwback Tuesday - 31.05.2022",
+  "intro": "Ein spezieller Fall, der Wissen schafft: Der Spezialcup „Wissenschaft“. Vielleicht kennt ihr aber auch schon (oder noch) alle Antworten aus dem Cup von 2018, geschrieben von Stefan Müller-Becker, und könnt euer Wissen festigen.",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2022/05/throwback-tuesday-31052022",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-31052022-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Wie nennt man jeweils die Umkehrung des Potenzierens, wenn a) nach der Basis oder b) nach dem Exponenten gefragt ist (halbe Punkte)?",
+      "answer": "a) Radizieren / Wurzelziehen b) Logarithmieren"
+    },
+    {
+      "number": 2,
+      "question": "Welcher antike Philosoph und Staatstheoretiker entwarf ein Modell eines gerechten Staates, in dem sogenannte Philosophenherrscher die Macht übernehmen sollten?",
+      "answer": "Platon"
+    },
+    {
+      "number": 3,
+      "question": "Gips, Glaubersalz, Alaun und Kupfervitriol sind allesamt Salze welcher Mineralsäure?",
+      "answer": "Schwefelsäure"
+    },
+    {
+      "number": 4,
+      "question": "Um welchen Himmelskörper geht es, wenn von der Cassinischen Teilung die Rede ist?",
+      "answer": "Saturn"
+    },
+    {
+      "number": 5,
+      "question": "Nach welchem 1933 in New York geborenen Psychologen ist ein bekanntes Experiment benannt, bei dem sich zeigt, dass erstaunlich viele Probanden bereit sind, gegen ihre eigenen Überzeugungen zu handeln, wenn eine Autorität es verlangt?",
+      "answer": "Stanley Milgram"
+    },
+    {
+      "number": 6,
+      "question": "Im Jahre 1906 erhielt der spanische Mediziner und Histologe Santiago Ramón y Cajal den Nobelpreis für Physiologie oder Medizin, leider gemeinsam mit einem ungeliebten Konkurrenten. In ihren jeweiligen Dankesreden versuchten die beiden erst gar nicht, ihre gegenseitige Missachtung zu verbergen. Wie heißt der zweite Preisträger, nach dem auch ein wichtiges Zellorganell benannt ist?",
+      "answer": "Camillo Golgi"
+    },
+    {
+      "number": 7,
+      "question": "Welches ist die einzige in Europa gesprochene Sprache, die als „isoliert“, also ohne erkennbare Verwandtschaft, gilt?",
+      "answer": "Baskisch"
+    },
+    {
+      "number": 8,
+      "question": "Wie nennt man den, wörtlich „Farbe tragenden“, Teil eines Farbstoffmoleküls, der maßgeblich für die Absorption sichtbaren Lichts verantwortlich ist?",
+      "answer": "Chromatophor"
+    },
+    {
+      "number": 9,
+      "question": "Wovor hat jemand Angst, der an Trypanophobie leidet?",
+      "answer": "Spitzen / Injektionen"
+    },
+    {
+      "number": 10,
+      "question": "Wie heißt der 1934 in Brooklyn geborene US-amerikanische Astronom, Astrophysiker, Exobiologe, Fernsehmoderator, Sachbuchautor und Schriftsteller, der maßgeblich am Aufbau des SETI-Projekts zur Suche nach außerirdischer Intelligenz beteiligt war?",
+      "answer": "Carl Sagan"
+    }
+  ],
+  "schemaVersion": 1
+}

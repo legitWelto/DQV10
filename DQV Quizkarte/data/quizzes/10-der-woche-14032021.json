@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-14032021",
+  "date": "2021-03-14",
+  "title": "10 der Woche - 14.03.2021",
+  "intro": "Wenn der 14. März schon auf einen Sonntag fällt, dann ergibt sich das Thema der Fragen fast von selbst... David Haselbach stellt Euch Aufgaben rund um die heute gefeierte Zahl Pi:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2021/03/10-der-woche-14032021",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-31012021-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Besonderen mathematischen Charme besitzt Pi als Bestandteil der sogenannten \"Eulerschen Identität\", in der die Eulersche Zahl e , die imaginäre Wurzel aus -1 i , die Zahl 1 und eben die Kreiszahl π zusammenkommen. Welche andere wichtige Zahl errechnet sich aus der Formel e^(i*π) + 1?",
+      "answer": "Sanfter Weg (sicherlich die mit Abstand gängigste Übersetzung; laut Wikipedia kann Ju auch mit „nachgeben“ und Do mit „Grundsatz“ übersetzt werden, insofern dürften hier mehrere Varianten des „sanften Weges“ als Antwort richtig sein)"
+    },
+    {
+      "number": 2,
+      "question": "Eine grundlegende Eigenschaft von Pi ist, dass es eine unendlich lange, nicht periodische Zahl ist, die nicht als Bruch darstellbar ist. Wie nennt man Zahlen dieser Eigenschaft, die ansonsten unter Quizspielern hoffentlich nicht sehr weit verbreitet ist?",
+      "answer": "Dan"
+    },
+    {
+      "number": 3,
+      "question": "Eine weitere Eigenschaft von Pi ist, dass sie nicht die Nullstelle eines Polynoms mit ganzzahligen Koeffizienten sein kann. Der englischsprachige Begriff der gesuchten Eigenschaft ist auch der Titel eines Science-Fiction Films aus dem Jahre 2014 mit Johnny Depp, in welchem der Hauptcharakter sein Bewusstsein in einen Quantencomputer hochlädt. Immanuel Kant erklärte es als das, was jenseits der menschlichen Erfahrung liegt. Was ist gesucht?",
+      "answer": "Kanō Jigorō / Jigorō Kanō (Kanō als Familienname genügt)"
+    },
+    {
+      "number": 4,
+      "question": "Auch zwei der wichtigsten Physiker der Neuzeit sind mit dem heutigen Datum verbunden. Der eine wurde am Pi-Day 1879 geboren, der andere starb am gleichen Tag 2018. Nicht nur das verbindet die beiden, sondern auch ihre Faszination mit der grundlegenden Physik des Universums. Welches Duo ist gesucht?",
+      "answer": "Würgetechniken (Shime-Waza)"
+    },
+    {
+      "number": 5,
+      "question": "Alternativ kann man auch am 22. Juli den “Pi Approximation Day” feiern. Das Datum (22/7) stellt denjenigen Bruch mit einem einstelligen Nenner dar, der dem Wert der Kreiszahl am nächsten kommt. Auf welchen bedeutenden antiken Wissenschaftler geht diese Annäherung zurück?",
+      "answer": "Tokio 1964 (Kein Judo in Mexiko-Stadt 1968, erst seit München 1972 dauerhaft im olympischen Programm)"
+    },
+    {
+      "number": 6,
+      "question": "Traditionell feiert man den Pi-Tag natürlich mit einem Pie. Während bei uns die meisten Pies eher süß sind, ist der Pie traditionell ein herzhaftes Gericht. Ein Klassiker der englischen Küche ist der Sheperd’s Pie. Dieser besteht traditionell aus einer Schicht Hackfleisch und einer Schicht welcher Beilage?",
+      "answer": "Ole Bischof"
+    },
+    {
+      "number": 7,
+      "question": "Pies spielen auch in einem erfolgreichen britischen Fernsehformat eine große Rolle. In der Show The Great British Bake Off , die teilweise Marktanteile von mehr als 50% erreichte, versuchen zehn Hobbybäcker eine Jury aus Backprofis zu begeistern. Welcher Sender hat dieses Format unter dem Titel DAS GROSSE BACKEN für Deutschland adaptiert?",
+      "answer": "Yvonne Bönisch"
+    },
+    {
+      "number": 8,
+      "question": "Nicht essbar ist trotz des Namens ein kleiner Einplatinencomputer, der sich größter Beliebtheit bei Elektronikbastlern erfreut. Um einfachen Einstieg zu ermöglichen, ist er mit der Programmiersprache Python zu bedienen, die auch in minimierter Form in seinem Namen \"Raspberry Pi\" zu finden ist. Wie ist der deutsche Name der Frucht in diesem Namen?",
+      "answer": "Wladimir Wladimirowitsch Putin"
+    },
+    {
+      "number": 9,
+      "question": "Nicht nur Mathematiker fasziniert die Kreiszahl. Auch eine polnische Schriftstellerin schrieb ein Gedicht, in dem die ersten Ziffern rezitiert werden. Wie heißt die Lyrikerin, die 1996 den Nobelpreis für “eine Poesie, die mit ironischer Präzision den historischen und biologischen Zusammenhang in Fragmenten menschlicher Wirklichkeit hervortreten läßt” erhielt?",
+      "answer": "Akira Kurosawa"
+    },
+    {
+      "number": 10,
+      "question": "Einen weniger appetitlichen Pie serviert die Titelfigur aus Shakespeares erster Tragödie seiner Kontrahentin, der Gotenkönigin Tamora. Wie heißt der titelgebende römische Feldherr?",
+      "answer": "Turn- und Sportverein Abensberg 1862 e. V., kurz: TSV Abensberg"
+    }
+  ],
+  "schemaVersion": 1
+}

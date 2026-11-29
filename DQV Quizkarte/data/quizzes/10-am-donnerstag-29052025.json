@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-29052025",
+  "date": "2025-05-29",
+  "title": "10 am Donnerstag - 29.05.2025",
+  "intro": "Heute am Feiertag machen wir es kurz und bündig - Günter Schmitz nennt Euch zehn mehr oder weniger bekannte Fachbegriffe aus der Welt des Sports und Ihr antwortet mit der dazugehörigen Sportart:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2025/05/10-am-donnerstag-29052025",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-29052025-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Einleitungsvergehen",
+      "answer": "FUßBALL (Vergehen über eine Distanz; Spielfortsetzung erfolgt dort, wo die geahndete Tat eingeleitet wurde, z.B. Werfen von Sand"
+    },
+    {
+      "number": 2,
+      "question": "Shorthander",
+      "answer": "EISHOCKEY / UNIHOCKEY (Tor in Unterzahl)"
+    },
+    {
+      "number": 3,
+      "question": "UCLA High Post Offense",
+      "answer": "BASKETBALL"
+    },
+    {
+      "number": 4,
+      "question": "Argentinische Rückhand",
+      "answer": "FeldHOCKEY / HallenHOCKEY"
+    },
+    {
+      "number": 5,
+      "question": "Crosse",
+      "answer": "LACROSSE (Bezeichnung für den Schläger)"
+    },
+    {
+      "number": 6,
+      "question": "Tight End",
+      "answer": "AMERICAN FOOTBALL"
+    },
+    {
+      "number": 7,
+      "question": "Wedge",
+      "answer": "GOLF"
+    },
+    {
+      "number": 8,
+      "question": "Gedränge",
+      "answer": "RUGBY"
+    },
+    {
+      "number": 9,
+      "question": "Oche",
+      "answer": "DARTs"
+    },
+    {
+      "number": 10,
+      "question": "Inning",
+      "answer": "BASEBALL / SOFTBALL"
+    }
+  ],
+  "schemaVersion": 1
+}

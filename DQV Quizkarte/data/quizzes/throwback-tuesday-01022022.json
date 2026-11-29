@@ -1,0 +1,62 @@
+{
+  "id": "throwback-tuesday-01022022",
+  "date": "2022-02-01",
+  "title": "Throwback Tuesday - 01.02.2022",
+  "intro": "226 Quizzerinnen und Quizzer spielten im Januar 2017 den Deutschland-Cup von Pascal Bothe und konnten dabei im Schnitt jede dritte Frage korrekt beantworten. Ein ähnliches – gut möglich auch ein besseres – Ergebnis dürfte in der heutigen Zehnerauswahl aus dem damaligen Set für euch möglich sein. Einfach mal ausprobieren!",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2022/02/throwback-tuesday-01022022",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/throwback-tuesday-01022022-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Wie viele Jahre dauerte der Krieg, der aus preußischer Sicht auch als Dritter Schlesischer Krieg bezeichnet wird?",
+      "answer": "7"
+    },
+    {
+      "number": 2,
+      "question": "Welcher DAX-Konzern vertreibt seine Produkte unter anderem unter den Markennamen Persil, Somat, Schwarzkopf, Fa, Pritt und Pattex?",
+      "answer": "Henkel"
+    },
+    {
+      "number": 3,
+      "question": "Welcher nordische Gott wird fast ausschließlich mit dem Attribut Mjölnir dargestellt?",
+      "answer": "Thor / Donar"
+    },
+    {
+      "number": 4,
+      "question": "Welcher titelgebende Charakter von Gotthold Ephraim Lessing antwortet auf die Frage nach der wahren Religion mit der Ringparabel?",
+      "answer": "Nathan (der Weise)"
+    },
+    {
+      "number": 5,
+      "question": "Eines der meistadaptierten klassischen Stücke aller Zeiten ist der Kanon von Pachelbel. Mehr oder weniger deutliche Anleihen finden sich beispielsweise in den Songs „Go West“, „C U When You Get There“, „Streets of London“ und „Basket Case“. In welcher Tonart wurde der Kanon komponiert?",
+      "answer": "D-Dur"
+    },
+    {
+      "number": 6,
+      "question": "Welche Serie aus dem Jahr 2015 um jugendliche Patienten des fiktiven Albertus-Klinikums, die erste eigenproduzierte Serie von VOX überhaupt, wurde im Jahr 2016 aufgrund des großen Erfolges um eine zweite Staffel verlängert?",
+      "answer": "Club der roten Bänder"
+    },
+    {
+      "number": 7,
+      "question": "Wie viel Volt beträgt die Netzspannung in Deutschland?",
+      "answer": "230"
+    },
+    {
+      "number": 8,
+      "question": "Die Fußballnationalmannschaft der Herren welchen Landes stand am häufigsten in einem WM-Finale?",
+      "answer": "Deutschland"
+    },
+    {
+      "number": 9,
+      "question": "Welches ist das sowohl nach Fläche als auch nach Einwohnerzahl drittgrößte deutsche Bundesland?",
+      "answer": "Baden-Württemberg"
+    },
+    {
+      "number": 10,
+      "question": "Mit welcher deutschen Stadt können mindestens 44 Nobelpreisträger in Verbindung gebracht werden, die meisten davon aus der ersten Hälfte des 20. Jahrhunderts, darunter Robert Koch, Max Planck, Gustav Hertz, Werner Heisenberg und Otto Hahn?",
+      "answer": "Göttingen"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-26022026",
+  "date": "2026-02-26",
+  "title": "10 am Donnerstag - 26.02.2026",
+  "intro": "Vor genau vier Wochen begann Florian Wittemann an dieser Stelle den ersten Teil seines Projekts, alle Elemente des Periodensystems zum Gegenstand einer Quizfrage zu machen. Heute nun wünschen wir euch viel Vergnügen mit dem zweiten Teil rund um die Elemente 11 bis 20! (Und keine Sorge, auch diesmal gilt, dass man kein Chemie-Nerd sein muss, um alles beantworten zu können.)",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2026/02/10-am-donnerstag-26022026",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-26022026-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Element 11: Natrium (Na). Der 2021 erschienene Thriller Natriumchlorid von Jussi Adler-Olsen erzählt den 9. Fall welches Ermittlers?",
+      "answer": "Carl MØRCK"
+    },
+    {
+      "number": 2,
+      "question": "Element 12: Magnesium (Mg). In Form von Magnesiumcarbonat, kurz Magnesia, in diversen Sportarten wir zum Beispiel Reckturnen beliebt, um Feuchtigkeit zu binden. Welcher Deutsche konnte denn bei den Olympischen Spielen 2016 Gold am Reck holen?",
+      "answer": "Fabian HAMBÜCHEN"
+    },
+    {
+      "number": 3,
+      "question": "Element 13: Aluminium (Al). Aluminium ist der wohl bekannteste Leichtbauwerkstoff und wird entsprechend als wichtiger Faktor der Nachhaltigkeit genannt. Sowohl das Recycling als auch die Gewinnung sind aber mit großer Umweltbelastung verbunden. Welchen farbigen Namen hat der Bauxitrückstand, der bei der Aluminiumgewinnung aus Bauxit entsteht und dessen Deponierung bzw. Entsorgung in einigen Ländern wie z. B. Brasilien eine große Umweltbelastung darstellt?",
+      "answer": "ROTSCHLAMM"
+    },
+    {
+      "number": 4,
+      "question": "Element 14: Silicium (Si). Silicium ist wichtig für die Halbleiter- und Mikrochip-Technologie und daher auch namensgebend für das Silicon Valley. Welcher dort ansässige Technikgigant knackte im Oktober 2025 als erstes Unternehmen einen Börsenwert von 5 Billionen US-Dollar?",
+      "answer": "NVIDIA Corporation"
+    },
+    {
+      "number": 5,
+      "question": "Element 15: Phosphor (P). Das Lied Phosphormann ist von welchem deutschen Künstler? Es befindet sich auf dem Album SOS . Das erste S steht dabei für „Save“, die beiden anderen Buchstaben sind die Initialen des Gesuchten.",
+      "answer": "Oliver Marc „Olli“ SCHULZ"
+    },
+    {
+      "number": 6,
+      "question": "Element 16: Schwefel (S). Schwefel ist vor allem für seinen penetranten Geruch bekannt, welcher altem Volksglauben nach auf Dämonen und Eingänge zur Hölle hinweist. Wie werden dämonischen Gestalten, deren Verbreitung vor allem in Kanada (Ursprünge in der Anishinabe-Kultur) sein soll, genannt? Sie ergreifen Besitz von Menschen, treiben diese in den Wahnsinn und machen sie zu Kannibalen.",
+      "answer": "WENDIGO"
+    },
+    {
+      "number": 7,
+      "question": "Element 17: Chlor (Cl). Heute wird Chlor vielseitig in der Industrie und Medizin verwendet. In der Geschichte wurde Chlorgas aber auch als chemische Waffe eingesetzt. In welchem Konflikt war dies das erste Mal der Fall? Aufgrund der speziellen Kriegsführung dieses Konfliktes war Chlorgas aufgrund seiner hohen Dichte hier besonders effektiv.",
+      "answer": "ERSTER WELTKRIEG (Anmerkung: Das Gas sammelte sich in den Schützengräben an.)"
+    },
+    {
+      "number": 8,
+      "question": "Element 18: Argon (Ar). Lässt man den letzten Buchstaben weg, landet man beim Film Argo von und mit Ben Affleck. Dieser erzählt die Geschichte einer geheimen CIA-Operation, in welcher unter dem Deckmantel eines Filmdrehs Geiseln befreit wurden. In welchem Land geschah dies?",
+      "answer": "Islamische Republik IRAN"
+    },
+    {
+      "number": 9,
+      "question": "Element 19: Kalium (K). Kalium ist ein für den Menschen essentieller Mineralstoff und sollte daher ausreichend durch Nahrung aufgenommen werden. Guter Lieferant sind hier Bananen und für die Aufnahme bietet sich ein Bananensplit an. Während dieser in Deutschland üblicherweise nur mit Schokosoße serviert wird, sind in der klassischen US-Variante noch Erdbeer- sowie welcher weitere Fruchtsirup enthalten?",
+      "answer": "ANANASsirup"
+    },
+    {
+      "number": 10,
+      "question": "Element 20: Calcium (Ca). Ebenfalls sehr wichtig für den menschlichen Körper, vor allem für die Knochen. Babys haben mehr Knochen als Erwachsene, da diese zum Teil noch zusammenwachsen. Dies ist vor allem im Schädel so, dass dieser bei der Geburt noch flexibler ist. Wie wird der dabei noch nicht durch knöcherne oder knorpelige Strukturen umfassten Bereich des Schädels von Neugeborenen genannt? Gesucht ist der Überbegriff für alle diese Stellen.",
+      "answer": "FONTANELLEn"
+    }
+  ],
+  "schemaVersion": 1
+}

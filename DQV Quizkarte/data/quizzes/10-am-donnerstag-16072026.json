@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-16072026",
+  "date": "2026-07-16",
+  "title": "10 am Donnerstag - 16.07.2026",
+  "intro": "Wissenschaft ist bei vielen Quizzern eine eher unpopuläre Kategorie. Heute wandern wir mit Jörg Schenk durch die Medizin. Viel Freude, und bleibt gesund!",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2026/07/10-am-donnerstag-16072026",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-16072026-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Am 1. Dezember 1981 klassifizierte die amerikanische Gesundheitsbehörde CDC eine neue Krankheit, die seit kurzem gehäuft auftrat: AIDS. Wofür steht eigentlich das A in AIDS?",
+      "answer": "ACQUIRED (vollständig: acquired immune deficiency syndrome )"
+    },
+    {
+      "number": 2,
+      "question": "Wie heißt das radiologische Verfahren, das als Vorsorgeuntersuchung für Brustkrebs regelmäßig empfohlen wird?",
+      "answer": "MAMMOGRAPHIE"
+    },
+    {
+      "number": 3,
+      "question": "Das Hormon Adrenalin wird in der Rinde welches Organs gebildet?",
+      "answer": "NEBENNIERE / GLANDULA ADRENALIS / GLANDULA SUPRARENALIS"
+    },
+    {
+      "number": 4,
+      "question": "Skorbut trat früher häufig bei Seefahrern auf. Der Mangel an welcher Substanz ist die Ursache dieser Erkrankung?",
+      "answer": "VITAMIN C / ASCORBINSÄURE"
+    },
+    {
+      "number": 5,
+      "question": "In welchem Organ wird die Gallenflüssigkeit, die eine wichtige Rolle bei der Fettverdauung spielt, produziert? Die Gallenblase ist es nicht, dort wird die Gallenflüssigkeit anschließend gespeichert.",
+      "answer": "LEBER / HEPAR / IECUR"
+    },
+    {
+      "number": 6,
+      "question": "Welches Hormon wirkt als Antagonist für das Hormon Glucagon?",
+      "answer": "INSULIN / INSULINUM / INSULINHORMON / INSELHORMON"
+    },
+    {
+      "number": 7,
+      "question": "Als erste Impfung gegen Gebärmutterhalskrebs wurde vor ca. 20 Jahren eine HPV-Impfung eingeführt. Sie beruht auf Erkenntnissen des Nobelpreisträgers und langjährigen Direktors des Deutschen Krebsforschungszentrums in Heidelberg, Harald zur Hausen. Wofür steht bei HPV das P?",
+      "answer": "PAPILLOMa (vollständig: humane Papillomviren oder humane Papillomaviren )"
+    },
+    {
+      "number": 8,
+      "question": "Umgangssprachlich spricht man von Blinddarm-Operation. Was wird dabei aber eigentlich entfernt?",
+      "answer": "WURMFORTSATZ / APPENDIX veriformis"
+    },
+    {
+      "number": 9,
+      "question": "Die Prägung der T-Zellen (oder T-Lymphozyten) im Immunsystem erfolgt in welchem Organ, von dessen aus dem Griechischen stammenden Namen der Begriff T-Zellen abgeleitet ist?",
+      "answer": "THYMUSdrüse / BRIES"
+    },
+    {
+      "number": 10,
+      "question": "Wie nennt man fachsprachlich eine Unverträglichkeit gegen Gluten?",
+      "answer": "ZÖLIAKIE"
+    }
+  ],
+  "schemaVersion": 1
+}

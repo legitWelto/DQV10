@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-07012021",
+  "date": "2021-01-07",
+  "title": "10 am Donnerstag - 07.01.2021",
+  "intro": "Heute startet auch der Donnerstag in das Quiz-Jahr 2021! Manche Themen in dieser Rubrik sind sehr weit gefasst, heute wird es etwas fokussierter - Michelle Kaltenecker bringt uns allerlei Wissenswertes rund um das Blut näher:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2021/01/10-am-donnerstag-07012021",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-07012021-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Wieviel Blut fließt durchschnittlich durch einen erwachsenen Menschen mit 60 - 80 kg Gewicht? Hier ist natürlich keine genaue Mengenangabe möglich, aber die meisten Quellen bewegen sich in einem 1,5 Liter \"breiten\" Korridor.",
+      "answer": "4,5 - 6 Liter"
+    },
+    {
+      "number": 2,
+      "question": "Unser Blut besteht zu etwa 45% aus festen Bestandteilen, den Blutzellen. Wie heißen die drei Gruppen von Blutzellen?",
+      "answer": "Erythrozyten, Leukozyten, Thrombozyten"
+    },
+    {
+      "number": 3,
+      "question": "Die Erythrozyten bilden mit etwa 4,6 - 5,2 Milliarden pro Milliliter Blut die größte Gruppe, wodurch das Blut auch die rote Farbe hat. Doch welcher Inhaltsstoff verleiht ihnen ihre rote Farbe?",
+      "answer": "Hämoglobin"
+    },
+    {
+      "number": 4,
+      "question": "Zu den wichtigen Aufgabe der Erythrozyten zählt der Transport zweier Gase in den Körper bzw. in die Lunge. Welche beiden Gase sind gemeint?",
+      "answer": "Sauerstoff und Kohlendioxid / Kohlenstoffdioxid"
+    },
+    {
+      "number": 5,
+      "question": "Mit 150 - 400 Millionen pro Milliliter Blut bilden die Thrombozyten die zweitgrößte Gruppe der Blutzellen. Sie haben welche (Haupt-)Aufgabe, die fachsprachlich als primäre Hämostase bezeichnet wird?",
+      "answer": "(physiologische) Blutstillung"
+    },
+    {
+      "number": 6,
+      "question": "Die kleinste Gruppe der Blutzellen bilden mit 4 - 10 Millionen pro Milliliter Blut die Leukozyten. Wegen ihrer besonderen Aufgabe sind sie nicht nur im Blut, sondern auch im Gewebe zu finden und werden auch unsere \"Körperpolizei\" genannt. Zu welchem System des Körpers gehören sie demnach?",
+      "answer": "Immunsystem"
+    },
+    {
+      "number": 7,
+      "question": "Ca. 55% des Blutes ist eine klare, gelbliche Flüssigkeit. Wie heißt diese?",
+      "answer": "Blutplasma"
+    },
+    {
+      "number": 8,
+      "question": "Es ist mit einem Anteil von über 50% das am häufigsten vorkommende Eiweiß in der in Frage 7 erfragten Flüssigkeit. Vor allem ist es für den Transport von Stoffwechselprodukten von großer Bedeutung und ist an der Stabilisierung des Flüssigkeitsaushaltes des Körpers beteiligt. Unter welchem Namen ist dieses Körpereiweiß bekannt?",
+      "answer": "Albumin"
+    },
+    {
+      "number": 9,
+      "question": "Eine weitere wichtige Eiweißgruppe, welche ebenfalls in der Flüssigkeit vorkommt, hat eine ähnliche Aufgabe wie die Leukozyten. Sie fangen in den Körper eingedrungene Krankheitserreger ab und machen sie unschädlich. Wie werden diese Immunglobuline aufgrund ihrer Aufgabe genannt?",
+      "answer": "Antikörper"
+    },
+    {
+      "number": 10,
+      "question": "Eine andere wichtige Gruppe der Bluteiweiße sind zusammen mit den Thrombozyten für die Gerinnung zuständig. Wie lautet der Oberbegriff dieser Bluteiweiße?",
+      "answer": "Gerinnungsfaktoren"
+    }
+  ],
+  "schemaVersion": 1
+}

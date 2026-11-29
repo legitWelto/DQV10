@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-01122019",
+  "date": "2019-12-01",
+  "title": "10 der Woche - 01.12.2019",
+  "intro": "Der letzte Spezial-Cup des Jahres 2019 wird sich um das Thema \"Wissenschaft\" drehen. Möglicherweise als kleines Training dafür präsentiert Euch heute Peter Wien diese zehn Fragen:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2019/12/10-der-woche-01122019",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-01122019-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Der gesuchte deutsche Wissenschaftler (1811 - 1899) war in vielen Bereichen tätig. Er fand unter anderem ein Mittel gegen Arsenvergiftungen und entwickelte zusammen mit Gustav Kirchhoff die Spektralanalyse. Den meisten dürfte sein Name allerdings aus dem Chemieunterricht bekannt sein, weil er ein wichtiges Labor-Utensil perfektionierte. Wie heißt er?",
+      "answer": "Robert Wilhelm Eberhard Bunsen"
+    },
+    {
+      "number": 2,
+      "question": "Welchen Gegenstand, der eigentlich auf keinem Kindergeburtstag fehlen darf, erfand der Physiker Michael Faraday zufällig 1824 beim Experimentieren mit Rohgummi und Wasserstoff?",
+      "answer": "Luftballon"
+    },
+    {
+      "number": 3,
+      "question": "In Tropfsteinhöhlen wachsen Stalagmiten von unten nach oben und Stalaktiten von oben nach unten. Wie nennt man die Gebilde, die durch das Zusammenwachsen von Stalagmiten und Stalaktiten entstehen?",
+      "answer": "Stalagnaten (auch: Sintersäulen)"
+    },
+    {
+      "number": 4,
+      "question": "​4. Der Name welcher Substanz(en), für deren Entdeckung 1945 ein Nobelpreis an einen Schotten verliehen wurde, leitet sich vom lateinischen Begriff für „Pinselschimmel“ ab?",
+      "answer": "Penicillin(e) / Penizillin(e)"
+    },
+    {
+      "number": 5,
+      "question": "Ein 2014 verstorbener Hollywood-Star glänzte unter anderem in zwei Rollen als Arzt; die beiden Filme aus den Jahren 1990 und 1998 erzählten eine wahre Geschichte nach. Bekannt wurde er allerdings schon 1978 in der Titelrolle einer Sitcom mit Science-Fiction-Elementen. Wie hieß er?",
+      "answer": "Robin McLaurin Williams"
+    },
+    {
+      "number": 6,
+      "question": "Der unblutig gemessene Blutdruck wird nach dem Entdecker der dazu genutzten Methode mit \"RR\" abgekürzt. Wie heißt dieser italienische Mediziner?",
+      "answer": "Scipione Riva-Rocci"
+    },
+    {
+      "number": 7,
+      "question": "James Joyce prägte in seinem Werk Finnegans Wake einen Begriff, der in der Physik für eine bestimmte Art von Elementarteilchen Anwendung fand. Wie werden in diesem Roman \"schemenhafte Wesen\" bezeichnet?",
+      "answer": "Quarks"
+    },
+    {
+      "number": 8,
+      "question": "Nicht nur bei der Steinlaus (Petrophaga lorioti) ist in wissenschaftlichen Namen von Tieren oft der Name des Entdeckers enthalten. Aber auf wen geht diese Systematik der binären Nomenklatur (bei Tieren und Pflanzen) zurück?",
+      "answer": "Carl von Linné (latinisiert: Carolus Linnaeus; vor der Erhebung in den Adelsstand: Carl Nilsson Linnæus)"
+    },
+    {
+      "number": 9,
+      "question": "Endoskopische Eingriffe, Schlüssellochchirurgie und roboterassistierte Operationen verdrängen zunehmend den früheren „Goldstandard“ offener Operationen. Mit welchem zusammengesetzten Adjektiv, welches wahrscheinlich eigens dafür kreiert wurde, kann man diese Verfahren beschreiben?",
+      "answer": "minimalinvasiv"
+    },
+    {
+      "number": 10,
+      "question": "In Stellenanzeigen findet man immer häufiger Abkürzungen. Was eine MTA ist, dürfte mittlerweile bekannt sein (medizinisch-technische Assistentin); ein oder eine SoFa ist kein Sitzmöbel, sondern ein/e Sozialversicherungsfachangestellte/r; Insider kennen wahrscheinlich auch HFWs als Handelsfachwirte. Aber für welchen Ausbildungsberuf ist MATSE die Abkürzung?",
+      "answer": "Mathematisch-technische/r Softwareentwickler/in"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-05042026",
+  "date": "2026-04-05",
+  "title": "10 der Woche - 05.04.2026",
+  "intro": "Wir wünschen euch allen fröhliche Ostern! Und nachdem wir natürlich hoffen, dass euch der Osterhase nicht vergessen hat, geht Steffen Löwe auch im Quiz mit euch auf große EIER-Suche: Jede der zehn gesuchten Antworten aus den zehn Kategorien des DQV enthält im Deutschen irgendwo die Buchstabenfolge EIER. Viel Vergnügen!",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2026/04/10-der-woche-05042026",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-05042026-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Welchen Titel trug der mächtigste Hofbeamte im Frankenreich? Im 7. Jahrhundert stieg er anstelle des Königs zum eigentlichen Machthaber des Reiches auf, bis Pippin der Jüngere, der letzte Träger des gesuchten Amtes, 751 den letzten Merowingerkönig absetzte und sich selbst zum König erhob.",
+      "answer": "HAUSMEIER / MAIORDOMUS"
+    },
+    {
+      "number": 2,
+      "question": "Zu den bekanntesten Marken welches DAX-Konzerns mit Sitz in Hamburg gehören Drogerieprodukte wie Nivea, Labello und Hansaplast, aber zum Beispiel auch Tesafilm?",
+      "answer": "BEIERSDORF Aktiengesellschaft"
+    },
+    {
+      "number": 3,
+      "question": "Welches architektonische Element wurde an gotischen Kathedralen oft figürlich ausgearbeitet, und zwar zumeist in Form monströser Mischwesen? In Disneys Der Glöckner von Notre-Dame erwachen sie – wenn auch wohl nur in Quasimodos Fantasie – zum Leben.",
+      "answer": "WASSERSPEIER / GARGOUILLE / GARGOYLE"
+    },
+    {
+      "number": 4,
+      "question": "Welches Stück von 1746 gilt als das bekannteste Werk von Carlo Goldoni sowie als Höhepunkt der Commedia dell'arte? Die Hauptfigur Truffaldino arbeitet darin heimlich sowohl für die als Mann verkleidete Beatrice als auch für ihren Geliebten Florindo.",
+      "answer": "Der DIENER ZWEIER HERREN / Originaltitel: Il SERVITORE DI DUE PADRONI"
+    },
+    {
+      "number": 5,
+      "question": "Welche Band um Frontmann Friedel Geratsch gehörte zu den prägenden Namen der Neuen Deutschen Welle? Sie forderte unter anderem Besuchen Sie Europa (solange es noch steht) , noch bekannter ist sie aber für ein Lied, in dem eine Krankenschwester einen Riesenschreck bekommt.",
+      "answer": "GEIER STURZFLUG (Anmerkung: Gemeint ist der Hit Bruttosozialprodukt , mit dem die Gruppe 1983 die Spitze der Charts in Deutschland, Österreich und der Schweiz erreichte.)"
+    },
+    {
+      "number": 6,
+      "question": "Die Todesmeldung welches ewigen Verlierers war ein Running Gag bei RTL Samstag Nacht ? Stefan Jürgens verlas dabei stets einen Nachruf, in dem der fiktive Gesuchte zunächst als „Deutschlands wohl erfolglosester...“ in den unterschiedlichsten Betätigungsfeldern vorgestellt und anschließend sein absurder Lebenslauf nachgezeichnet wurde.",
+      "answer": "Karl RANSEIER"
+    },
+    {
+      "number": 7,
+      "question": "Welche europäische NUTS-2-Region ist in kulinarischer Hinsicht vor allem für ihr Kürbiskernöl bekannt?",
+      "answer": "STEIERMARK (Anmerkung: NUTS, ausgeschrieben Nomenclature des unités territoriales statistiques , ist ein hierarchisches System der räumlichen Gebietseinheiten in der Europäischen Union. In Deutschland sind die Länder die höchste statistische Ebene – NUTS-1 –, im deutlich kleineren Österreich nur die zweite, so ist zum Beispiel die Steiermark eine NUTS-2-Region und wird zugleich gemeinsam mit dem benachbarten Kärnten zur NUTS-1-Region „Südösterreich“ zusammengefasst. „Steirisches Kürbiskernöl“ ist nach EU-Recht eine geschützte geografische Angabe.)"
+    },
+    {
+      "number": 8,
+      "question": "Wer brachte das Kunststück fertig, im Laufe seiner Karriere zwar kein einziges Weltcuprennen im Riesenslalom zu gewinnen, in dieser Disziplin aber sowohl Weltmeister (1985) als auch Olympiasieger (1994) zu werden? Seine Spezialdisziplin war ansonsten vor allem der Super-G, auch dort gewann er 1994 olympisches Gold.",
+      "answer": "Markus WASMEIER"
+    },
+    {
+      "number": 9,
+      "question": "Welches kleine, dank seines hellsten Sterns Wega aber durchaus auffällige Sternbild können wir in Sommernächten hierzulande fast genau über unseren Köpfen bewundern?",
+      "answer": "LEIER / LYRA"
+    },
+    {
+      "number": 10,
+      "question": "Welcher Philosoph, Theologe und Pädagoge gilt als wichtige Geistesgröße der deutschen Romantik und dank seiner Schrift Über die Religion (1799) als „Kirchenvater des 19. Jahrhunderts“? Bedeutung für die deutsche Geistesgeschichte hat er auch als Platon-Übersetzer.",
+      "answer": "Friedrich Daniel Ernst SCHLEIERMACHER"
+    }
+  ],
+  "schemaVersion": 1
+}

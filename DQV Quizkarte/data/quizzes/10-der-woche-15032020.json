@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-15032020",
+  "date": "2020-03-15",
+  "title": "10 der Woche - 15.03.2020",
+  "intro": "Seebären bitte vortreten - heute präsentiert Euch Detlef Flemming zehn Fragen rund um die Seefahrt :",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2020/03/10-der-woche-15032020",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-15032020-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Die Steuerbordseite an Bord eines Schiffes ist vom Heck zum Bug gesehen die rechte Seite. Welche Farbe hat aber das Steuerbordpositionslicht?",
+      "answer": "grün"
+    },
+    {
+      "number": 2,
+      "question": "An Bord eines Handels- oder eines Marineschiffes ist einiges anders als an Land. Kuchen und besonders gutes Essen gibt es am sogenannten \"Seemannssonntag\". An welchem Wochentag wird er zelebriert?",
+      "answer": "Donnerstag"
+    },
+    {
+      "number": 3,
+      "question": "Auch die Sprache ist anders. Welcher wie eine europäische Hauptstadt klingender Ruf wird z.B. als Warnung oder Ersatz für \"Achtung!\" verwendet?",
+      "answer": "Wahrschau!"
+    },
+    {
+      "number": 4,
+      "question": "Seeleute gelten als abergläubisch. Ein Leuchten der Segel bei einem Gewitter deutetet sie als gutes Zeichen und benannten es nach einem aus Antiochia stammenden Schutzpatron. Welchen Namen gaben sie diesem Phänomen?",
+      "answer": "Elmsfeuer / Sankt-Elms-Feuer / Eliasfeuer (nach Erasmus, Elmo bzw. Ermo von Antiochia)"
+    },
+    {
+      "number": 5,
+      "question": "\"England expects that every man will do his duty\" (deutsch: „England erwartet, dass jeder Mann seine Pflicht tun wird“) war das Flaggensignal, das welcher berühmte Admiral vor Beginn der Schlacht vor Trafalgar setzte?",
+      "answer": "Horatio Nelson, 1. Viscount Nelson, Herzog von Bronte"
+    },
+    {
+      "number": 6,
+      "question": "1492 erreichte Christoph Kolumbus offiziell Amerika . Seinen Fuß setzte er jedoch nicht auf das amerikanische Festland. Dies schaffte erst 1497 Giovanni Caboto. Doch wie hieß sein Schiff, welches als Nachbau im Hafen von Bristol zu besichtigen ist und sich seinen englischsprachigen Namen mit einem der vier Evangelisten teilt?",
+      "answer": "The Matthew"
+    },
+    {
+      "number": 7,
+      "question": "Das Schulschiff der deutschen Bundesmarine wurde nach dem Künstlernamen des Hamburger Schriftstellers Johann Wilhelm Kinau benannt. Unter welchem Namen wurde er bekannt?",
+      "answer": "Gorch Fock"
+    },
+    {
+      "number": 8,
+      "question": "Der Schriftsteller aus Frage sieben starb 1916 bei der größten Flottenschlacht zwischen Großkampschiffen, die überwiegend bei Tag ausgefochten wurde. Wie wird diese Schlacht genannt?",
+      "answer": "Skagerrakschlacht"
+    },
+    {
+      "number": 9,
+      "question": "1928 veröffentlichte Walt Disney den ersten Tonfilm mit Micky Maus. Darin arbeitet Micky unter Kapitän Karlo auf einem Dampfboot. Wie heißen der Film bzw. das Schiff?",
+      "answer": "Steamboat Willie"
+    },
+    {
+      "number": 10,
+      "question": "Die Schiffe der US-Navy erkennt man an der Abkürzung „USS“ für „United States Ship“. Für was steht die Abkürzung „FGS“ bei der deutschen Bundesmarine?",
+      "answer": "Federal Geman Ship"
+    }
+  ],
+  "schemaVersion": 1
+}

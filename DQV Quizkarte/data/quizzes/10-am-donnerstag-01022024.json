@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-01022024",
+  "date": "2024-02-01",
+  "title": "10 am Donnerstag - 01.02.2024",
+  "intro": "Heute verzichten wir auf jedes schlüpfrige Wortspiel und nehmen Euch mit nach Draußen, wo Sascha Karasch ein Nest voller Fragen zu Vögeln aller Art aufgebaut hat:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2024/02/10-am-donnerstag-01022024",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-01022024-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Fast 120.000 Menschen haben bei der Wahl zum Vogel des Jahres 2024 mitgemacht – und dabei am häufigsten den Kiebitz gewählt. Der \"Gaukler der Lüfte\" gewann mit 27,8 % der Stimmen vor welcher kleinen Eulenart, die mit 22,9 % auf Platz 2 landete? Den gesuchten Vogel könnt Ihr übrigens auch im Geldbeutel auf der Rückseite einer 1-Euro-Münze finden.",
+      "answer": "Steinkauz / Athene noctua (auf der Rückseite der griechischen 1-Euro-Münze)"
+    },
+    {
+      "number": 2,
+      "question": "Welcher Vogel, der vielleicht auch wegen seiner auffälligen \"Haarpracht\" punkten konnte, war 2022 \"Vogel des Jahres\" und somit Vorgänger des Braunkehlchens im Jahr 2023?",
+      "answer": "Wiedehopf / Upupa epops"
+    },
+    {
+      "number": 3,
+      "question": "\"Vogel des Jahres 2008\" wurde der Kuckuck, der dafür bekannt ist, seine Gelege nicht selbst zu bebrüten, sondern von Ersatzeltern (Wirten) ausbrüten zu lassen, die auch die anschließende Fütterung und Führung der meist artfremden Jungtiere übernehmen. Welcher Begriff steht in der Zoologie für dieses Verhalten?",
+      "answer": "Brutparasitismus"
+    },
+    {
+      "number": 4,
+      "question": "Mit gerade einmal vier bis sieben Gramm Körpergewicht gilt welche Vogelart als die leichteste Europas? Der deutsche Name setzt sich aus einer Jahreszeit, einem Edelmetall und einem \"Imbissgericht\" zusammen.",
+      "answer": "Wintergoldhähnchen / Regulus regulus"
+    },
+    {
+      "number": 5,
+      "question": "Die Vogelwelt lässt sich grob einteilen in jene Exemplare, die ganzjährig im selben Territorium verbleiben und jene, die verschiedene Jahreszeiten an unterschiedlichen Orten verbringen. Wie werden diese beiden Gruppen jeweils bezeichnet?",
+      "answer": "Standvögel und Zugvögel / auch: Strichvögel (diese verlassen im Winter ihr Brutgebiet, ziehen aber nicht nach Süden)"
+    },
+    {
+      "number": 6,
+      "question": "Caprimulgus europaeus ist einer von nur zwei in Europa vorkommenden Vertretern der Nachtschwalben. Seine Bezeichnung geht auf Plinius den Älteren zurück und bezieht sich darauf, dass der Vogel des Nachts angeblich bestimmten Nutztieren die Milch ausgesaugt haben soll. Welchen eigentümlichen deutschen Namen hat dieser Vogel?",
+      "answer": "Ziegenmelker"
+    },
+    {
+      "number": 7,
+      "question": "Wie heißt eine besondere Flugtechnik, die einige Vogelarten - z.B. häufig Turmfalken - bei ihrer Beutesuche bzw. beim Nahrungserwerb einsetzen? Dabei bleibt die Position des Vogels in Bezug auf den Boden für längere Zeit unverändert und der Körper wird dabei bis zum Sturzflug Richtung Beute aufrecht gehalten.",
+      "answer": "Rüttelflug / Rütteln / Standschwebeflug"
+    },
+    {
+      "number": 8,
+      "question": "Zu welcher ruffreudigen Familie der Kranichvögel gehören das Blässhuhn oder der Wachtelkönig?",
+      "answer": "Rallen / Rallidae"
+    },
+    {
+      "number": 9,
+      "question": "Mauersegler (Apus apus) verbringen nahezu ihr ganzes Leben im Flug: Sie fressen, paaren sich und schlafen sogar größtenteils in der Luft. Wie man da oben rasten kann? Ganz einfach: Man gleitet in hohen Luftschichten (bis zu 3.000 m Höhe) einfach lange Zeit ohne Flügelschlag dahin. Welche Körperregion fällt daher bei Mauerseglern aufgrund äußerst geringer Nutzung im Vergleich zur Gesamtgröße nur sehr klein aus? Dies schlägt sich übrigens auch im wissenschaftlichen Namen dieser Vögel nieder.",
+      "answer": "Beine und Füße (apous = keine Füße)"
+    },
+    {
+      "number": 10,
+      "question": "Die Rufe der Goldammer sind sehr häufig zu vernehmen. Sie werden lautmalerisch mit tsr , zik oder zrk umschrieben. Der Gesang dagegen besteht aus einer Serie kurzer Einleitungstöne und einem gedehnten Schlussteil. Welches Detail kann man anhand der kleinen Pause zwischen dem \" Ti-ti-ti-ti-ti-ti\" und dem folgenden \"Tüüüüüh\" erkennen, da diese kurz oder lang ausfallen kann?",
+      "answer": "das Alter der Vögel"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-am-donnerstag-02122021",
+  "date": "2021-12-02",
+  "title": "10 am Donnerstag - 02.12.2021",
+  "intro": "Seid Ihr bereit für einen kleinen Quiz-Marathon? Marco Cloodt rüstet Euch mit allerlei Wissenswertem rund um den über 40 Kilometer langen Lauf aus:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2021/12/10-am-donnerstag-02122021",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-am-donnerstag-02122021-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Der gängigsten Legende nach (historisch nicht belegt) lief 490 v. Chr. ein Bote von Marathon nach Athen, um der Bevölkerung vom Sieg des Athener Heeres gegen die Perser zu berichten. Mit der Botschaft hauchte er dort auch sein Leben aus. Wer gilt mit dieser Leistung als erster Marathonläufer der Geschichte?",
+      "answer": "Pheidippides / auch Thersippos, Eukles und Philippides"
+    },
+    {
+      "number": 2,
+      "question": "Eigentlich ist es kein Wunder, dass der Bote im Ziel tot zusammenbrach. So soll er zuvor schon von Athen aus mit einem - letztendlich vergeblichen - Hilfegesuch nach X gelaufen sein und somit innerhalb von fünf Tagen insgesamt annähernd 480 km absolviert haben. Wofür steht X?",
+      "answer": "Sparta"
+    },
+    {
+      "number": 3,
+      "question": "Unser Bote war von Beruf ein sogenannter „Hemerodromos“ was mit „der einen Tag lang Laufende“ oder „der täglich Laufende“ übersetzt werden kann. Auch heute wieder gibt es einen Trend, der Menschen jeden Tag laufen lässt. Wie heißt dieser Trend, bei dem man täglich eine Strecke von mindesten \"einer zusammenhängenden Meile\" (entspricht ca. 1,6 Kilometern) laufen soll?",
+      "answer": "Running Streak / Streak-Running / Streak-Laufen"
+    },
+    {
+      "number": 4,
+      "question": "Genug von der Antike - Wie heißt, der griechische Langstreckenläufer, der 1896 erster Marathonsieger der olympischen Spiele der Neuzeit wurde? Sein Nachname entspricht übrigens einem französischstämmigen Vornamen.",
+      "answer": "Spyridon Louis / Rufname auch: Spyros"
+    },
+    {
+      "number": 5,
+      "question": "1897 fand der erste Marathon auf deutschem Boden statt und führte von Paunsdorf nach Bennewitz und wieder zurück nach Paunsdorf. In der Nähe welcher Großstadt fand dieses Ereignis, bei dem 13 der 18 gestarteten Teilnehmer das Ziel erreichten, statt? Wer die sprachliche Parallele zwischen Bennewitz und demm immer mal wieder in den Nachrichten vertretenen Stadtteil Connewitz zieht, läuft in die richtige Richtung.",
+      "answer": "Leipzig"
+    },
+    {
+      "number": 6,
+      "question": "Der Marathon der Männer gehört seit 1896 durchgehend zum Programm der olympischen Spiele. Doch seit wann ist der Marathon der Frauen olympische Disziplin?",
+      "answer": "1984"
+    },
+    {
+      "number": 7,
+      "question": "1967 nahm Kathrine Switzer als erste Frau mit einer offiziellen Startnummer (welche sie allerdings nur mit einem Trick ergattern konnte) an einem Marathon teil. Beim traditionsreichen Marathon in welcher Stadt an der US-amerikanischen Ostküste gelang ihr diese Pionier-Leistung?",
+      "answer": "Boston"
+    },
+    {
+      "number": 8,
+      "question": "Zweimal hintereinander, nämlich 1976 in Montreal und 1980 in Moskau wurde ein deutscher Athlet Olympiasieger im Marathon. Eltern mit Mut sollten sich laut Sportreporter Heinz Florian Oertel an ihm ein Beispiel bei der Namensvergabe für ihre Neuankömmlinge nehmen. Wie hieß er?",
+      "answer": "Waldemar Cierpinski"
+    },
+    {
+      "number": 9,
+      "question": "In welcher Disziplin und bei welchem Ereignis konnte Heinrich Köberle zwischen 1984 (New York) und 1996 (Atlanta) drei Gold- und eine Silbermedaille über die Marathonstrecke gewinnen?",
+      "answer": "Rollstuhlmarathon bei den Paralympischen Spielen"
+    },
+    {
+      "number": 10,
+      "question": "Der aktuelle offizielle Weltrekord im Marathon der Männer liegt bei 2:01:39 h und wurde 2018 beim Berlin-Marathon von welchem Kenianer aufgestellt?",
+      "answer": "Eliud Kipchoge"
+    }
+  ],
+  "schemaVersion": 1
+}

@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-17032019",
+  "date": "2019-03-17",
+  "title": "10 der Woche - 17.03.2019",
+  "intro": "In der vergangenen Woche war am 14.03. der Tag einer besonderen mathematischen Konstante (3,14...) - aus diesem Anlass präsentiert uns Sebastian Küppers zehn Fragen rund um die Kreiszahl Pi:",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2019/03/10-der-woche-17032019",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-17032019-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Seine kommerziell erfolgreichste Single ist 1,40m , auch sein Album Kompass ohne Norden erreicht Gold-Status. Unter welchem zur Kategorie passenden Künstlernamen ist der Rapper Friedrich Kautz besser bekannt?",
+      "answer": "Prinz Pi"
+    },
+    {
+      "number": 2,
+      "question": "Bitte gerade stehen bleiben: Welche Provinz mit ca. 420.000 Einwohnern in 37 Gemeinden hat das Kfz-Kennzeichen „PI“?",
+      "answer": "Pisa"
+    },
+    {
+      "number": 3,
+      "question": "Bereits Archimedes schaffte es damals, Pi durch einen Bruch anzunähern, dessen Nenner einstellig ist. Deshalb wird der Pi-Annäherungstag an welchem Datum gefeiert?",
+      "answer": "22. Juli (22/7 war die Annäherung)"
+    },
+    {
+      "number": 4,
+      "question": "Eine wirklich faszinierende Geschichte: Das amorphe Energiewesen „Redjac“ tötet im 19. Jahrhundert 17 Frauen in London und wird als „Jack the Ripper“ bekannt. Im Jahr 2267 übernimmt es dann einen Computer. Damit das Wesen den Computer wieder verlässt, bekommt dieser den Befehl, die Zahl Pi bis auf die letzte Nachkommastelle zu berechnen. Aus welcher Serie stammt diese Handlung?",
+      "answer": "Raumschiff Enterprise / Star Trek"
+    },
+    {
+      "number": 5,
+      "question": "​5.1998 brachte er seinen ersten Spielfilm Pi heraus. 2011erhielt Regisseur Darren Aronofsky eine Oscar-Nominierung für einen Film, in dem Natalie Portman die oscarprämierte Hauptrolle spielte. Wie ist der Name des Werks?",
+      "answer": "Black Swan"
+    },
+    {
+      "number": 6,
+      "question": "Er berechnete die Kreiszahl Pi auf 35 Nachkommastellen genau und ließ sich diese auch auf seinen Grabstein gravieren. Deswegen wurde bis ins 19. Jahrhundert die Zahl Pi auch nach ihm (genauer: nach seinem Vornamen) benannt. Wie lautet dieser Vorname des deutsch-holländischen Mathematikers mit dem Nachnamen \"van Ceulen\", der 1540 in Hildesheim geboren wurde?",
+      "answer": "Ludolph"
+    },
+    {
+      "number": 7,
+      "question": "Jetzt eine ziemlich harte Frage: Die Reinheit wovon kann „PI“, „PII“ oder „PIII“ sein?",
+      "answer": "Diamanten"
+    },
+    {
+      "number": 8,
+      "question": "2015 veröffentlichte Spieleautor Matthias Cramer ein fruchtiges Kartenspiel, dessen Name an eine redensartliche Überschlagsrechnung erinnert. Wie lautet der Titel des Spiels?",
+      "answer": "Pi mal Pflaumen"
+    },
+    {
+      "number": 9,
+      "question": "Ohne langes Warten kommen wir nun zur nächsten Frage. Jugendliche sollten einen günstigen Computer zum Experimentieren und Erlernen des Programmierens bekommen. Deswegen wurde im Auftrag einer britischen Stiftung ein Einplatinencomputer entwickelt, der hauptsächlich mit der Programmiersprache Python arbeiten soll. Wie lautet der ebenfalls fruchtige Name dieses Gerätes?",
+      "answer": "Raspberry Pi"
+    },
+    {
+      "number": 10,
+      "question": "Diese Abschluss-Frage ist echt der Hammer. 2002 erhielt der Autor des Romans Schiffbruch mit Tiger (im Original: Life of Pi ) den \"Man Booker Prize for Fiction\". Welcher kanadische Schriftsteller ist gesucht?",
+      "answer": "Yann Martel"
+    }
+  ],
+  "schemaVersion": 1
+}
