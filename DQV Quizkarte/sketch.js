@@ -38,11 +38,41 @@ function setup() {
   const canvas = createCanvas(windowWidth, canvasHeight());
   canvas.parent("canvas-wrap");
   textFont("Manrope, Segoe UI, sans-serif");
+  const picker = document.querySelector("#picker");
+  document.querySelector("#picker-toggle").addEventListener("click", () => {
+    if (picker.open) closeQuizPicker();
+    else openQuizPicker();
+  });
+  document.querySelector("#picker-close").addEventListener("click", closeQuizPicker);
+  picker.addEventListener("close", updatePickerToggle);
+  openQuizPicker();
   loadManifest();
 }
 
 function canvasHeight() {
-  return max(260, windowHeight - (windowWidth < 620 ? 390 : 370));
+  return max(260, windowHeight - (windowWidth < 620 ? 170 : 200));
+}
+
+function openQuizPicker() {
+  const picker = document.querySelector("#picker");
+  if (!picker.open) picker.showModal();
+  updatePickerToggle();
+  document.querySelector("#picker-close").focus();
+}
+
+function closeQuizPicker() {
+  const picker = document.querySelector("#picker");
+  if (picker.open) picker.close();
+  updatePickerToggle();
+  requestAnimationFrame(() => document.querySelector("#picker-toggle").focus());
+}
+
+function updatePickerToggle() {
+  const picker = document.querySelector("#picker");
+  const toggle = document.querySelector("#picker-toggle");
+  if (!picker || !toggle) return;
+  toggle.setAttribute("aria-expanded", String(picker.open));
+  toggle.textContent = picker.open ? "Auswahl schließen" : "Quiz wählen";
 }
 
 async function loadManifest() {
@@ -58,6 +88,9 @@ async function loadManifest() {
     renderYears();
     renderMonths();
     renderQuizzes();
+    if (document.querySelector("#picker").open) {
+      document.querySelector("#year-options button")?.focus();
+    }
     updateScoreboard();
     setMenuStatus(archive.quizzes.length
       ? "Wähle Jahr, Monat und Quiz. Die Fragen werden erst dann geladen."
@@ -209,6 +242,7 @@ async function selectQuiz(metadata) {
     loadingQuiz = false;
     resetQuiz(false);
     setMenuStatus(`„${quiz.title}“ ist bereit. Starte das Quiz auf der Karte.`);
+    closeQuizPicker();
   } catch (error) {
     if (request !== quizLoadRequest) return;
     loadingQuiz = false;
@@ -589,7 +623,7 @@ function drawChooseState() {
   fill(COLORS.ink);
   textAlign(CENTER, CENTER);
   textSize(18);
-  text("Wähle oben Jahr, Monat und Quiz aus.", width / 2, height / 2);
+  text("Öffne oben die Quiz-Auswahl.", width / 2, height / 2);
   fill(COLORS.muted);
   textSize(12);
   text("Die Fragen werden erst nach der Quiz-Auswahl geladen.", width / 2, height / 2 + 30);

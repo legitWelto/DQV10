@@ -16,29 +16,40 @@
           <span><strong>DQV</strong><small>10 DER WOCHE</small></span>
         </a>
         <div class="topbar-note"><span class="live-dot"></span> FRAGE FÜR FRAGE</div>
+        <button id="picker-toggle" class="picker-toggle" type="button" aria-haspopup="dialog" aria-controls="picker" aria-expanded="true">Quiz-Auswahl</button>
       </header>
-      <section id="picker" aria-label="Quiz auswählen">
-        <div id="scoreboard" aria-label="Dein Quizstand">
-          <div class="score-tile"><strong id="completed-count">0 / 0</strong><span>QUIZ GESPIELT</span></div>
-          <div class="score-tile"><strong id="total-score">0</strong><span>GESAMTPUNKTE</span></div>
-          <div class="score-tile"><strong id="average-score">–</strong><span>Ø BESTWERT</span></div>
+      <dialog id="picker" aria-labelledby="picker-heading">
+        <div class="picker-shell">
+          <div class="picker-heading">
+            <div>
+              <p class="picker-kicker">QUIZ-ARCHIV</p>
+              <h1 id="picker-heading">Quiz auswählen</h1>
+              <p class="picker-description">Wähle Jahr, Monat und Quiz. Die Fragen werden erst nach deiner Auswahl geladen.</p>
+            </div>
+            <button id="picker-close" class="picker-close" type="button" aria-label="Auswahl schließen">Schließen <span aria-hidden="true">×</span></button>
+          </div>
+          <div id="scoreboard" aria-label="Dein Quizstand">
+            <div class="score-tile"><strong id="completed-count">0 / 0</strong><span>QUIZ GESPIELT</span></div>
+            <div class="score-tile"><strong id="total-score">0</strong><span>GESAMTPUNKTE</span></div>
+            <div class="score-tile"><strong id="average-score">–</strong><span>Ø BESTWERT</span></div>
+          </div>
+          <div id="quiz-browser" aria-label="Quiz-Archiv: Jahr, Monat und Quiz">
+            <section class="menu-level" aria-labelledby="year-heading">
+              <h2 id="year-heading">1 · Jahr</h2>
+              <div class="menu-options" id="year-options" role="group" aria-label="Jahre"></div>
+            </section>
+            <section class="menu-level" aria-labelledby="month-heading">
+              <h2 id="month-heading">2 · Monat</h2>
+              <div class="menu-options" id="month-options" role="group" aria-label="Monate"></div>
+            </section>
+            <section class="menu-level" aria-labelledby="quiz-heading">
+              <h2 id="quiz-heading">3 · Quiz</h2>
+              <div class="menu-options quiz-options" id="quiz-options" role="group" aria-label="Quiz-Sets"></div>
+            </section>
+          </div>
+          <p id="menu-status" role="status" aria-live="polite">Archiv wird geladen …</p>
         </div>
-        <div id="quiz-browser" aria-label="Quiz-Archiv: Jahr, Monat und Quiz">
-          <section class="menu-level" aria-labelledby="year-heading">
-            <h2 id="year-heading">1 · Jahr</h2>
-            <div class="menu-options" id="year-options" role="group" aria-label="Jahre"></div>
-          </section>
-          <section class="menu-level" aria-labelledby="month-heading">
-            <h2 id="month-heading">2 · Monat</h2>
-            <div class="menu-options" id="month-options" role="group" aria-label="Monate"></div>
-          </section>
-          <section class="menu-level" aria-labelledby="quiz-heading">
-            <h2 id="quiz-heading">3 · Quiz</h2>
-            <div class="menu-options quiz-options" id="quiz-options" role="group" aria-label="Quiz-Sets"></div>
-          </section>
-        </div>
-        <p id="menu-status" role="status" aria-live="polite">Archiv wird geladen …</p>
-      </section>
+      </dialog>
       <div id="canvas-wrap"></div>
       <p class="keyboard-hint">Tastatur: <kbd>Leertaste</kbd> umdrehen · <kbd>1</kbd> richtig · <kbd>2</kbd> falsch</p>
       <footer class="footer-note">
