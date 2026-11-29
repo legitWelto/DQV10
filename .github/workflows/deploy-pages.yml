@@ -4,9 +4,12 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+      timezone: Europe/Berlin
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -23,6 +26,26 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v6
+      - name: Set up Python
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Parse newest quizzes
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: python "DQV Quizkarte/tools/parse_dqv.py"
+      - name: Commit quiz archive updates
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: |
+          git add -- "DQV Quizkarte/data/manifest.json" "DQV Quizkarte/data/quizzes/"
+          if git diff --cached --quiet; then
+            echo "No quiz data changes to commit."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update DQV quiz archive"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload quiz site

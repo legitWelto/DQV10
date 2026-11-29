@@ -352,16 +352,12 @@ def write_database(quizzes: list[dict], manifest_path: Path) -> None:
     quiz_dir = manifest_path.parent / "quizzes"
     quiz_dir.mkdir(parents=True, exist_ok=True)
     manifest_entries = []
-    current_filenames = set()
+    quiz_files: dict[str, str] = {}
     for quiz in quizzes:
         quiz_id = str(quiz.get("id") or "quiz")
         filename = f"{quote(quiz_id, safe='-_.~')}.json"
-        current_filenames.add(filename)
         quiz_data = {**quiz, "schemaVersion": 1}
-        (quiz_dir / filename).write_text(
-            json.dumps(quiz_data, ensure_ascii=False, indent=2) + "\n",
-            encoding="utf-8",
-        )
+        quiz_files[filename] = json.dumps(quiz_data, ensure_ascii=False, indent=2) + "\n"
         manifest_entries.append({
             "id": quiz_id,
             "date": quiz.get("date"),
@@ -371,14 +367,47 @@ def write_database(quizzes: list[dict], manifest_path: Path) -> None:
             "file": f"quizzes/{filename}",
         })
 
+    manifest_core = {
+        "schemaVersion": 2,
+        "source": ARCHIVE_URL,
+        "quizzes": manifest_entries,
+    }
+    previous_manifest = None
+    try:
+        previous_manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError):
+        pass
+
+    existing_filenames = {path.name for path in quiz_dir.glob("*.json")}
+    quiz_files_unchanged = existing_filenames == set(quiz_files) and all(
+        (quiz_dir / filename).read_text(encoding="utf-8") == contents
+        for filename, contents in quiz_files.items()
+    )
+    manifest_unchanged = (
+        isinstance(previous_manifest, dict)
+        and all(previous_manifest.get(key) == value for key, value in manifest_core.items())
+    )
+    previous_generated_at = (
+        previous_manifest.get("generatedAt")
+        if isinstance(previous_manifest, dict) and isinstance(previous_manifest.get("generatedAt"), str)
+        else None
+    )
+    generated_at = (
+        previous_generated_at
+        if manifest_unchanged and quiz_files_unchanged and previous_generated_at
+        else datetime.now(timezone.utc).isoformat(timespec="seconds")
+    )
+
+    for filename, contents in quiz_files.items():
+        (quiz_dir / filename).write_text(contents, encoding="utf-8")
     for old_file in quiz_dir.glob("*.json"):
-        if old_file.name not in current_filenames:
+        if old_file.name not in quiz_files:
             old_file.unlink()
 
     result = {
         "schemaVersion": 2,
         "source": ARCHIVE_URL,
-        "generatedAt": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "generatedAt": generated_at,
         "quizzes": manifest_entries,
     }
     manifest_path.parent.mkdir(parents=True, exist_ok=True)

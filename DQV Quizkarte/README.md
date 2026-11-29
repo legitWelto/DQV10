@@ -31,6 +31,8 @@ Jimdo kann die veröffentlichte Seite über ein Widget/HTML-Element einbetten:
 
 ## Archiv neu einlesen
 
+GitHub Actions sucht automatisch täglich um 05:23 Uhr (Europe/Berlin) nach neuen Quiz-Sets, übernimmt sie ins Repository und veröffentlicht anschließend die aktualisierte Seite. Ein manueller Start ist über **Actions → Publish DQV Quiz → Run workflow** möglich. Wenn sich keine Quizdaten ändern, wird kein Commit erzeugt.
+
 Der Importer verwendet nur die Python-Standardbibliothek. Standardmäßig sucht er nach bis zu 20 neuen Quiz-Sets und übernimmt bereits vorhandene Sets unverändert:
 
 ```sh
