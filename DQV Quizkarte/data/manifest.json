@@ -1,8 +1,16 @@
 {
   "schemaVersion": 2,
   "source": "https://www.quizverein.de/10-der-woche",
-  "generatedAt": "2026-11-29T12:25:12+00:00",
+  "generatedAt": "2026-11-29T19:46:40+00:00",
   "quizzes": [
+    {
+      "id": "10-der-woche-29112026",
+      "date": "2026-11-29",
+      "title": "10 der Woche - 29.11.2026",
+      "questionCount": 10,
+      "sample": false,
+      "file": "quizzes/10-der-woche-29112026.json"
+    },
     {
       "id": "10-am-donnerstag-26112026",
       "date": "2026-11-26",
