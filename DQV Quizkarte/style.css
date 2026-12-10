@@ -37,7 +37,7 @@ body {
   z-index: 2;
 }
 
-.brand-links { display: inline-flex; align-items: center; gap: 18px; }
+.topbar > .brand, .picker-toolbar > .brand { position: absolute; left: 50%; transform: translateX(-50%); }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; }
 .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px 11px 11px 3px; background: var(--accent); color: #18211b; font-weight: 800; font-size: 20px; }
 .brand strong { display: block; letter-spacing: .12em; font-size: 12px; }
@@ -45,7 +45,7 @@ body {
 .original-link { color: var(--muted); text-decoration: none; font: 10px "DM Mono", monospace; letter-spacing: .03em; white-space: nowrap; }
 .original-link:hover { color: var(--accent); }
 .topbar-note, .footer-note { color: var(--muted); font: 10px "DM Mono", monospace; letter-spacing: .09em; }
-.topbar-note { display: flex; gap: 8px; align-items: center; }
+.topbar-note { display: flex; gap: 8px; align-items: center; margin-left: auto; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(198, 250, 100, .65); }
 
 #picker-toggle, .picker-close {
@@ -135,7 +135,6 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
 @media (max-width: 620px) {
   .topbar { height: 64px; padding: 0 18px; }
   .topbar { gap: 8px; }
-  .brand-links { gap: 9px; }
   .brand { gap: 7px; }
   .brand-mark { width: 30px; height: 30px; font-size: 17px; }
   .brand strong { font-size: 10px; }
@@ -143,12 +142,10 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
   .original-link { font-size: 8px; }
   .picker-shell { justify-content: flex-start; padding: 82px 12px 20px; }
   .picker-toolbar { height: 64px; gap: 8px; padding: 0 12px; }
-  .picker-toolbar .brand-links { gap: 9px; }
   .picker-toolbar .brand { gap: 7px; }
   .picker-toolbar .brand-mark { width: 30px; height: 30px; font-size: 17px; }
   .picker-toolbar .brand strong { font-size: 10px; }
   .picker-toolbar .brand small { font-size: 7px; }
-  .picker-toolbar .original-link { font-size: 8px; }
   .picker-heading { margin-bottom: 13px; padding-right: 2px; }
   .picker-description { max-width: 245px; font-size: 11px; line-height: 1.45; }
   .picker-close { padding: 7px 10px; font-size: 11px; }
