@@ -11,22 +11,34 @@
   <body>
     <main id="app" aria-label="DQV Quizkarten">
       <header class="topbar">
-        <a class="brand" href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">
-          <span class="brand-mark" aria-hidden="true">D</span>
-          <span><strong>DQV</strong><small>10 DER WOCHE</small></span>
-        </a>
+        <button id="picker-toggle" class="picker-toggle" type="button" aria-haspopup="dialog" aria-controls="picker" aria-expanded="true">Quiz wählen</button>
         <div class="topbar-note"><span class="live-dot"></span> FRAGE FÜR FRAGE</div>
-        <button id="picker-toggle" class="picker-toggle" type="button" aria-haspopup="dialog" aria-controls="picker" aria-expanded="true">Quiz-Auswahl</button>
+        <div class="brand-links">
+          <a class="brand" href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">
+            <span class="brand-mark" aria-hidden="true">D</span>
+            <span><strong>DQV</strong><small>10 DER WOCHE</small></span>
+          </a>
+          <a class="original-link" href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">Originalarchiv ↗</a>
+        </div>
       </header>
       <dialog id="picker" aria-labelledby="picker-heading">
         <div class="picker-shell">
+          <div class="picker-toolbar">
+            <button id="picker-close" class="picker-close" type="button" aria-label="Auswahl schließen">Schließen <span aria-hidden="true">×</span></button>
+            <div class="brand-links">
+              <a class="brand" href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">
+                <span class="brand-mark" aria-hidden="true">D</span>
+                <span><strong>DQV</strong><small>10 DER WOCHE</small></span>
+              </a>
+              <a class="original-link" href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">Originalarchiv ↗</a>
+            </div>
+          </div>
           <div class="picker-heading">
             <div>
               <p class="picker-kicker">QUIZ-ARCHIV</p>
               <h1 id="picker-heading">Quiz auswählen</h1>
               <p class="picker-description">Wähle Jahr, Monat und Quiz. Die Fragen werden erst nach deiner Auswahl geladen.</p>
             </div>
-            <button id="picker-close" class="picker-close" type="button" aria-label="Auswahl schließen">Schließen <span aria-hidden="true">×</span></button>
           </div>
           <div id="scoreboard" aria-label="Dein Quizstand">
             <div class="score-tile"><strong id="completed-count">0 / 0</strong><span>QUIZ GESPIELT</span></div>
@@ -54,7 +66,6 @@
       <p class="keyboard-hint">Tastatur: <kbd>Leertaste</kbd> umdrehen · <kbd>1</kbd> richtig · <kbd>2</kbd> falsch</p>
       <footer class="footer-note">
         <span>Ein Quiz des Deutschen Quiz-Vereins</span>
-        <a href="https://www.quizverein.de/10-der-woche" target="_blank" rel="noreferrer">Originalarchiv ↗</a>
       </footer>
     </main>
     <script src="sketch.js"></script>

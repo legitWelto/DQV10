@@ -31,15 +31,19 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 18px;
   border-bottom: 1px solid var(--line);
   position: relative;
   z-index: 2;
 }
 
+.brand-links { display: inline-flex; align-items: center; gap: 18px; }
 .brand { display: inline-flex; align-items: center; gap: 11px; color: var(--ink); text-decoration: none; }
 .brand-mark { width: 36px; height: 36px; display: grid; place-items: center; border-radius: 11px 11px 11px 3px; background: var(--accent); color: #18211b; font-weight: 800; font-size: 20px; }
 .brand strong { display: block; letter-spacing: .12em; font-size: 12px; }
 .brand small { display: block; margin-top: 2px; color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: .1em; }
+.original-link { color: var(--muted); text-decoration: none; font: 10px "DM Mono", monospace; letter-spacing: .03em; white-space: nowrap; }
+.original-link:hover { color: var(--accent); }
 .topbar-note, .footer-note { color: var(--muted); font: 10px "DM Mono", monospace; letter-spacing: .09em; }
 .topbar-note { display: flex; gap: 8px; align-items: center; }
 .live-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 12px rgba(198, 250, 100, .65); }
@@ -73,12 +77,27 @@ body {
 #picker[open] { display: block; }
 #picker::backdrop { background: rgba(8, 14, 14, .9); backdrop-filter: blur(10px); }
 .picker-shell {
+  position: relative;
   min-height: 100%;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  padding: 34px clamp(20px, 5vw, 76px);
+  padding: 112px clamp(20px, 5vw, 76px) 34px;
   background: radial-gradient(ellipse at 50% 26%, rgba(45, 83, 72, .25), transparent 52%);
+}
+.picker-toolbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 78px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 0 clamp(20px, 5vw, 76px);
+  border-bottom: 1px solid var(--line);
+  background: rgba(16, 26, 27, .96);
 }
 .picker-heading, #scoreboard, #quiz-browser, #menu-status { width: min(100%, 1320px); margin-left: auto; margin-right: auto; }
 .picker-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
@@ -115,10 +134,24 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
 
 @media (max-width: 620px) {
   .topbar { height: 64px; padding: 0 18px; }
-  .picker-shell { justify-content: flex-start; padding: 72px 12px 20px; }
+  .topbar { gap: 8px; }
+  .brand-links { gap: 9px; }
+  .brand { gap: 7px; }
+  .brand-mark { width: 30px; height: 30px; font-size: 17px; }
+  .brand strong { font-size: 10px; }
+  .brand small { font-size: 7px; }
+  .original-link { font-size: 8px; }
+  .picker-shell { justify-content: flex-start; padding: 82px 12px 20px; }
+  .picker-toolbar { height: 64px; gap: 8px; padding: 0 12px; }
+  .picker-toolbar .brand-links { gap: 9px; }
+  .picker-toolbar .brand { gap: 7px; }
+  .picker-toolbar .brand-mark { width: 30px; height: 30px; font-size: 17px; }
+  .picker-toolbar .brand strong { font-size: 10px; }
+  .picker-toolbar .brand small { font-size: 7px; }
+  .picker-toolbar .original-link { font-size: 8px; }
   .picker-heading { margin-bottom: 13px; padding-right: 2px; }
   .picker-description { max-width: 245px; font-size: 11px; line-height: 1.45; }
-  .picker-close { position: absolute; top: 12px; right: 12px; padding: 7px 10px; font-size: 11px; }
+  .picker-close { padding: 7px 10px; font-size: 11px; }
   #scoreboard { gap: 5px; margin-bottom: 9px; }
   .score-tile { min-width: 0; flex: 1; padding: 7px 4px; }
   .score-tile strong { font-size: 12px; }
@@ -132,14 +165,10 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
   .menu-option-meta { font-size: 8px; }
   .menu-hint { padding: 5px; font-size: 9px; }
   #menu-status { margin-top: 7px; font-size: 9px; }
-  .topbar-note { font-size: 8px; }
+  .topbar-note { display: none; }
   #picker-toggle { padding: 8px 9px; font-size: 10px; }
   .keyboard-hint { bottom: 48px; padding: 0 14px; font-size: 9px; }
   .footer-note { bottom: 18px; left: 18px; right: 18px; font-size: 8px; }
-}
-
-@media (max-width: 420px) {
-  .topbar-note { display: none; }
 }
 
 @media (max-width: 760px) and (min-width: 621px) {
