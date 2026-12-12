@@ -658,20 +658,30 @@ function wrapText(value, maxWidth, fontSize = 16) {
 }
 
 function mousePressed() {
+  handleCanvasPress(mouseX, mouseY);
+}
+
+function touchStarted() {
+  const touch = touches[0];
+  if (touch) handleCanvasPress(touch.x, touch.y);
+  return false;
+}
+
+function handleCanvasPress(x, y) {
   if (finished) {
-    if (hit(buttons.restart, mouseX, mouseY)) resetQuiz(true);
+    if (hit(buttons.restart, x, y)) resetQuiz(true);
     return;
   }
   if (!started) {
-    if (hit(buttons.begin, mouseX, mouseY)) resetQuiz(true);
+    if (hit(buttons.begin, x, y)) resetQuiz(true);
     return;
   }
-  if (!cardBox || mouseX < cardBox.x || mouseX > cardBox.x + cardBox.w || mouseY < cardBox.y || mouseY > cardBox.y + cardBox.h) return;
+  if (!cardBox || x < cardBox.x || x > cardBox.x + cardBox.w || y < cardBox.y || y > cardBox.y + cardBox.h) return;
   if (flipped) {
-    if (hit(buttons.right, mouseX, mouseY)) grade(true);
-    else if (hit(buttons.wrong, mouseX, mouseY)) grade(false);
+    if (hit(buttons.right, x, y)) grade(true);
+    else if (hit(buttons.wrong, x, y)) grade(false);
     else setFlipped(false);
-  } else if (mouseX >= cardBox.x && mouseX <= cardBox.x + cardBox.w) {
+  } else if (x >= cardBox.x && x <= cardBox.x + cardBox.w) {
     setFlipped(true);
   }
 }
