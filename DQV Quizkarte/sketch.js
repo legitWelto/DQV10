@@ -37,6 +37,7 @@ const progress = readProgress();
 function setup() {
   const canvas = createCanvas(windowWidth, canvasHeight());
   canvas.parent("canvas-wrap");
+  bindCanvasInput(canvas.elt);
   textFont("Manrope, Segoe UI, sans-serif");
   const picker = document.querySelector("#picker");
   document.querySelector("#picker-toggle").addEventListener("click", () => {
@@ -657,17 +658,67 @@ function wrapText(value, maxWidth, fontSize = 16) {
   return lines;
 }
 
-function mousePressed() {
-  handleCanvasPress(mouseX, mouseY);
-}
+function bindCanvasInput(canvas) {
+  let gesture = null;
+  // Use the displayed CSS bounds, not backing pixels or p5's touch/mouse state.
+  const canvasPoint = (event) => {
+    const bounds = canvas.getBoundingClientRect();
+    return {
+      x: (event.clientX - bounds.left) * width / bounds.width,
+      y: (event.clientY - bounds.top) * height / bounds.height
+    };
+  };
+  const movedBeyondTap = (event) => Math.hypot(
+    event.clientX - gesture.startX, event.clientY - gesture.startY
+  ) > 8;
+  const releaseGesture = (event) => {
+    gesture = null;
+    if (canvas.hasPointerCapture(event.pointerId)) canvas.releasePointerCapture(event.pointerId);
+  };
 
-function touchStarted() {
-  const touch = touches[0];
-  if (touch) handleCanvasPress(touch.x, touch.y);
-  return false;
+  canvas.addEventListener("pointerdown", (event) => {
+    if (gesture || !event.isPrimary || event.button !== 0 || document.querySelector("#picker").open) return;
+    const quiz = currentQuiz();
+    if (!quiz || !quiz.questions.length || loadingQuiz) return;
+    const point = canvasPoint(event);
+    const inCardText = hit(cardBox, point.x, point.y) && point.y >= cardBox.y + 68 &&
+      point.y <= cardBox.y + cardBox.h - (flipped ? 75 : 24);
+    gesture = {
+      id: event.pointerId, startX: event.clientX, startY: event.clientY,
+      lastY: point.y, moved: false,
+      scrollable: !finished && maxContentScroll > 0 && (!started || inCardText)
+    };
+    canvas.setPointerCapture(event.pointerId);
+    event.preventDefault();
+  });
+  canvas.addEventListener("pointermove", (event) => {
+    if (!gesture || event.pointerId !== gesture.id) return;
+    const point = canvasPoint(event);
+    gesture.moved ||= movedBeyondTap(event);
+    if (gesture.moved && gesture.scrollable) {
+      contentScroll = constrain(contentScroll + gesture.lastY - point.y, 0, maxContentScroll);
+    }
+    gesture.lastY = point.y;
+    event.preventDefault();
+  });
+  canvas.addEventListener("pointerup", (event) => {
+    if (!gesture || event.pointerId !== gesture.id) return;
+    const tapped = !gesture.moved && !movedBeyondTap(event);
+    const point = canvasPoint(event);
+    releaseGesture(event);
+    if (tapped) handleCanvasPress(point.x, point.y);
+    event.preventDefault();
+  });
+  canvas.addEventListener("pointercancel", (event) => {
+    if (gesture && event.pointerId === gesture.id) releaseGesture(event);
+  });
+  canvas.addEventListener("lostpointercapture", (event) => {
+    if (gesture && event.pointerId === gesture.id) gesture = null;
+  });
 }
 
 function handleCanvasPress(x, y) {
+  if (document.querySelector("#picker").open || loadingQuiz || !currentQuiz()?.questions.length) return;
   if (finished) {
     if (hit(buttons.restart, x, y)) resetQuiz(true);
     return;
@@ -728,15 +779,6 @@ function mouseWheel(event) {
   }
   if (!started && maxContentScroll > 0) {
     contentScroll = constrain(contentScroll + event.delta, 0, maxContentScroll);
-    return false;
-  }
-  return true;
-}
-
-function touchMoved() {
-  const inCardText = cardBox && mouseY >= cardBox.y + 68 && mouseY <= cardBox.y + cardBox.h - (flipped ? 75 : 24);
-  if (maxContentScroll > 0 && (!started || inCardText)) {
-    contentScroll = constrain(contentScroll + (pmouseY - mouseY), 0, maxContentScroll);
     return false;
   }
   return true;
