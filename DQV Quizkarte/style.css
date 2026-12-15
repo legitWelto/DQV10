@@ -125,7 +125,15 @@ body {
 .menu-hint { padding: 7px 9px; color: #78847e; font-size: 11px; }
 #menu-status { min-height: 18px; margin-top: 11px; margin-bottom: 0; color: var(--muted); text-align: center; font-size: 11px; }
 
-canvas { display: block; width: 100%; height: auto; }
+canvas {
+  display: block;
+  width: 100%;
+  height: auto;
+  touch-action: none;
+  -webkit-user-select: none;
+  user-select: none;
+  -webkit-touch-callout: none;
+}
 .keyboard-hint { position: absolute; bottom: 53px; left: 0; right: 0; margin: 0; text-align: center; color: #7e8b86; font-size: 11px; }
 kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #bdc7c0; background: #1a2726; font: 10px "DM Mono", monospace; }
 .footer-note { position: absolute; bottom: 22px; left: clamp(20px, 5vw, 76px); right: clamp(20px, 5vw, 76px); display: flex; justify-content: space-between; font-size: 9px; letter-spacing: .03em; }
