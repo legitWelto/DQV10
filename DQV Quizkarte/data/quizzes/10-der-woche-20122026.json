@@ -1,0 +1,62 @@
+{
+  "id": "10-der-woche-20122026",
+  "date": "2026-12-20",
+  "title": "10 der Woche - 20.12.2026",
+  "intro": "Mit dem Spezialcup Wissenschaft haben wir in diesem Monat das Quizjahr 2026 beendet. Selbstverständlich sind wir überzeugt, dass ihr eure dortigen Ergebnisse alle redlich und ehrlich erquizzt habt. Das ist gerade in diesem Themengebiet aber leider nicht immer so: Johannes Tantow hat für euch zehn Fälle von Betrug, Fälschung und unethischem Verhalten in der Wissenschaft zusammengetragen. Viel Erfolg!",
+  "articleUrl": "https://www.quizverein.de/10-der-woche/2026/12/10-der-woche-20122026",
+  "answersUrl": "https://www.quizverein.de/10-der-woche-loesungen/10-der-woche-20122026-loesungen",
+  "sample": false,
+  "questions": [
+    {
+      "number": 1,
+      "question": "Letztes Jahr verstarb der Bayreuther Juraprofessor Peter Häberle. Trotz seiner Verdienste im Verfassungsrecht, die Verfassungen und Gerichte verschiedenster Länder beeinflussten, ist er einer breiten Öffentlichkeit im Wesentlichen als Betreuer der Doktorarbeit Verfassung und Verfassungsvertrag. Konstitutionelle Entwicklungsstufen in den USA und der EU bekannt geworden. Aber wer war der Verfasser?",
+      "answer": "Karl-Theodor Maria Nikolaus Johann Jacob Philipp Franz Joseph Sylvester Buhl-Freiherr von und zu GUTTENBERG"
+    },
+    {
+      "number": 2,
+      "question": "Eine Veröffentlichung im Wissenschaftsjournal Diabetes Care aus dem Jahr 1994 mag verwundern. Dort erfährt man, wie man mit „Tais Modell“ die Fläche unter einer Kurve z. B. für Glukosetoleranz ermitteln kann, indem man die Fläche unter der Kurve zunächst in Intervalle aufteilt und pro Intervall die Fläche mit einem Rechteck und einem Dreieck abschätzt. Tatsächlich ist diese Methode vermutlich bereits den Babyloniern bekannt gewesen und befindet sich unter welchem Namen in zahlreichen Mathematiklehrbüchern? Die Regel ist nach einer geometrischen Figur, die aus Rechteck und Dreieck dabei konstruiert wird, benannt.",
+      "answer": "TRAPEZregel (Anmerkung: Die entstehenden Objekte sind zwar Trapeze, aber nicht jedes Trapez lässt sich aus Rechteck und Dreieck konstruieren.)"
+    },
+    {
+      "number": 3,
+      "question": "Den Nobelpreis für Medizin oder Physiologie des Jahres 1962 erhielten James Watson, Francis Crick und Maurice Wilkins für die Entdeckung der Struktur von Nukleinsäuren (z. B. der DNA). Ihre Forschung basiert im Wesentlichen auf Experimentdaten Rosalind Franklins, die Wilkins heimlich kopierte und an Watson und Crick weitergab. Wie hat Franklin die Struktur bestimmt? Die genutzte Technik spielte bereits eine Rolle bei Nobelpreisen für Physik von z. B. 1914 Max von Laue, 1915 William Lawrence Bragg und William Henry Bragg und insbesondere 1901 bei einem hier nicht genannten Physiker.",
+      "answer": "RÖNTGENstrukturanalyse (Anmerkung: Wilhelm Conrad Röntgen ist der fehlende Nobelpreisträger.)"
+    },
+    {
+      "number": 4,
+      "question": "Zur Zeit des Stalinismus wurde in der Sowjetunion die Genetik als bürgerlich abgelehnt und stattdessen eine alternative Ideologie propagiert. Die Eigenschaften von Pflanzen wurden demnach vor allem durch die Umweltbedingungen bestimmt, was zur Ideologie des historischen Materialismus zu passen schien. So können auch aufgepfropfte Zweige die Eigenschaften an den ganzen Baum weitergeben. Benannt wurde diese Ideologie nach welchem Agrarwissenschaftler, der durch seine guten Beziehungen zu Stalin dafür sorgen konnte, dass seine Kritiker im Großen Terror verfolgt und die Misserfolge mit Sabotage begründen konnten?",
+      "answer": "Trofim Denissowitsch LYSSENKO"
+    },
+    {
+      "number": 5,
+      "question": "Der deutsche Physiker Jan-Hendrik Schön sorgte zwischen 2000 und 2002 mit zahlreichen bahnbrechenden Entdeckungen in den Bell Labs für Aufsehen, bis dieselben Kurven in den Auswertungen verschiedener Experimente entdeckt wurden. In einem dieser aufsehenerregenden Experimente wurde welches fundamentale Bauteil der Computertechnik mit nur einem Molekül realisiert? Diese vermeintliche Entdeckung war auch deswegen sehr interessant, da die regelmäßige Verdopplung der Anzahl dieser Bauelemente in Computerschaltkreisen nachzulassen droht.",
+      "answer": "TRANSISTOR (Anmerkung: Hier wird auf das Moore’sche Gesetz angespielt.)"
+    },
+    {
+      "number": 6,
+      "question": "Versucht man experimentell einen Effekt zu zeigen, so muss man zeigen, dass der XXX-Wert klein ist. Dieser gibt die Wahrscheinlichkeit an, dass die Ereignisse auftreten, obwohl der Effekt nicht gilt. Nun ist dieser Wert nicht immer klein und so mag man impulsiv große Ausreißer entfernen um die Signifikanz zu erhöhen. In diesem Fall betreibt man dann XXX-Hacking. Welcher Buchstabe ersetzt XXX in beiden Wörtern?",
+      "answer": "P (Anmerkung: p ist auch das Formelzeichen des Impulses.)"
+    },
+    {
+      "number": 7,
+      "question": "Louis Pasteur demonstrierte 1881 in einem berühmten Experiment seinen Impfstoff an verschiedenen Nutztieren. Spätere Auswertungen seiner Aufzeichnungen zeigen jedoch, dass dieser Impfstoff gar nicht mit seiner Methode, sondern mit der seines Konkurrenten Henri Toussaint hergestellt wurde. Gegen welche Krankheit wurden die Tiere geimpft? Vor 25 Jahren war diese weltweit in den Schlagzeilen.",
+      "answer": "MILZBRAND / ANTRHAX"
+    },
+    {
+      "number": 8,
+      "question": "Eine Studie aus dem Jahre 2014 untersuchte die Effektivität von Haustürwahlkampf, um die Meinung von Menschen für einen bestimmtes Recht positiv zu beeinflussen. Laut dieser Studie sind dabei besonders Menschen erfolgreich, die dieses bestimmte Recht dann auch später nutzen könnten. Welches Recht ist gesucht? Obwohl die Rohdaten vermutlich künstlich erzeugt wurden, soll diese Studie einflussreich für ein irisches Referendum aus dem Jahre 2015 gewesen sein.",
+      "answer": "GLEICHGESCHLECHTLICHE EHE / EHE FÜR ALLE (Studie: When Contact Changes Minds: An Experiment on Transmission of Support for Gay Equality )"
+    },
+    {
+      "number": 9,
+      "question": "Linus Pauling ist zwar als einzige Person zweifacher alleiniger Nobelpreisträger, doch hat er zum Ende seines Lebens sich der Pseudowissenschaft hingegeben. Er war davon überzeugt, dass eine bestimmte Substanz als Allheilmittel gegen Erkältungen, Krebs oder Aids hilft. Diese Effekte ließen sich nicht wirklich bestätigen, während er sich selbst eher auf die positiven Einzelfälle stützte. Doch welche Substanz empfahl er? Er selbst nahm 1993 pro Tag 18 g zur Bekämpfung seines Prostatakrebs ein, was schlussendlich erfolglos war. Würde man versuchen, diese Menge auf natürliche Weise zu erlangen, könnte man zum Beispiel etwa 4 kg Sanddorn essen.",
+      "answer": "VITAMIN C / ASCORBINSÄURE (Anmerkung: Berechnung anhand von Angaben des Bundeszentrum für Ernährung mit 450 mg/100 g)"
+    },
+    {
+      "number": 10,
+      "question": "Andrew Wakefields wesentlichster Einfluss auf die Welt scheint die Erhöhung der Impfskepsis mittels einer gefälschten Studie über den Zusammenhang von Autismus und den MMR-Impfstoff (Mumps, Masern, Röteln) zu sein. Anwälte von Eltern autistischer Kinder, die MMR-Impfstoff-Hersteller verklagen wollten, hatten Wakefield dafür mehr als 400.000 Pfund bezahlt. Deren Aufmerksamkeit mag er durch eine nicht bestätigte Studie, die den Zusammenhang zwischen den Masernimpfstoff und einer chronisch-entzündlichen Darmerkrankung herstellen wollte, erlangt haben. Welche Krankheit, die den ganzen Verdauungstrakt von der Mundhöhle bis zum After betreffen kann, wobei sich betroffene und gesunde Bereiche häufig abwechseln, ist dies?",
+      "answer": "Morbus CROHN"
+    }
+  ],
+  "schemaVersion": 1
+}
