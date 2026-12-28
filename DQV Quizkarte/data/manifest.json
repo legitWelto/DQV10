@@ -1,8 +1,16 @@
 {
   "schemaVersion": 2,
   "source": "https://www.quizverein.de/10-der-woche",
-  "generatedAt": "2026-12-24T11:47:38+00:00",
+  "generatedAt": "2026-12-28T13:31:08+00:00",
   "quizzes": [
+    {
+      "id": "10-der-woche-27122026",
+      "date": "2026-12-27",
+      "title": "10 der Woche - 27.12.2026",
+      "questionCount": 10,
+      "sample": false,
+      "file": "quizzes/10-der-woche-27122026.json"
+    },
     {
       "id": "10-am-donnerstag-24122026",
       "date": "2026-12-24",
