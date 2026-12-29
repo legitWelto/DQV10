@@ -1,4 +1,12 @@
-@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Source+Serif+4:wght@400;700&display=swap');
+
+@font-face {
+  font-family: OpenDyslexic;
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('https://cdn.jsdelivr.net/fontsource/fonts/opendyslexic@5.3.0/latin-400-normal.woff2') format('woff2');
+}
 
 :root {
   color-scheme: dark;
@@ -12,6 +20,7 @@
 }
 
 * { box-sizing: border-box; }
+[hidden] { display: none !important; }
 
 html, body { margin: 0; min-height: 100%; background: #101a1b; }
 
@@ -106,6 +115,37 @@ body {
 .picker-description { margin: 9px 0 0; color: var(--muted); font-size: 13px; }
 .picker-close { flex: 0 0 auto; padding: 9px 13px; color: var(--ink); border-color: var(--line); background: rgba(23, 35, 35, .9); }
 .picker-close span { margin-left: 5px; color: var(--muted); font-size: 17px; vertical-align: -1px; }
+.settings-toggle, .settings-back, .reset-progress {
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  color: var(--ink);
+  background: rgba(23, 35, 35, .9);
+  font: 600 12px Manrope, sans-serif;
+  cursor: pointer;
+}
+.settings-toggle { width: 38px; height: 38px; margin-left: auto; color: var(--accent); font-size: 21px; }
+.settings-toggle:hover, .settings-back:hover { border-color: rgba(198, 250, 100, .45); background: rgba(198, 250, 100, .1); }
+.settings-toggle:focus-visible, .settings-back:focus-visible, .reset-progress:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+#picker-content[hidden], #settings-panel[hidden] { display: none; }
+.settings-panel { width: min(100%, 680px); margin: auto; }
+.settings-heading-row { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 20px; }
+.settings-heading-row h1 { margin: 0; font-size: clamp(24px, 3vw, 36px); line-height: 1.15; }
+.settings-back { padding: 9px 13px; white-space: nowrap; }
+.settings-card, .settings-reset-card { border: 1px solid var(--line); border-radius: 12px; background: rgba(23, 35, 35, .84); }
+.settings-card { display: grid; grid-template-columns: 1fr auto; gap: 10px 18px; padding: 20px; }
+.settings-label { align-self: center; color: var(--ink); font-size: 13px; font-weight: 700; }
+.settings-label output { float: right; color: var(--accent); font: 11px "DM Mono", monospace; }
+.settings-select, .settings-range { grid-column: 1 / -1; width: 100%; }
+.settings-select { min-height: 42px; padding: 0 12px; border: 1px solid var(--line); border-radius: 8px; color: var(--ink); background: #101a1b; font: 14px Manrope, sans-serif; }
+.settings-select:focus-visible, .settings-range:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.settings-range { accent-color: var(--accent); }
+.font-preview { grid-column: 1 / -1; margin: 6px 0 0; padding: 16px; border-radius: 8px; color: var(--ink); background: rgba(8, 14, 14, .55); line-height: 1.5; }
+.settings-reset-card { display: flex; align-items: center; justify-content: space-between; gap: 18px; margin-top: 12px; padding: 16px 20px; }
+.settings-reset-card strong { font-size: 13px; }
+.settings-reset-card p { margin: 5px 0 0; color: var(--muted); font-size: 11px; line-height: 1.45; }
+.reset-progress { flex: 0 0 auto; padding: 9px 12px; border-color: rgba(255, 138, 107, .35); color: #ffab94; background: rgba(255, 138, 107, .08); }
+.reset-progress:hover { background: rgba(255, 138, 107, .16); }
+.settings-status { min-height: 18px; margin: 11px 0 0; color: var(--muted); text-align: center; font-size: 11px; }
 #scoreboard { display: flex; justify-content: center; gap: 12px; margin-bottom: 16px; }
 .score-tile { min-width: 150px; padding: 11px 16px; border: 1px solid var(--line); border-radius: 10px; background: rgba(23, 35, 35, .78); text-align: center; }
 .score-tile strong { display: block; color: var(--accent); font: 600 17px "DM Mono", monospace; }
@@ -154,9 +194,19 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
   .picker-toolbar .brand-mark { width: 30px; height: 30px; font-size: 17px; }
   .picker-toolbar .brand strong { font-size: 10px; }
   .picker-toolbar .brand small { font-size: 7px; }
+  .settings-toggle { width: 34px; height: 34px; font-size: 19px; }
   .picker-heading { margin-bottom: 13px; padding-right: 2px; }
   .picker-description { max-width: 245px; font-size: 11px; line-height: 1.45; }
   .picker-close { padding: 7px 10px; font-size: 11px; }
+  .settings-back { padding: 7px 9px; font-size: 10px; }
+  .settings-heading-row { align-items: flex-start; gap: 8px; margin-bottom: 13px; }
+  .settings-card { gap: 9px 12px; padding: 13px; }
+  .settings-label { font-size: 12px; }
+  .settings-select { min-height: 40px; font-size: 12px; }
+  .font-preview { padding: 12px; font-size: 14px; }
+  .settings-reset-card { align-items: stretch; flex-direction: column; gap: 12px; padding: 13px; }
+  .reset-progress { width: 100%; }
+  .settings-status { font-size: 10px; }
   #scoreboard { gap: 5px; margin-bottom: 9px; }
   .score-tile { min-width: 0; flex: 1; padding: 7px 4px; }
   .score-tile strong { font-size: 12px; }

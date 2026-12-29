@@ -26,34 +26,65 @@
               <span class="brand-mark" aria-hidden="true">D</span>
               <span><strong>DQV</strong><small>10 DER WOCHE</small></span>
             </a>
+            <button id="settings-toggle" class="settings-toggle" type="button" aria-label="Einstellungen" aria-controls="settings-panel" aria-expanded="false" title="Einstellungen">⚙</button>
           </div>
-          <div class="picker-heading">
-            <div>
-              <p class="picker-kicker">QUIZ-ARCHIV</p>
-              <h1 id="picker-heading">Quiz auswählen</h1>
-              <p class="picker-description">Wähle Jahr, Monat und Quiz. Die Fragen werden erst nach deiner Auswahl geladen.</p>
+          <div id="picker-content">
+            <div class="picker-heading">
+              <div>
+                <p class="picker-kicker">QUIZ-ARCHIV</p>
+                <h1 id="picker-heading">Quiz auswählen</h1>
+                <p class="picker-description">Wähle Jahr, Monat und Quiz. Die Fragen werden erst nach deiner Auswahl geladen.</p>
+              </div>
             </div>
+            <div id="scoreboard" aria-label="Dein Quizstand">
+              <div class="score-tile"><strong id="completed-count">0 / 0</strong><span>QUIZ GESPIELT</span></div>
+              <div class="score-tile"><strong id="total-score">0</strong><span>GESAMTPUNKTE</span></div>
+              <div class="score-tile"><strong id="average-score">–</strong><span>Ø BESTWERT</span></div>
+            </div>
+            <div id="quiz-browser" aria-label="Quiz-Archiv: Jahr, Monat und Quiz">
+              <section class="menu-level" aria-labelledby="year-heading">
+                <h2 id="year-heading">1 · Jahr</h2>
+                <div class="menu-options" id="year-options" role="group" aria-label="Jahre"></div>
+              </section>
+              <section class="menu-level" aria-labelledby="month-heading">
+                <h2 id="month-heading">2 · Monat</h2>
+                <div class="menu-options" id="month-options" role="group" aria-label="Monate"></div>
+              </section>
+              <section class="menu-level" aria-labelledby="quiz-heading">
+                <h2 id="quiz-heading">3 · Quiz</h2>
+                <div class="menu-options quiz-options" id="quiz-options" role="group" aria-label="Quiz-Sets"></div>
+              </section>
+            </div>
+            <p id="menu-status" role="status" aria-live="polite">Archiv wird geladen …</p>
           </div>
-          <div id="scoreboard" aria-label="Dein Quizstand">
-            <div class="score-tile"><strong id="completed-count">0 / 0</strong><span>QUIZ GESPIELT</span></div>
-            <div class="score-tile"><strong id="total-score">0</strong><span>GESAMTPUNKTE</span></div>
-            <div class="score-tile"><strong id="average-score">–</strong><span>Ø BESTWERT</span></div>
-          </div>
-          <div id="quiz-browser" aria-label="Quiz-Archiv: Jahr, Monat und Quiz">
-            <section class="menu-level" aria-labelledby="year-heading">
-              <h2 id="year-heading">1 · Jahr</h2>
-              <div class="menu-options" id="year-options" role="group" aria-label="Jahre"></div>
-            </section>
-            <section class="menu-level" aria-labelledby="month-heading">
-              <h2 id="month-heading">2 · Monat</h2>
-              <div class="menu-options" id="month-options" role="group" aria-label="Monate"></div>
-            </section>
-            <section class="menu-level" aria-labelledby="quiz-heading">
-              <h2 id="quiz-heading">3 · Quiz</h2>
-              <div class="menu-options quiz-options" id="quiz-options" role="group" aria-label="Quiz-Sets"></div>
-            </section>
-          </div>
-          <p id="menu-status" role="status" aria-live="polite">Archiv wird geladen …</p>
+          <section id="settings-panel" class="settings-panel" aria-labelledby="settings-heading" hidden>
+            <div class="settings-heading-row">
+              <div>
+                <p class="picker-kicker">PERSÖNLICH</p>
+                <h1 id="settings-heading">Einstellungen</h1>
+              </div>
+              <button id="settings-back" class="settings-back" type="button">Zur Quiz-Auswahl</button>
+            </div>
+            <div class="settings-card">
+              <label class="settings-label" for="font-family">Schriftart</label>
+              <select id="font-family" class="settings-select">
+                <option value="sans">Sans Serif · Manrope</option>
+                <option value="serif">Serif · Source Serif 4</option>
+                <option value="dyslexic">OpenDyslexic</option>
+              </select>
+              <label class="settings-label" for="font-size">Schriftgröße <output id="font-size-value" for="font-size">22 px</output></label>
+              <input id="font-size" class="settings-range" type="range" min="14" max="40" step="1" value="22" />
+              <p id="font-preview" class="font-preview">So sehen Fragen und Antworten aus.</p>
+            </div>
+            <div class="settings-reset-card">
+              <div>
+                <strong>Quizstatistik</strong>
+                <p>Setzt alle gespeicherten Ergebnisse und Bestwerte zurück.</p>
+              </div>
+              <button id="reset-progress" class="reset-progress" type="button">Statistik zurücksetzen</button>
+            </div>
+            <p id="settings-status" class="settings-status" role="status" aria-live="polite"></p>
+          </section>
         </div>
       </dialog>
       <div id="canvas-wrap"></div>

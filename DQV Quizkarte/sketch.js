@@ -1,5 +1,11 @@
 const DATA_URL = "data/manifest.json";
 const PROGRESS_KEY = "dqv-quiz-progress-v1";
+const SETTINGS_KEY = "dqv-quiz-settings-v1";
+const FONT_FAMILIES = {
+  sans: "Manrope, Segoe UI, sans-serif",
+  serif: "Source Serif 4, Georgia, serif",
+  dyslexic: "OpenDyslexic, sans-serif"
+};
 const COLORS = {
   bg: "#101a1b",
   card: "#172323",
@@ -24,6 +30,7 @@ let flipAmount = 0;
 let finished = false;
 let started = false;
 let cardBox;
+let cardTextBox;
 let buttons = {};
 let contentScroll = 0;
 let maxContentScroll = 0;
@@ -33,6 +40,7 @@ let loadingQuiz = false;
 let quizLoadRequest = 0;
 const quizCache = new Map();
 const progress = readProgress();
+const settings = readSettings();
 
 function setup() {
   const canvas = createCanvas(windowWidth, canvasHeight());
@@ -45,9 +53,110 @@ function setup() {
     else openQuizPicker();
   });
   document.querySelector("#picker-close").addEventListener("click", closeQuizPicker);
-  picker.addEventListener("close", updatePickerToggle);
+  picker.addEventListener("close", () => {
+    if (!document.querySelector("#settings-panel").hidden) setSettingsOpen(false, false);
+    updatePickerToggle();
+  });
+  setupSettings();
   openQuizPicker();
   loadManifest();
+}
+
+function readSettings() {
+  const defaults = { font: "sans", fontSize: 22 };
+  try {
+    const saved = JSON.parse(localStorage.getItem(SETTINGS_KEY) || "{}");
+    const font = Object.prototype.hasOwnProperty.call(FONT_FAMILIES, saved.font) ? saved.font : defaults.font;
+    const fontSize = Number(saved.fontSize);
+    return {
+      font,
+      fontSize: Number.isFinite(fontSize) ? Math.min(40, Math.max(14, fontSize)) : defaults.fontSize
+    };
+  } catch (_error) {
+    return defaults;
+  }
+}
+
+function setupSettings() {
+  const toggle = document.querySelector("#settings-toggle");
+  const panel = document.querySelector("#settings-panel");
+  const fontSelect = document.querySelector("#font-family");
+  const sizeInput = document.querySelector("#font-size");
+  toggle.addEventListener("click", () => setSettingsOpen(panel.hidden));
+  document.querySelector("#settings-back").addEventListener("click", () => setSettingsOpen(false));
+  fontSelect.addEventListener("change", () => {
+    settings.font = fontSelect.value;
+    contentScroll = 0;
+    saveSettings();
+    updateSettingsPreview();
+  });
+  sizeInput.addEventListener("input", () => {
+    settings.fontSize = Number(sizeInput.value);
+    contentScroll = 0;
+    saveSettings();
+    updateSettingsPreview();
+  });
+  document.querySelector("#reset-progress").addEventListener("click", resetAllProgress);
+  updateSettingsPreview();
+}
+
+function setSettingsOpen(open, restoreFocus = true) {
+  const main = document.querySelector("#picker-content");
+  const panel = document.querySelector("#settings-panel");
+  const toggle = document.querySelector("#settings-toggle");
+  document.querySelector("#picker").setAttribute("aria-labelledby", open ? "settings-heading" : "picker-heading");
+  main.hidden = open;
+  panel.hidden = !open;
+  toggle.setAttribute("aria-expanded", String(open));
+  if (open) {
+    document.querySelector("#settings-status").textContent = "";
+    document.querySelector("#font-family").focus();
+  } else if (restoreFocus) {
+    toggle.focus();
+  }
+}
+
+function saveSettings() {
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(settings));
+  } catch (error) {
+    console.warn("Die Lesedarstellung konnte nicht gespeichert werden:", error);
+  }
+}
+
+function updateSettingsPreview() {
+  const fontSelect = document.querySelector("#font-family");
+  const sizeInput = document.querySelector("#font-size");
+  const sizeLabel = document.querySelector("#font-size-value");
+  const preview = document.querySelector("#font-preview");
+  if (!fontSelect || !sizeInput || !sizeLabel || !preview) return;
+  fontSelect.value = settings.font;
+  sizeInput.value = String(settings.fontSize);
+  sizeLabel.value = `${settings.fontSize} px`;
+  sizeLabel.textContent = `${settings.fontSize} px`;
+  preview.style.fontFamily = fontFamily(settings.font);
+  preview.style.fontSize = `${settings.fontSize}px`;
+}
+
+function fontFamily(name = settings.font) {
+  return FONT_FAMILIES[name] || FONT_FAMILIES.sans;
+}
+
+function resetAllProgress() {
+  if (!window.confirm("Alle gespeicherten Quiz-Ergebnisse und Bestwerte zurücksetzen?")) return;
+  progress.quizzes = {};
+  let storageReset = true;
+  try {
+    localStorage.removeItem(PROGRESS_KEY);
+  } catch (error) {
+    console.warn("Der gespeicherte Quizstand konnte nicht gelöscht werden:", error);
+    storageReset = false;
+  }
+  updateScoreboard();
+  if (archive) renderQuizzes();
+  document.querySelector("#settings-status").textContent = storageReset
+    ? "Alle Quiz-Ergebnisse wurden zurückgesetzt."
+    : "Die Statistik wurde hier zurückgesetzt, aber der Browser konnte den Speicher nicht löschen.";
 }
 
 function canvasHeight() {
@@ -546,28 +655,25 @@ function drawCard(quiz) {
     text(`${String(questionIndex + 1).padStart(2, "0")} / ${String(quiz.questions.length).padStart(2, "0")}`, x + w - 30, y + 28);
 
     fill(COLORS.ink);
-    textFont("Manrope, Segoe UI, sans-serif");
+    textFont(fontFamily());
     textStyle(BOLD);
     textAlign(LEFT, TOP);
     const content = revealed ? item.answer : item.question;
     const maxTextWidth = w - 64;
     const availableHeight = h - (revealed ? 177 : 153);
-    let contentSize = width < 620 ? 18 : 25;
-    let lines = wrapText(content, maxTextWidth, contentSize);
-    while (contentSize > 13 && lines.length * contentSize * 1.42 > availableHeight) {
-      contentSize--;
-      lines = wrapText(content, maxTextWidth, contentSize);
-    }
-    const lineHeight = contentSize * 1.42;
+    const contentSize = settings.fontSize;
+    const lines = wrapText(content, maxTextWidth, contentSize, fontFamily());
+    const lineHeight = contentSize * (settings.font === "dyslexic" ? 1.55 : 1.42);
     const totalHeight = lines.length * lineHeight;
     maxContentScroll = max(0, totalHeight - availableHeight);
     contentScroll = constrain(contentScroll, 0, maxContentScroll);
     let ty = y + 76 + max(0, (availableHeight - totalHeight) / 2) - contentScroll;
+    cardTextBox = { x: x + 25, y: y + 68, w: w - 50, h: availableHeight };
     textSize(contentSize);
     textStyle(BOLD);
     drawingContext.save();
     drawingContext.beginPath();
-    drawingContext.rect(x + 25, y + 68, w - 50, availableHeight);
+    drawingContext.rect(cardTextBox.x, cardTextBox.y, cardTextBox.w, cardTextBox.h);
     drawingContext.clip();
     for (const line of lines) {
       text(line, x + 32, ty);
@@ -623,25 +729,21 @@ function drawPhoneCard(quiz) {
   const content = revealed ? item.answer : item.question;
   const maxTextWidth = w - 44;
   const availableHeight = h - (revealed ? 160 : 126);
-  const minSize = 14;
-  let contentSize = 28;
-  let lines = wrapText(content, maxTextWidth, contentSize);
-  while (contentSize > minSize && lines.length * contentSize * 1.4 > availableHeight) {
-    contentSize--;
-    lines = wrapText(content, maxTextWidth, contentSize);
-  }
-  const lineHeight = contentSize * 1.4;
+  const contentSize = settings.fontSize;
+  const lines = wrapText(content, maxTextWidth, contentSize, fontFamily());
+  const lineHeight = contentSize * (settings.font === "dyslexic" ? 1.55 : 1.4);
   const totalHeight = lines.length * lineHeight;
   maxContentScroll = max(0, totalHeight - availableHeight);
   contentScroll = constrain(contentScroll, 0, maxContentScroll);
   let ty = y + 58 + max(0, (availableHeight - totalHeight) / 2) - contentScroll;
-  textFont("Manrope, Segoe UI, sans-serif");
+  cardTextBox = { x: x + 16, y: y + 52, w: w - 32, h: availableHeight };
+  textFont(fontFamily());
   textSize(contentSize);
   textStyle(BOLD);
   textAlign(LEFT, TOP);
   drawingContext.save();
   drawingContext.beginPath();
-  drawingContext.rect(x + 16, y + 52, w - 32, availableHeight);
+  drawingContext.rect(cardTextBox.x, cardTextBox.y, cardTextBox.w, cardTextBox.h);
   drawingContext.clip();
   for (const line of lines) {
     text(line, x + 22, ty);
@@ -755,20 +857,32 @@ function drawLoadingState() {
   text(archive ? "Quiz wird geladen …" : "Archiv wird geladen …", width / 2, height / 2);
 }
 
-function wrapText(value, maxWidth, fontSize = 16) {
+function wrapText(value, maxWidth, fontSize = 16, family = fontFamily()) {
   const words = String(value || "").split(/\s+/);
   const lines = [];
   let line = "";
-  textFont("Manrope, Segoe UI, sans-serif");
+  textFont(family);
   textStyle(BOLD);
   textSize(fontSize);
   for (const word of words) {
     const candidate = line ? `${line} ${word}` : word;
-    if (line && textWidth(candidate) > maxWidth) {
-      lines.push(line);
-      line = word;
+    if (!line || textWidth(candidate) <= maxWidth) {
+      if (textWidth(word) <= maxWidth) {
+        line = candidate;
+        continue;
+      }
     } else {
-      line = candidate;
+      lines.push(line);
+      line = "";
+    }
+    for (const character of word) {
+      const fragment = line + character;
+      if (line && textWidth(fragment) > maxWidth) {
+        lines.push(line);
+        line = character;
+      } else {
+        line = fragment;
+      }
     }
   }
   if (line) lines.push(line);
@@ -799,8 +913,7 @@ function bindCanvasInput(canvas) {
     const quiz = currentQuiz();
     if (!quiz || !quiz.questions.length || loadingQuiz) return;
     const point = canvasPoint(event);
-    const inCardText = hit(cardBox, point.x, point.y) && point.y >= cardBox.y + 68 &&
-      point.y <= cardBox.y + cardBox.h - (flipped ? 75 : 24);
+    const inCardText = hit(cardTextBox, point.x, point.y);
     gesture = {
       id: event.pointerId, startX: event.clientX, startY: event.clientY,
       lastY: point.y, moved: false,
@@ -891,7 +1004,7 @@ function grade(correct) {
 }
 
 function mouseWheel(event) {
-  const inCardText = cardBox && mouseX >= cardBox.x && mouseX <= cardBox.x + cardBox.w && mouseY >= cardBox.y + 68 && mouseY <= cardBox.y + cardBox.h - (flipped ? 75 : 24);
+  const inCardText = cardTextBox && mouseX >= cardTextBox.x && mouseX <= cardTextBox.x + cardTextBox.w && mouseY >= cardTextBox.y && mouseY <= cardTextBox.y + cardTextBox.h;
   if (inCardText && maxContentScroll > 0) {
     contentScroll = constrain(contentScroll + event.delta, 0, maxContentScroll);
     return false;

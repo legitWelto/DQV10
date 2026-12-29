@@ -14,6 +14,8 @@ Dann `http://localhost:8000` im Browser öffnen. `data/manifest.json` enthält n
 
 Der Spielfortschritt wird lokal im Browser gespeichert. Das Menü markiert abgeschlossene Quiz-Sets grün. Die Gesamtpunkte summieren den jeweils besten Punktestand pro Quiz; der Durchschnitt zeigt die mittlere Prozentquote der besten Ergebnisse. Der Speicher bleibt auf diesem Browser und Gerät.
 
+Über das Zahnrad in der Quiz-Auswahl lassen sich Sans Serif, Serif oder OpenDyslexic sowie die Schriftgröße für Kartenfragen und Antworten einstellen. Zu langer Kartentext kann mit Scrollen oder Wischen gelesen werden. Dort lassen sich auch alle gespeicherten Quiz-Ergebnisse und Bestwerte zurücksetzen.
+
 ## GitHub Pages und Jimdo
 
 Der Workflow `.github/workflows/deploy-pages.yml` veröffentlicht den Ordner `DQV Quizkarte` bei jedem Push auf `main`. Im GitHub-Repository muss unter **Settings → Pages → Build and deployment** einmal **GitHub Actions** als Quelle ausgewählt werden. Die Seite wird danach unter `https://legitwelto.github.io/DQV10/` erreichbar sein.
