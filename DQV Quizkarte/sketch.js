@@ -1,10 +1,11 @@
 const DATA_URL = "data/manifest.json";
 const PROGRESS_KEY = "dqv-quiz-progress-v1";
 const SETTINGS_KEY = "dqv-quiz-settings-v1";
+// p5 canvas text gets a single family name; the settings preview can use CSS stacks.
 const FONT_FAMILIES = {
-  sans: "Manrope, Segoe UI, sans-serif",
-  serif: "Source Serif 4, Georgia, serif",
-  dyslexic: "OpenDyslexic, sans-serif"
+  sans: { canvas: "Manrope", preview: "Manrope, 'Segoe UI', sans-serif" },
+  serif: { canvas: "Georgia", preview: "Georgia, 'Times New Roman', serif" },
+  dyslexic: { canvas: "OpenDyslexic", preview: "OpenDyslexic, sans-serif" }
 };
 const COLORS = {
   bg: "#101a1b",
@@ -134,12 +135,12 @@ function updateSettingsPreview() {
   sizeInput.value = String(settings.fontSize);
   sizeLabel.value = `${settings.fontSize} px`;
   sizeLabel.textContent = `${settings.fontSize} px`;
-  preview.style.fontFamily = fontFamily(settings.font);
+  preview.style.fontFamily = FONT_FAMILIES[settings.font].preview;
   preview.style.fontSize = `${settings.fontSize}px`;
 }
 
 function fontFamily(name = settings.font) {
-  return FONT_FAMILIES[name] || FONT_FAMILIES.sans;
+  return (FONT_FAMILIES[name] || FONT_FAMILIES.sans).canvas;
 }
 
 function resetAllProgress() {
