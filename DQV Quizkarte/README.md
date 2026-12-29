@@ -59,9 +59,15 @@ Für einen bereits erzeugten Export versucht der Reparaturlauf, Sets mit weniger
 python tools/parse_dqv.py --repair-incomplete
 ```
 
+Fehlende Einleitungen vorhandener Quiz-Sets lassen sich separat erneut aus den Beitragsseiten einlesen:
+
+```sh
+python tools/parse_dqv.py --repair-missing-intros
+```
+
 Der Import erzeugt `data/manifest.json` und eine JSON-Datei pro Quiz unter `data/quizzes/`. Zum Begrenzen der neu importierten Sets kann `--limit 50` verwendet werden; mit `--output pfad/manifest.json` lässt sich ein anderes Manifest-Ziel wählen. Eine Quiz-Datei enthält Titel, Datum, Einleitung, Quellenlinks und gepaarte Fragen und Antworten. Wenn die Seitenstruktur einzelne Fragen nicht automatisch zuordnet, meldet das Skript die URL und die erkannte Anzahl, statt unvollständige Paare stillschweigend zu verbergen.
 
-Das mitgelieferte Archiv ist ein statischer Stand vom 26.11.2026 und enthält 1.122 eingelesene Quiz-Sets. Sieben im Monatsarchiv verlinkte Seiten waren beim Import nicht erreichbar. Historische Beiträge mit weniger als zehn erkannten Frage-Antwort-Paaren bleiben mit ihrer tatsächlichen Zahl enthalten; der Parser meldet solche Abweichungen beim Import.
+Das mitgelieferte Archiv enthält 1.131 eingelesene Quiz-Sets (Datenstand: 29.12.2026). Bei einem früheren vollständigen Import waren sieben im Monatsarchiv verlinkte Seiten nicht erreichbar. Historische Beiträge mit weniger als zehn erkannten Frage-Antwort-Paaren bleiben mit ihrer tatsächlichen Zahl enthalten; der Parser meldet solche Abweichungen beim Import.
 
 ## JSON-Format
 

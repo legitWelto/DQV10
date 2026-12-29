@@ -127,6 +127,8 @@ class PageText(HTMLParser):
 
 
 def clean_text(value: str) -> str:
+    value = value.replace("\u200b", "").replace("\u2060", "").replace("\ufeff", "")
+    value = value.replace("\u00e2\u0080\u008b", "")
     return re.sub(r"\s+", " ", value).strip()
 
 
@@ -250,7 +252,7 @@ def parse_article(url: str, delay: float) -> dict | None:
         title = f"10 der Woche · {date or urlparse(url).path.rsplit('/', 1)[-1]}"
     title = clean_title(title)
 
-    intro = extract_intro(article.lines)
+    intro = extract_intro(article.lines, article.numbered_items)
     paired = [
         {"number": number, "question": question, "answer": answers[number]}
         for number, question in sorted(questions.items())
@@ -274,18 +276,32 @@ def parse_article(url: str, delay: float) -> dict | None:
     }
 
 
-def extract_intro(lines: list[str]) -> str:
+def extract_intro(lines: list[str], numbered_items: list[str] | None = None) -> str:
     first_question = None
     for index, line in enumerate(lines):
         if NUMBERED_LINE.match(line) and NUMBERED_LINE.match(line).group(1) == "1":
             first_question = index
             break
+    if first_question is None and numbered_items:
+        first_item = NUMBERED_LINE.match(numbered_items[0])
+        first_question_text = first_item.group(2) if first_item else numbered_items[0]
+        first_question_key = re.sub(r"\W+", "", clean_text(first_question_text)).casefold()
+        for index, line in enumerate(lines):
+            line_key = re.sub(r"\W+", "", clean_text(line)).casefold()
+            if line_key and line_key == first_question_key:
+                first_question = index
+                break
     if first_question is None:
         return ""
     candidates = lines[:first_question]
     for line in reversed(candidates):
-        folded = line.casefold()
-        if line and "10 der woche" not in folded and not re.search(r"\d{2}\.\d{2}\.\d{4}", line):
+        archive_heading = re.match(
+            r"^\s*(?:10 der woche|10 am donnerstag|throwback tuesday)\s*-\s*(?:\d{2}\.\d{2}\.\d{4}|(?:Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s+20\d{2})\b",
+            line,
+            re.IGNORECASE,
+        )
+        timestamp = re.match(r"^\s*\d{2}\.\d{2}\.\d{4}(?:\s+\d{2}:\d{2})?\s*$", line)
+        if line and not archive_heading and not timestamp:
             return line
     return ""
 
@@ -420,6 +436,7 @@ def main() -> int:
     selection.add_argument("--limit", type=int, default=20, help="höchstens so viele neue Beiträge importieren (Standard: 20)")
     selection.add_argument("--all", action="store_true", help="alle noch nicht importierten Beiträge im Archiv suchen")
     selection.add_argument("--repair-incomplete", action="store_true", help="Sets mit weniger als zehn Paaren erneut parsen")
+    selection.add_argument("--repair-missing-intros", action="store_true", help="fehlende Einleitungen vorhandener Sets erneut aus den Beiträgen lesen")
     cli.add_argument("--delay", type=float, default=0.35, help="Pause in Sekunden zwischen Seitenabrufen")
     cli.add_argument("--output", type=Path, default=OUT_FILE, help="JSON-Zieldatei")
     cli.add_argument("--refresh-existing", action="store_true", help="gefundene Sets erneut parsen und vorhandene Daten aktualisieren")
@@ -428,7 +445,31 @@ def main() -> int:
     if args.repair_incomplete and args.refresh_existing:
         cli.error("--refresh-existing kann nicht mit --repair-incomplete verwendet werden")
 
-    if args.repair_incomplete:
+    if args.repair_missing_intros:
+        try:
+            _manifest, quizzes = read_database(args.output)
+        except (OSError, json.JSONDecodeError) as error:
+            print(f"Archivdatei kann nicht gelesen werden: {error}", file=sys.stderr)
+            return 1
+        targets = [quiz for quiz in quizzes if not str(quiz.get("intro") or "").strip() and quiz.get("articleUrl")]
+        changed = 0
+        for index, quiz in enumerate(targets, 1):
+            url = quiz["articleUrl"]
+            print(f"Einleitungen [{index}/{len(targets)}] {url}", file=sys.stderr)
+            try:
+                article = get_page(url, max(0.0, args.delay))
+            except (HTTPError, URLError, TimeoutError, UnicodeError) as error:
+                print(f"WARN: Beitrag nicht erneut lesbar: {url} ({error})", file=sys.stderr)
+                continue
+            intro = extract_intro(article.lines, article.numbered_items)
+            if intro:
+                quiz["intro"] = intro
+                changed += 1
+            else:
+                print(f"WARN: Keine Einleitung erkannt: {url}", file=sys.stderr)
+        write_database(quizzes, args.output)
+        print(f"Einleitungen ergänzt: {changed} von {len(targets)}", file=sys.stderr)
+    elif args.repair_incomplete:
         try:
             _manifest, quizzes = read_database(args.output)
         except (OSError, json.JSONDecodeError) as error:
