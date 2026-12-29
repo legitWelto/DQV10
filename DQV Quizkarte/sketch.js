@@ -51,7 +51,22 @@ function setup() {
 }
 
 function canvasHeight() {
+  if (isPhoneQuizInProgress()) {
+    const wrap = document.querySelector("#canvas-wrap");
+    return max(260, wrap?.clientHeight || windowHeight - 52);
+  }
   return max(260, windowHeight - (windowWidth < 620 ? 170 : 200));
+}
+
+function isPhoneQuizInProgress() {
+  const phoneViewport = windowWidth < 620 || (windowWidth <= 900 && windowHeight <= 520);
+  return phoneViewport && started;
+}
+
+function syncQuizLayout() {
+  const compact = isPhoneQuizInProgress();
+  document.querySelector("#app")?.classList.toggle("quiz-in-progress", compact);
+  requestAnimationFrame(() => resizeCanvas(windowWidth, canvasHeight()));
 }
 
 function openQuizPicker() {
@@ -334,7 +349,7 @@ function pickerLabel(quiz) {
 }
 
 function windowResized() {
-  resizeCanvas(windowWidth, canvasHeight());
+  syncQuizLayout();
 }
 
 function currentQuiz() {
@@ -352,12 +367,13 @@ function resetQuiz(shouldStart = true) {
   started = shouldStart;
   contentScroll = 0;
   maxContentScroll = 0;
+  syncQuizLayout();
 }
 
 function draw() {
   lerpFlip();
   background(COLORS.bg);
-  drawHeading();
+  if (!isPhoneQuizInProgress()) drawHeading();
   const quiz = currentQuiz();
   if (!archive || loadingQuiz) {
     drawLoadingState();
@@ -460,6 +476,18 @@ function drawIntroduction(quiz) {
 }
 
 function drawStats(quiz) {
+  if (isPhoneQuizInProgress()) {
+    noStroke();
+    textFont("DM Mono, Consolas, monospace");
+    textSize(11);
+    textAlign(LEFT, CENTER);
+    fill(COLORS.muted);
+    text(`${String(questionIndex + 1).padStart(2, "0")} / ${String(quiz.questions.length).padStart(2, "0")}`, 18, 22);
+    textAlign(RIGHT, CENTER);
+    fill(COLORS.accent);
+    text(`${points} PUNKTE`, width - 18, 22);
+    return;
+  }
   const y = 132;
   noStroke();
   textAlign(LEFT, CENTER);
@@ -479,6 +507,10 @@ function drawStats(quiz) {
 }
 
 function drawCard(quiz) {
+  if (isPhoneQuizInProgress()) {
+    drawPhoneCard(quiz);
+    return;
+  }
   const maxW = min(width - 36, 660);
   const maxH = min(height - 260, 395);
   const w = maxW;
@@ -555,6 +587,79 @@ function drawCard(quiz) {
   }
 }
 
+function drawPhoneCard(quiz) {
+  const x = 12;
+  const y = 58;
+  const w = width - 24;
+  const h = max(205, height - y - 22);
+  cardBox = { x, y, w, h };
+
+  const squash = abs(cos(flipAmount * PI));
+  const displayW = max(22, w * squash);
+  const displayX = width / 2 - displayW / 2;
+  noStroke();
+  fill(10, 18, 18, 80);
+  rect(displayX + 1, y + 8, displayW, h, 18);
+  fill(COLORS.card);
+  stroke(COLORS.line);
+  strokeWeight(1);
+  rect(displayX, y, displayW, h, 18);
+  noStroke();
+
+  if (squash <= 0.35) return;
+
+  const revealed = flipAmount >= 0.5;
+  const item = quiz.questions[questionIndex];
+  fill(revealed ? COLORS.accent : COLORS.coral);
+  textAlign(LEFT, TOP);
+  textFont("DM Mono, Consolas, monospace");
+  textSize(10);
+  text(revealed ? "ANTWORT" : "FRAGE", x + 20, y + 20);
+
+  fill(COLORS.muted);
+  textAlign(RIGHT, TOP);
+  text(`${String(questionIndex + 1).padStart(2, "0")} / ${String(quiz.questions.length).padStart(2, "0")}`, x + w - 20, y + 20);
+
+  const content = revealed ? item.answer : item.question;
+  const maxTextWidth = w - 44;
+  const availableHeight = h - (revealed ? 160 : 126);
+  const minSize = 14;
+  let contentSize = 28;
+  let lines = wrapText(content, maxTextWidth, contentSize);
+  while (contentSize > minSize && lines.length * contentSize * 1.4 > availableHeight) {
+    contentSize--;
+    lines = wrapText(content, maxTextWidth, contentSize);
+  }
+  const lineHeight = contentSize * 1.4;
+  const totalHeight = lines.length * lineHeight;
+  maxContentScroll = max(0, totalHeight - availableHeight);
+  contentScroll = constrain(contentScroll, 0, maxContentScroll);
+  let ty = y + 58 + max(0, (availableHeight - totalHeight) / 2) - contentScroll;
+  textFont("Manrope, Segoe UI, sans-serif");
+  textSize(contentSize);
+  textStyle(BOLD);
+  textAlign(LEFT, TOP);
+  drawingContext.save();
+  drawingContext.beginPath();
+  drawingContext.rect(x + 16, y + 52, w - 32, availableHeight);
+  drawingContext.clip();
+  for (const line of lines) {
+    text(line, x + 22, ty);
+    ty += lineHeight;
+  }
+  drawingContext.restore();
+  textStyle(NORMAL);
+
+  if (!revealed) {
+    fill(COLORS.muted);
+    textAlign(CENTER, BOTTOM);
+    textSize(9);
+    text(maxContentScroll > 0 ? "Wische zum Weiterlesen · Tippe zum Aufdecken" : "Tippe auf die Karte zum Aufdecken", width / 2, y + h - 15);
+  } else {
+    drawGradeButtons(x, y, w, h);
+  }
+}
+
 function drawGradeButtons(x, y, w, h) {
   const gap = 12;
   const bw = (w - 64 - gap) / 2;
@@ -579,6 +684,17 @@ function roundedButton(box, label, bg, fg) {
 }
 
 function drawProgress(quiz) {
+  if (isPhoneQuizInProgress()) {
+    const w = width - 36;
+    const x = 18;
+    const y = 42;
+    noStroke();
+    fill(55, 68, 63);
+    rect(x, y, w, 2, 1);
+    fill(COLORS.accent);
+    rect(x, y, w * (questionIndex / quiz.questions.length), 2, 1);
+    return;
+  }
   const w = min(260, width - 72);
   const x = (width - w) / 2;
   const y = 177;
@@ -592,7 +708,9 @@ function drawProgress(quiz) {
 function drawResults(quiz) {
   const w = min(width - 36, 600);
   const x = (width - w) / 2;
-  const y = max(205, height / 2 - 145);
+  const y = isPhoneQuizInProgress()
+    ? max(12, (height - 290) / 2)
+    : max(205, height / 2 - 145);
   noStroke();
   fill(COLORS.card);
   stroke(COLORS.line);
@@ -764,6 +882,7 @@ function grade(correct) {
   contentScroll = 0;
   if (questionIndex + 1 >= currentQuiz().questions.length) {
     finished = true;
+    syncQuizLayout();
     saveQuizResult(currentQuiz());
   } else {
     questionIndex++;
