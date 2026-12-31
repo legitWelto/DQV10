@@ -10,7 +10,7 @@
     {
       "number": 1,
       "question": "Welches deutsche Bundesland hat nie das Grundgesetz ratifiziert?",
-      "answer": "Bayern FC Magdeburg"
+      "answer": "Bayern"
     },
     {
       "number": 2,
@@ -41,6 +41,11 @@
       "number": 7,
       "question": "Welches Textsatzprogramm wurde von Leslie Lamport aufbauend auf einem Programm von Donald Knuth entwickelt? Und nein, das Programm hat nichts mit Autoreifen, Einmalhandschuhen oder bestimmten sexuellen Vorlieben zu tun.",
       "answer": "LaTeX"
+    },
+    {
+      "number": 8,
+      "question": "Welcher Fußballverein gewann als einziger Verein aus der DDR einen Europapokal, nämlich den Europapokal der Pokalsieger im Jahr 1974?",
+      "answer": "1. FC Magdeburg"
     },
     {
       "number": 9,

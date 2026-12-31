@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Die Nobelpreis-Medaillen der Physiker Max von Laue und James Franck wurden 1940 vor dem Zugriff der Nazis geschützt, indem sie in einer Säuremischung aufgelöst wurden. Wie nennt man die Flüssigkeit aus Salzsäure und Salpetersäure im Verhältnis 3:1, die außer Gold auch Platin „verschwinden“ lässt? Nach dem Krieg wurde das zersetzte Gold übrigens an die Nobelstiftung geschickt, die neue Medaillen für Franck und von Laue herstellte.",
+      "answer": "Königswasser"
+    },
+    {
+      "number": 2,
+      "question": "Nicht nur Oliver Bierhoff sicherte mit einem Golden Goal den Titel, als er bei der Fußball-Europameisterschaft der Männer 1996 gegen Tschechien traf. Welches Endspiel eines internationalen Wettbewerbs wurde am 12. Oktober 2003 in der 98. Minute durch ein Golden Goal für das deutsche Team entschieden?",
+      "answer": "Endspiel der Frauen-Fußball-WM 2003 in den USA (Deutschland gegen Schweden; Nia Künzer per Kopf zum 2:1)"
+    },
+    {
       "number": 3,
       "question": "Der Goldene Reiter, das bekannteste Denkmal Dresdens, zeigt einen Herrscher auf einem Lipizzanerhengst. Dabei erscheint der Mann im Vergleich zum Pferd überlebensgroß. Welcher Kurfürst und König ist hier dargestellt?",
       "answer": "August der Starke"
@@ -45,7 +55,7 @@
     {
       "number": 10,
       "question": "Original Danziger Goldwasser ist das bekannteste Produkt der von Ambrosien Vermöllen 1598 gegründeten Liqueur-Fabrik. Die gibt es zwar nicht mehr, aber die Spirituose wird von der Hardenberg-Wilthen AG noch immer nach überlieferter Rezeptur und unter derselben Marke wie damals hergestellt. Die Marke bzw. der Name, unter dem die Danziger Fabrik bekannt wurde, ist bis heute auf den Flaschen zu lesen. Welche Bezeichnung steht da?",
-      "answer": "Der Lachs ​"
+      "answer": "Der Lachs"
     }
   ],
   "schemaVersion": 1

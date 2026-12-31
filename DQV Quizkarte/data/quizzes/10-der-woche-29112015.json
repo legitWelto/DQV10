@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "In Zürich wurde am 1. März 1983 eine neue Uhrenmarke lanciert: Billig, poppig bunt, hergestellt aus Plastik, und wenn sie kaputt war, konnte man sie nicht reparieren. Wie heißen die Uhren, die manche in den 80ern so kultig fanden, dass sie mehrere davon nebeneinander trugen?",
+      "answer": "Swatch"
+    },
+    {
+      "number": 2,
+      "question": "Ausgelöst durch den Hit Sonderzug nach Pankow durfte Udo Lindenberg am 25. Oktober 1983 in Ost-Berlin überraschend während der Veranstaltung Rock für den Frieden vor ausgesuchtem FDJ-Publikum auftreten. Wie hieß das Gebäude, in dem das Konzert stattfand und mit dessen Abriss 2006 begonnen wurde?",
+      "answer": "Palast der Republik"
+    },
+    {
       "number": 3,
       "question": "Begleitet von vehementen Protesten wurde 1983 in Buxtehude ein Modellversuch gestartet, der die Verkehrssicherheit in Innenstädten verbessern sollte. Die Zahl der Unfälle stieg zwar an, die der Verletzten nahm jedoch ab: zu Schaden kamen hauptsächlich Blech und Blumenkübel. Heute gehören die entsprechenden Verkehrsschilder vor allem in Wohngebieten ins normale Straßenbild. Welche Idee wurde da getestet?",
       "answer": "Tempo-30-Zone"

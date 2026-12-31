@@ -10,7 +10,7 @@
     {
       "number": 1,
       "question": "Nach dem Abstieg zweier weiterer Traditionsvereine in der vergangenen Spielzeit gab es in der Liste der \"dienstältesten\" Bundesliga-Vereine in den Top 5 einige Verwerfungen. Oben stehen nach wie vor der FC Bayern (seit 1965), Borussia Dortmund (1976) und Bayer Leverkusen (1979). Wer folgt nun mit etwas Abstand auf Platz 4?",
-      "answer": "VfL Wolfsburg (seit 1997) Fußballclub Union Berlin e. V. / 1. FC Union Berlin / Union Berlin / 1. FC Union FC Köln / 1. Fußball-Club Köln 01/07 e. V."
+      "answer": "VfL Wolfsburg (seit 1997)"
     },
     {
       "number": 2,
@@ -36,6 +36,16 @@
       "number": 6,
       "question": "Das Trainerkarussell drehte sich in der Bundesliga zuletzt so stark, dass gleich die sechs besten Teams der Vorsaison einen neuen Cheftrainer verpflichteten. Unter anderem kehrt der Schwiegersohn von Bert van Marwijk in die Bundesliga zurück. Welcher ehemalige Kapitän des FC Bayern München trainiert in dieser Saison den VfL Wolfsburg?",
       "answer": "Mark Peter Gertruda Andreas van Bommel"
+    },
+    {
+      "number": 7,
+      "question": "Unter den Torhymnen der Bundesligisten sind Klassiker wie Karnevalslieder, vereinseigene Oldies oder Operetten-Ouvertüren. Welcher Verein verzichtet als einziger gänzlich auf eine Torhymne? Heute (am 12.08.) klärt sich übrigens, gegen welchen Gegner dieser Verein in den kommenden zwei Wochen um die Teilnahme an der Gruppenphase der UEFA Europa Conference League spielen darf.",
+      "answer": "1. Fußballclub Union Berlin e. V. / 1. FC Union Berlin / Union Berlin / 1. FC Union"
+    },
+    {
+      "number": 8,
+      "question": "Am 19. Mai jährte sich in diesem Jahr das wohl dramatischste Bundesliga-Finale aller Zeiten zum 20. Mal. Rein tabellarisch gesehen waren jedoch einige andere Entscheidungen am Ende noch enger, allen voran in der Saison 1977/78, als sich Borussia Mönchengladbach trotz des 12:0-Sieges über den BVB am letzten Spieltag mit Platz 2 zufriedengeben musste. Welcher auch im kommenden Jahr in der Bundesliga spielende Verein konnte damals nach einem 5:0 über den FC St. Pauli dank der letztlich noch um drei Tore besseren Tordifferenz die vierte Gladbacher Meisterschaft in Folge unterbinden?",
+      "answer": "1. FC Köln / 1. Fußball-Club Köln 01/07 e. V."
     },
     {
       "number": 9,

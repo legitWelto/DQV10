@@ -10,7 +10,7 @@
     {
       "number": 1,
       "question": "Um auch die kleinen Vereine und einstigen Fußballmärchen zu ehren, statistisch aber auch die die Leistungen der ganz Großen zu unterstreichen, listet die Ewige Tabelle der Fußball-Bundesliga alle Teams, die jemals an der höchsten Spielklasse teilgenommen haben. Wie viele verschiedene Klubs - eine relativ naheliegende Schnapszahl übrigens - waren dies seit der Saison 1963/64?",
-      "answer": "55 FSV Mainz 05"
+      "answer": "55"
     },
     {
       "number": 2,
@@ -26,6 +26,11 @@
       "number": 4,
       "question": "Die oberen drei Fußball-Ligen in Deutschland gelten offiziell als Profi-Ligen. Während die 3.Liga die höchste Spielklasse des DFB darstellt, werden die 1. und die 2. Bundesliga von einem eigenen Verband organisiert. Wie heißt dieser Ende 2000 gegründete Verband? Er versteht sich auch als Lobby der deutschen Top-Klubs und ist Mitglied im World Leagues Forum .",
       "answer": "DFL (Deutsche Fußball Liga e. V.)"
+    },
+    {
+      "number": 5,
+      "question": "In der vergangenen Saison wurde bekanntlich der Videobeweis in der Bundesliga eingeführt. Seither ist er eine der wohl umstrittensten Maßnahmen, derer sich die Spielleiter bedienen können. Genauso umstritten war dann auch eine Schiedsrichter-Entscheidung im April. Aufgrund des Videobeweises ließ der Unparteiische die Spieler sieben Minuten nach Halbzeitpfiff nochmal antreten. Ein Handspiel im Strafraum des SC Freiburg bescherte welcher Mannschaft einen Elfmeter und beendete damit den ersten Durchgang mit 1:0 für das Heimteam?",
+      "answer": "1. FSV Mainz 05"
     },
     {
       "number": 6,

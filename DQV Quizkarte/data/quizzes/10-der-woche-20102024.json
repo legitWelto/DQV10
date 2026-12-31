@@ -23,6 +23,11 @@
       "answer": "Fürstentum LIECHTENSTEIN"
     },
     {
+      "number": 4,
+      "question": "Ganz logisch: Der Nationalfeiertag Taiwans bezieht sich auf den Beginn des Wuchang-Aufstands gegen die Qing-Dynastie 1911 und wird auch \"Double Ten Day\" genannt. An welchem Tag des Jahres wird er folglich gefeiert?",
+      "answer": "10. OKTOBER / 10.10."
+    },
+    {
       "number": 5,
       "question": "Der Frieden von San Stefano beendete am 3. März 1878 den Russisch-Osmanischen Krieg 1877–1878 und führte zur Unabhängigkeit welches EU-Mitgliedsstaats, in dem der 3. März daher als Nationalfeiertag gilt?",
       "answer": "Republik BULGARIEN"
@@ -50,7 +55,7 @@
     {
       "number": 10,
       "question": "Seit 1990 ist der 3. Oktober als Tag der Deutschen Einheit der Nationalfeiertag des wiedervereinigten Deutschlands. Welche beiden Tage (jeweils Tag und Monat) wurden in den deutschen Teilstaaten, der Bundesrepublik Deutschland und der Deutschen Demokratischen Republik, bis zu diesem Zeitpunkt jeweils als Nationalfeiertag begangen?",
-      "answer": "OKTOBER / 10.10. 17. JUNI (BRD) und 07.OKTOBER (DDR)"
+      "answer": "17. JUNI (BRD) und 07.OKTOBER (DDR)"
     }
   ],
   "schemaVersion": 1

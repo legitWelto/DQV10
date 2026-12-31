@@ -8,6 +8,11 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Martin Winterkorn ist von seinem Amt als Vorstandsvorsitzender der Volkswagen AG zurückgetreten; als sein Nachfolger ist Matthias Müller bestätigt. Aber wer war Winterkorns Vorgänger in dieser Funktion?",
+      "answer": "Bernd Pischetsrieder"
+    },
+    {
       "number": 2,
       "question": "Geena Davis und Susan Sarandon sind in Ridley Scotts Film Thelma & Louise (1991) mit einem metallic-grünen Cabrio unterwegs (Bj. 1966). Welches Modell ist es, das sogar ohne Brad Pitt auf dem Rücksitz als amerikanisches Traumauto gilt?",
       "answer": "Ford Thunderbird Convertible, kurz T-Bird"
@@ -46,6 +51,11 @@
       "number": 9,
       "question": "Sierra Sam begann seine \"Karriere\" 1949 in der Luftfahrttechnik, sein jüngerer Verwandter Sierra Stan war in der Automobilbranche beschäftigt. Die wissenschaftlichen Untersuchungen, in die sie und ihre Nachfolger involviert waren, haben die Sicherheit von Fahrzeugen erheblich verbessert. Unter welcher Bezeichnung sind sie und ihre ganze \"Familie\" landläufig bekannt? ï»¿10. ï»¿Sie wurde 1951 in der südfranzösischen Parfümstadt Grasse geboren, zog aber Benzin und Abgase immer dem Duft von Rosen und Jasmin vor. 1981 gelang ihr als erster Frau der Gesamtsieg bei einem Rallye-Weltmeisterschaftslauf, als sie die Rallye San Remo gewann. Heute ist sie die offizielle WRC-Managerin der Fédération Internationale de l'Automobile. Sie wird auch \"der schwarze Vulkan\" genannt, aber wie ist ihr richtiger Name?",
       "answer": "Crashtest-Dummys"
+    },
+    {
+      "number": 10,
+      "question": "Sie wurde 1951 in der südfranzösischen Parfümstadt Grasse geboren, zog aber Benzin und Abgase immer dem Duft von Rosen und Jasmin vor. 1981 gelang ihr als erster Frau der Gesamtsieg bei einem Rallye-Weltmeisterschaftslauf, als sie die Rallye San Remo gewann. Heute ist sie die offizielle WRC-Managerin der Fédération Internationale de l'Automobile. Sie wird auch \"der schwarze Vulkan\" genannt, aber wie ist ihr richtiger Name?",
+      "answer": "Michèle Mouton"
     }
   ],
   "schemaVersion": 1

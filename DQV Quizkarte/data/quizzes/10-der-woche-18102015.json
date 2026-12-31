@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Er gab dem RTL-Maskottchen Karlchen seine Stimme und moderierte Ein Tag wie kein anderer . Später leitete er auch die Neuauflage von Was bin ich? auf kabel eins. Welcher Fernsehmoderator ist gesucht?",
+      "answer": "Björn-Hergen Schimpf"
+    },
+    {
+      "number": 2,
+      "question": "Joscha Sauer ist bekannt für seine Cartoon-Reihe mit sehr schwarzem Humor, in der es um Lemminge, Yetis, Herrn Rebmann in der Wand und den Pudel des Todes geht. Wie heißt die Reihe?",
+      "answer": "NICHTLUSTIG"
+    },
+    {
       "number": 3,
       "question": "Maggie Thatcher wurde bekannt als Eiserne Lady . In ihrem früheren Leben hat sie aber auch als Chemikerin gearbeitet und war an der Entwicklung welcher Süßigkeit beteiligt?",
       "answer": "Softeis"
@@ -44,7 +54,7 @@
     },
     {
       "number": 10,
-      "question": "Nicht nur in der thüringischen Landesregierung gibt es mit Rot-Rot-Grün eine Dreierkoalition. Bereits seit 2012 besteht ein Dreierbündnis in Schleswig-Holstein. Wer ist dort die dritte Kraft im Bündnis mit SPD und Bündnis 90/Die Grünen?â",
+      "question": "Nicht nur in der thüringischen Landesregierung gibt es mit Rot-Rot-Grün eine Dreierkoalition. Bereits seit 2012 besteht ein Dreierbündnis in Schleswig-Holstein. Wer ist dort die dritte Kraft im Bündnis mit SPD und Bündnis 90/Die Grünen?",
       "answer": "SSW (Südschleswigscher Wählerverband)"
     }
   ],

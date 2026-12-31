@@ -22,6 +22,11 @@ OUT_FILE = Path(__file__).resolve().parents[1] / "data" / "manifest.json"
 ARTICLE_PATH = re.compile(r"^/10-der-woche/(20\d{2})/(\d{2})/([^/]+)/?$")
 MONTH_PATH = re.compile(r"^/10-der-woche/(20\d{2})/(\d{2})/?$")
 NUMBERED_LINE = re.compile(r"^\s*(10|[1-9])\s*[.)]\s*(.*?)\s*$")
+NUMBERED_LINE_ANY = re.compile(r"^\s*(\d+)\s*[.)]\s*(.*?)\s*$")
+DATED_QUESTION_LINE = re.compile(
+    r"^\s*(\d{1,2})\.\s*(Januar|Februar|März|April|Mai|Juni|Juli|August|September|Oktober|November|Dezember)\s*[–—-]\s*(.*?)\s*$",
+    flags=re.IGNORECASE,
+)
 BLOCK_TAGS = {"p", "li", "h1", "h2", "h3", "h4", "br"}
 SKIP_TAGS = {"script", "style", "noscript", "svg", "nav", "header", "footer"}
 
@@ -185,6 +190,7 @@ def numbered_entries(
     lines: list[str],
     stop_at_share_footer: bool = False,
     infer_gaps: bool = False,
+    number_pattern: re.Pattern[str] = NUMBERED_LINE,
 ) -> dict[int, str]:
     parts: dict[int, list[str]] = {}
     current: int | None = None
@@ -193,11 +199,20 @@ def numbered_entries(
         folded = line.casefold()
         if "zu den antworten" in folded:
             break
-        if stop_at_share_footer and current == 10 and folded in {"twittern", "teilen", "twittern teilen"}:
+        if (
+            stop_at_share_footer
+            and (current == 10 or (number_pattern is NUMBERED_LINE_ANY and current is not None and current >= 10))
+            and folded in {"twittern", "teilen", "twittern teilen"}
+        ):
             break
-        match = NUMBERED_LINE.match(line)
+        match = number_pattern.match(line)
         if match:
             number = int(match.group(1))
+            value = match.group(2)
+            if number_pattern is NUMBERED_LINE_ANY:
+                repeated_number = NUMBERED_LINE_ANY.match(value)
+                if repeated_number and int(repeated_number.group(1)) == number:
+                    value = repeated_number.group(2)
             if current is not None and pending:
                 missing = list(range(current + 1, number))
                 if infer_gaps and missing and len(pending) >= len(missing):
@@ -210,7 +225,7 @@ def numbered_entries(
                     parts.setdefault(current, []).extend(pending)
                 pending = []
             current = number
-            parts.setdefault(number, []).append(match.group(2))
+            parts.setdefault(number, []).append(value)
         elif current is not None:
             pending.append(line)
     if current is not None and pending:
@@ -218,10 +233,53 @@ def numbered_entries(
     return {number: clean_text(" ".join(text_parts)) for number, text_parts in parts.items()}
 
 
+def dated_question_entries(lines: list[str]) -> dict[int, str]:
+    """Number date-led daily prompts by their order in the source article."""
+    entries: list[list[str]] = []
+    current: list[str] | None = None
+    for line in lines:
+        if "zu den antworten" in line.casefold() or "hier geht es zu den lösungen" in line.casefold():
+            break
+        if DATED_QUESTION_LINE.match(line):
+            if current:
+                entries.append(current)
+            current = [line]
+        elif current is not None:
+            current.append(line)
+    if current:
+        entries.append(current)
+    if len(entries) <= 10:
+        return {}
+    return {
+        number: clean_text(" ".join(parts))
+        for number, parts in enumerate(entries, start=1)
+        if clean_text(" ".join(parts))
+    }
+
+
+def normalize_fallback_line(line: str) -> str:
+    """Remove common misdecoded zero-width prefixes before fallback matching."""
+    line = line.replace("\u00ef\u00bb\u00bf", "")
+    line = line.replace("\u00e2\u0080\u008b", "")
+    return clean_text(line)
+
+
+def pair_entries(questions: dict[int, str], answers: dict[int, str]) -> list[dict[str, object]]:
+    return [
+        {"number": number, "question": question, "answer": answers[number]}
+        for number, question in sorted(questions.items())
+        if number in answers and question and answers[number]
+    ]
+
+
 def parse_article(url: str, delay: float) -> dict | None:
     article = get_page(url, delay)
     question_lines = article.numbered_items or article.lines
     questions = numbered_entries(question_lines, infer_gaps=True)
+    date_questions: dict[int, str] = {}
+    if not questions:
+        date_questions = dated_question_entries(article.lines)
+        questions = date_questions
     if not questions:
         print(f"WARN: Keine nummerierten Fragen erkannt: {url}", file=sys.stderr)
         return None
@@ -238,9 +296,6 @@ def parse_article(url: str, delay: float) -> dict | None:
     answers_page = get_page(answer_url, delay)
     answer_lines = answers_page.numbered_items or answers_page.lines
     answers = numbered_entries(answer_lines, stop_at_share_footer=True)
-    if not answers:
-        print(f"WARN: Keine nummerierten Antworten erkannt: {answer_url}", file=sys.stderr)
-        return None
 
     date_match = re.search(r"(\d{2})\.(\d{2})\.(\d{4})", " ".join(article.headings + article.lines[:8]))
     date = None
@@ -253,17 +308,74 @@ def parse_article(url: str, delay: float) -> dict | None:
     title = clean_title(title)
 
     intro = extract_intro(article.lines, article.numbered_items)
-    paired = [
-        {"number": number, "question": question, "answer": answers[number]}
-        for number, question in sorted(questions.items())
-        if number in answers and question and answers[number]
-    ]
-    if len(paired) != 10:
-        print(f"WARN: {len(paired)} Frage-Antwort-Paare erkannt (erwartet 10): {url}", file=sys.stderr)
+    paired = pair_entries(questions, answers)
+    expected_count = len(date_questions) if date_questions else 10
+
+    # Keep the existing parse as the primary result. Recover only incomplete
+    # records, so already complete quizzes retain their exact question text.
+    if len(paired) < expected_count:
+        if not date_questions:
+            date_questions = dated_question_entries(article.lines)
+        if date_questions:
+            # Some special sets are a sequence of date-led prompts, not a
+            # numbered 1–10 list (the 2021 Olympics set has 17 entries).
+            questions = date_questions
+        else:
+            fallback_lines = [
+                normalize_fallback_line(line)
+                for line in article.lines
+                if not DATED_QUESTION_LINE.match(line)
+            ]
+            fallback_questions = numbered_entries(fallback_lines, infer_gaps=True)
+            questions = {**fallback_questions, **questions}
+
+        expected_answer_url = f"{BASE_URL}/10-der-woche-loesungen/{slug_from_url(url)}-loesungen"
+        answer_page_for_fallback = answers_page
+        if urlparse(answer_url).path.rstrip("/").rsplit("/", 1)[-1] != f"{slug_from_url(url)}-loesungen":
+            try:
+                answer_page_for_fallback = get_page(expected_answer_url, delay)
+                answer_url = expected_answer_url
+            except (HTTPError, URLError):
+                answer_page_for_fallback = answers_page
+
+        answer_blocks = None
+        if len(answer_page_for_fallback.numbered_items) == expected_count:
+            answer_blocks = answer_page_for_fallback.numbered_items
+        elif len(answer_page_for_fallback.lines) == expected_count:
+            answer_blocks = answer_page_for_fallback.lines
+        if answer_blocks is not None:
+            # On some solution pages the visible answer itself begins with a
+            # number (for example, "1. FC Nürnberg"). If there is exactly one
+            # text block per answer, page order is the reliable numbering.
+            fallback_answers = {}
+            for number, line in enumerate(answer_blocks, start=1):
+                answer = normalize_fallback_line(line)
+                prefix = NUMBERED_LINE_ANY.match(answer)
+                if prefix and int(prefix.group(1)) == number:
+                    answer = prefix.group(2)
+                if answer:
+                    fallback_answers[number] = answer
+        else:
+            fallback_answer_lines = answer_page_for_fallback.numbered_items or answer_page_for_fallback.lines
+            fallback_answers = numbered_entries(
+                fallback_answer_lines,
+                stop_at_share_footer=True,
+                number_pattern=NUMBERED_LINE_ANY,
+            )
+        if fallback_answers:
+            answers = fallback_answers
+        paired = pair_entries(questions, answers)
+    if not answers:
+        print(f"WARN: Keine nummerierten Antworten erkannt: {answer_url}", file=sys.stderr)
+    if len(paired) != expected_count:
+        print(
+            f"WARN: {len(paired)} Frage-Antwort-Paare erkannt (erwartet {expected_count}): {url}",
+            file=sys.stderr,
+        )
     if not paired:
         return None
 
-    slug = urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
+    slug = slug_from_url(url)
     return {
         "id": slug,
         "date": date,
@@ -274,6 +386,10 @@ def parse_article(url: str, delay: float) -> dict | None:
         "sample": False,
         "questions": paired,
     }
+
+
+def slug_from_url(url: str) -> str:
+    return urlparse(url).path.rstrip("/").rsplit("/", 1)[-1]
 
 
 def extract_intro(lines: list[str], numbered_items: list[str] | None = None) -> str:

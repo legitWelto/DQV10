@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "35 Jahre leitete Johan Wolfgang von Goethe die seinerzeit nach ihrem Gründer benannte Bibliothek, die aber seit ihrem 300. Jubiläum im Jahr 1991 den Namen ihrer größten Förderin trägt. Bei einem Brand 2004 wurde das Historische Bibliotheksgebäude mit dem berühmten Rokokosaal schwer beschädigt. Welche Bibliothek ist gemeint?",
+      "answer": "Herzogin Anna Amalia Bibliothek (in Weimar)"
+    },
+    {
+      "number": 2,
+      "question": "Über seinen einzigen Roman Savrola (1900) sagte er \"Ich möchte meinen Freunden dringend empfehlen, ihn nicht zu lesen.\" Das Nobelkomittee lobte ihn später auch eher „für seine Meisterschaft in der historischen und biographischen Darstellung sowie für die glänzende Redekunst“, als er 1953 für sein Werk Der Zweite Weltkrieg mit dem Literaturnobelpreis ausgezeichnet wurde. Wie heißt der 1874 geborene Autor, der jedoch vor allem als einer der bedeutendsten Staatsmänner des 20. Jahrhunderts bekannt ist?",
+      "answer": "Sir Winston Leonard Spencer-Churchill"
+    },
+    {
       "number": 3,
       "question": "Das Debütalbum Tales of Mystery and Imagination von The Alan Parsons Project vertont ausgewählte Werke eines amerikanischen Autors des 19. Jahrhunderts. Seine düstere Grundstimmung wird in einem Mix aus Rock und sinfonischen Elementen wiedergegeben. Welcher Schriftsteller, der nur 40 Jahre alt wurde, lieferte hier die literarische Basis?",
       "answer": "Edgar Allan Poe"

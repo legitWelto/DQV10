@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Als er im September 2012 offiziell in Betrieb genommen wurde, war der Containerterminal der einzige Hafen in Deutschland, der auch die allergrößten Containerschiffe voll beladen tideunabhängig abfertigen kann. Gebaut wurde er mit finanzieller Unterstützung der Länder Bremen und Niedersachsen. Wie heißt der Hafen?",
+      "answer": "JadeWeserPort (JWP)"
+    },
+    {
+      "number": 2,
+      "question": "Jede Menge Fehler bei den historischen Fakten, sechs Nominierungen für eine Goldene Himbeere, ein gewaltiges Jerry-Bruckheimer-Spektakel aus Pyrotechnik und Special Effects, eine melodramatische Geschichte um eine Frau zwischen zwei besten Freunden – offenbar war dies das perfekte Rezept für einen der ganz großen Kassenerfolge des Jahres. In welchem Film von 2001 sah Kate Beckinsale auch im blutigen Kittel einfach super aus?",
+      "answer": "Pearl Harbor"
+    },
+    {
       "number": 3,
       "question": "Welche Stadt war bis 1918 Österreichs bedeutendster Handelshafen und einer der wichtigen Stützpunkte der k.u.k. Kriegsmarine?",
       "answer": "Triest"

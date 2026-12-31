@@ -8,6 +8,11 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Wie viele natürliche Zahlen mit genau vier Ziffern gibt es?",
+      "answer": "9.000 (oder 9.001 inklusive der \"0\" - beide Konventionen für den Raum der natürlichen Zahlen werden verwendet)"
+    },
+    {
       "number": 2,
       "question": "Was waren die vier Elemente in der vom griechischen Naturphilosophen Empedokles entwickelten Lehre?",
       "answer": "Feuer, Wasser, Erde, Luft"
@@ -45,7 +50,7 @@
     {
       "number": 9,
       "question": "Wer trug nach Jürgen Kohler am zweitlängsten die Rückennummer 4 in der deutschen Fußballnationalmannschaft der Männer? Der Verteidiger wurde in den 1980er-Jahren Europameister, zweimal Vizeweltmeister, einmal Deutscher Meister sowie einmal Deutschlands Fußballer des Jahres.",
-      "answer": "000 (oder 9.001 inklusive der \"0\" - beide Konventionen für den Raum der natürlichen Zahlen werden verwendet) Karlheinz Helmut Förster"
+      "answer": "Karlheinz Helmut Förster"
     },
     {
       "number": 10,

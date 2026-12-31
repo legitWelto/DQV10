@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Im Jahr 1708 ist bei einer Seeschlacht in der Karibik das Schiff „ San José “ gesunken, dessen Wrack kürzlich entdeckt wurde. An Bord sollen Gold und Smaragde im Wert von 3 bis 17 Milliarden US-Dollar gewesen sein. Anspruch darauf erheben sowohl das Land, in dessen Gewässern das Schiff gefunden wurde, und jenes, unter dessen Flagge es vor über 300 Jahren fuhr. Welche beiden Länder liegen da im Clinch?",
+      "answer": "Kolumbien und Spanien"
+    },
+    {
+      "number": 2,
+      "question": "Der Nobelpreis für Physiologie oder Medizin wurde 2015 geteilt: die eine Hälfte bekommen zwei Forscher für ihre Erkenntnisse über Fadenwürmer, die andere Hälfte geht an die Chinesin Tu Youyou. Gegen welche Krankheit hat sie einen effektiven Wirkstoff entwickelt?",
+      "answer": "Malaria"
+    },
+    {
       "number": 3,
       "question": "Im Mai wurde ein neuer (gesicherter) Rekord des für ein Gemälde bezahlten Preises aufgestellt. Wie heißt das Werk von Pablo Picasso, das beim Auktionshaus Christie´s für 179,4 Mio. USD verkauft wurde ?",
       "answer": "Die Frauen von Algier / Les femmes d'Alger (Version \"O\")"

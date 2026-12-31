@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Wer unternimmt im Film „ Zurück in die Zukunft “ als Erster eine Zeitreise mit dem umgebauten DeLorean?",
+      "answer": "Hund Einstein"
+    },
+    {
+      "number": 2,
+      "question": "Im Jahr 622 n. Chr. verließ der Religionsbegründer seine Heimat und zog in eine etwa 340 km (Luftlinie) entfernte Stadt. Für welche Religion begann damit ihre Zeitrechnung?",
+      "answer": "Islam"
+    },
+    {
       "number": 3,
       "question": "Das Musikstück Time beginnt mit dem Geräusch des Tickens verschiedener Uhren, das in deren gleichzeitiges Läuten, Schlagen und Klingeln übergeht. Welche britische Rockband veröffentlichte es 1973 auf ihrem bekanntesten Album?",
       "answer": "Pink Floyd"

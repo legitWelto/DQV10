@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "In Manche mögen's heiß spielt Marilyn Monroe die Sängerin und Ukulele-Spielerin Sugar . Wie heißt Sugar mit vollem Namen?",
+      "answer": "Sugar \"Kane\" Kowalczyk"
+    },
+    {
+      "number": 2,
+      "question": "Sucre liegt auf rund 2800 m, hat ein gemäßigtes Klima und gilt als eine der schönsten Städte Südamerikas. Von welchem Land ist Sucre die konstitutionelle Hauptstadt, jedoch nicht Regierungssitz?",
+      "answer": "Bolivien"
+    },
+    {
       "number": 3,
       "question": "Jacob Christoph Rad leitete eine Zuckerfabrik in Mähren und erhielt 1843 ein Patent auf ein Utensil, das er im Wesentlichen aus mehreren Blechstreifen gebaut hatte. Welches inzwischen alltägliche Produkt konnte mit seiner Erfindung erstmals hergestellt werden?",
       "answer": "Würfelzucker"

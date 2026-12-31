@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "„ ...und grün des Lebens goldner Baum “, stellt Mephistopheles in Goethes Faust fest. Aber mit welchem bekannten Zitat beginnt dieser Ausspruch?",
+      "answer": "Grau, teurer Freund, ist alle Theorie,..."
+    },
+    {
+      "number": 2,
+      "question": "Unterschiede zum US-amerikanischen Gegenstück gibt es u.a. hinsichtlich der Spielfeldabmessungen und der Teamgröße. Bei welcher Sportart kämpfen die besten kanadischen Teams alljährlich um den Grey Cup ?",
+      "answer": "Canadian Football"
+    },
+    {
       "number": 3,
       "question": "Der Zyklus Acht Grau war eine Auftragsarbeit für die Deutsche Guggenheim Berlin. Welcher einflussreiche deutsche Künstler schuf das Werk, das aus acht monumentalen verspiegelten Tafeln besteht?",
       "answer": "Gerhard Richter"

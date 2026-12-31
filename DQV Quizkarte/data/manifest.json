@@ -1,7 +1,7 @@
 {
   "schemaVersion": 2,
   "source": "https://www.quizverein.de/10-der-woche",
-  "generatedAt": "2026-12-31T12:34:52+00:00",
+  "generatedAt": "2026-12-31T22:28:46+00:00",
   "quizzes": [
     {
       "id": "10-am-donnerstag-31122026",
@@ -631,7 +631,7 @@
       "id": "10-am-donnerstag-02042026",
       "date": "2026-04-02",
       "title": "10 am Donnerstag - 02.04.2026",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-02042026.json"
     },
@@ -735,7 +735,7 @@
       "id": "10-der-woche-15022026",
       "date": "2026-02-15",
       "title": "10 der Woche - 15.02.2026",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-15022026.json"
     },
@@ -1191,7 +1191,7 @@
       "id": "10-am-donnerstag-31072025",
       "date": "2025-07-31",
       "title": "10 am Donnerstag - 31.07.2025",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-31072025.json"
     },
@@ -1303,7 +1303,7 @@
       "id": "10-am-donnerstag-22052025",
       "date": "2025-05-22",
       "title": "10 am Donnerstag - 22.05.2025",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-22052025.json"
     },
@@ -1735,7 +1735,7 @@
       "id": "10-der-woche-20102024",
       "date": "2024-10-20",
       "title": "10 der Woche - 20.10.2024",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-20102024.json"
     },
@@ -4199,7 +4199,7 @@
       "id": "10-am-donnerstag-10032022",
       "date": "2022-03-10",
       "title": "10 am Donnerstag - 10.03.2022",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-10032022.json"
     },
@@ -4911,7 +4911,7 @@
       "id": "10-am-donnerstag-12082021",
       "date": "2021-08-12",
       "title": "10 am Donnerstag - 12.08.2021",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-12082021.json"
     },
@@ -4959,7 +4959,7 @@
       "id": "10-am-donnerstag-29072021",
       "date": "2021-07-29",
       "title": "10 am Donnerstag - 29.07.2021",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-29072021.json"
     },
@@ -4975,7 +4975,7 @@
       "id": "10-der-woche-25072021",
       "date": "2021-07-25",
       "title": "10 der Woche - 25.07.2021",
-      "questionCount": 8,
+      "questionCount": 17,
       "sample": false,
       "file": "quizzes/10-der-woche-25072021.json"
     },
@@ -5375,7 +5375,7 @@
       "id": "throwback-tuesday-30032021",
       "date": "2021-03-30",
       "title": "Throwback Tuesday - 30.03.2021",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/throwback-tuesday-30032021.json"
     },
@@ -5663,7 +5663,7 @@
       "id": "throwback-tuesday-05012021",
       "date": "2021-01-05",
       "title": "Throwback Tuesday - 05.01.2021",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/throwback-tuesday-05012021.json"
     },
@@ -6471,7 +6471,7 @@
       "id": "10-am-donnerstag-14052020",
       "date": "2020-05-14",
       "title": "10 am Donnerstag - 14.05.2020",
-      "questionCount": 7,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-am-donnerstag-14052020.json"
     },
@@ -7319,7 +7319,7 @@
       "id": "10-der-woche-26082018",
       "date": "2018-08-26",
       "title": "10 der Woche - 26.08.2018",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-26082018.json"
     },
@@ -8335,7 +8335,7 @@
       "id": "10-der-woche-01052016",
       "date": "2016-05-01",
       "title": "10 der Woche - 01.05.2016",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-01052016.json"
     },
@@ -8350,8 +8350,8 @@
     {
       "id": "10-der-woche-17042016",
       "date": "2016-04-17",
-      "title": "10 der Woche - 17﻿.04.2016",
-      "questionCount": 8,
+      "title": "10 der Woche - 17.04.2016",
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-17042016.json"
     },
@@ -8471,7 +8471,7 @@
       "id": "10-der-woche-27122015",
       "date": "2015-12-27",
       "title": "10 der Woche - 27.12.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-27122015.json"
     },
@@ -8479,7 +8479,7 @@
       "id": "10-der-woche-13122015",
       "date": "2015-12-13",
       "title": "10 der Woche - 13.12.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-13122015.json"
     },
@@ -8487,7 +8487,7 @@
       "id": "10-der-woche-06122015",
       "date": "2015-12-06",
       "title": "10 der Woche - 06.12.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-06122015.json"
     },
@@ -8495,7 +8495,7 @@
       "id": "10-der-woche-29112015",
       "date": "2015-11-29",
       "title": "10 der Woche - 29.11.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-29112015.json"
     },
@@ -8503,7 +8503,7 @@
       "id": "10-der-woche-22112015",
       "date": "2015-11-22",
       "title": "10 der Woche - 22.11.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-22112015.json"
     },
@@ -8511,7 +8511,7 @@
       "id": "10-der-woche-15112015",
       "date": "2015-11-15",
       "title": "10 der Woche - 15.11.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-15112015.json"
     },
@@ -8519,7 +8519,7 @@
       "id": "10-der-woche-08112015",
       "date": "2015-11-08",
       "title": "10 der Woche - 08.11.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-08112015.json"
     },
@@ -8527,7 +8527,7 @@
       "id": "10-der-woche-01112015",
       "date": "2015-11-01",
       "title": "10 der Woche - 01.11.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-01112015.json"
     },
@@ -8535,7 +8535,7 @@
       "id": "10-der-woche-25102015",
       "date": "2015-10-25",
       "title": "10 der Woche - 25.10.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-25102015.json"
     },
@@ -8543,7 +8543,7 @@
       "id": "10-der-woche-18102015",
       "date": "2015-10-18",
       "title": "10 der Woche - 18.10.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-18102015.json"
     },
@@ -8551,7 +8551,7 @@
       "id": "10-der-woche-04102015",
       "date": "2015-10-04",
       "title": "10 der Woche - 04.10.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-04102015.json"
     },
@@ -8559,7 +8559,7 @@
       "id": "10-der-woche-27092015",
       "date": "2015-09-27",
       "title": "10 der Woche - 27.09.2015",
-      "questionCount": 8,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-27092015.json"
     },
@@ -8759,7 +8759,7 @@
       "id": "10-der-woche-15032015",
       "date": "2015-03-15",
       "title": "10 der Woche - 15.03.2015",
-      "questionCount": 9,
+      "questionCount": 10,
       "sample": false,
       "file": "quizzes/10-der-woche-15032015.json"
     },

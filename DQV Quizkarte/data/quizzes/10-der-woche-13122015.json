@@ -8,6 +8,16 @@
   "sample": false,
   "questions": [
     {
+      "number": 1,
+      "question": "Welches bedeutende thüringische Bauwerk ist seit 1999 UNESCO-Weltkulturerbe, diente Ludwig II. als Vorbild für Schloss Neuschwanstein und beherbergte Persönlichkeiten wie Martin Luther, Fritz Erbe, Johann Wolfgang von Goethe und Franz Liszt?",
+      "answer": "Wartburg"
+    },
+    {
+      "number": 2,
+      "question": "Welcher pflanzliche Süßstoff ergänzt Zucker in der grün etikettierten Coca-Cola Life ?",
+      "answer": "Stevia"
+    },
+    {
       "number": 3,
       "question": "Welcher Song war der erste Nummer-eins-Hit des neuen Jahrtausends? Grundlage dieses Liedes war übrigens ein sehr berühmter Nachbarschaftsstreit zwischen Regina Zindler und ihrem Nachbarn Gerd Trommer.",
       "answer": "Maschen-Draht-Zaun"
