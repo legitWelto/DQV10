@@ -108,7 +108,7 @@ body {
   border-bottom: 1px solid var(--line);
   background: rgba(16, 26, 27, .96);
 }
-.picker-heading, #scoreboard, #quiz-browser, #menu-status { width: min(100%, 1320px); margin-left: auto; margin-right: auto; }
+.picker-heading, #scoreboard, #quiz-search, #quiz-browser, #menu-status { width: min(100%, 1320px); margin-left: auto; margin-right: auto; }
 .picker-heading { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-bottom: 22px; }
 .picker-kicker { margin: 0 0 5px; color: var(--accent); font: 10px "DM Mono", monospace; letter-spacing: .12em; }
 .picker-heading h1 { margin: 0; font-size: clamp(24px, 3vw, 36px); line-height: 1.15; }
@@ -150,6 +150,22 @@ body {
 .score-tile { min-width: 150px; padding: 11px 16px; border: 1px solid var(--line); border-radius: 10px; background: rgba(23, 35, 35, .78); text-align: center; }
 .score-tile strong { display: block; color: var(--accent); font: 600 17px "DM Mono", monospace; }
 .score-tile span { display: block; margin-top: 3px; color: var(--muted); font: 9px "DM Mono", monospace; letter-spacing: .08em; }
+#quiz-search { margin-bottom: 13px; }
+#search-heading { display: block; margin-bottom: 6px; color: var(--ink); font-size: 12px; font-weight: 700; }
+#quiz-search-input { display: block; width: 100%; min-height: 43px; padding: 0 13px; border: 1px solid var(--line); border-radius: 9px; color: var(--ink); background: rgba(23, 35, 35, .92); font: 14px Manrope, sans-serif; }
+#quiz-search-input::placeholder { color: #7d8b84; }
+#quiz-search-input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+#search-status { min-height: 16px; margin: 5px 0 0; color: var(--muted); font-size: 10px; }
+#search-results { display: grid; gap: 7px; margin-top: 9px; }
+.search-result { padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; background: rgba(23, 35, 35, .84); }
+.search-result-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.search-result-title { flex: 1; min-width: 0; overflow: hidden; padding: 0; border: 0; color: var(--ink); background: transparent; text-align: left; text-overflow: ellipsis; white-space: nowrap; font: 700 12px Manrope, sans-serif; cursor: pointer; }
+.search-result-title:hover { color: var(--accent); }
+.search-result-title:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+.search-result-meta { flex: 0 0 auto; color: var(--muted); font: 10px "DM Mono", monospace; }
+.search-result-why { margin: 6px 0 0; color: var(--accent); font: 9px "DM Mono", monospace; letter-spacing: .04em; }
+.search-result-excerpt { margin: 3px 0 0; color: #c2cbc3; font-size: 11px; line-height: 1.5; }
+#search-results .search-empty { margin: 0; padding: 10px 12px; border: 1px solid var(--line); border-radius: 9px; color: var(--muted); background: rgba(23, 35, 35, .64); font-size: 11px; }
 #quiz-browser { display: grid; grid-template-columns: .8fr .9fr 1.7fr; gap: 12px; }
 .menu-level { min-width: 0; padding: 13px; border: 1px solid var(--line); border-radius: 12px; background: rgba(23, 35, 35, .84); }
 .menu-level h2 { margin: 0 0 9px; color: var(--muted); font: 10px "DM Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
@@ -211,6 +227,16 @@ kbd { padding: 3px 6px; border: 1px solid #34413c; border-radius: 5px; color: #b
   .score-tile { min-width: 0; flex: 1; padding: 7px 4px; }
   .score-tile strong { font-size: 12px; }
   .score-tile span { font-size: 7px; }
+  #quiz-search { margin-bottom: 9px; }
+  #search-heading { font-size: 11px; }
+  #quiz-search-input { min-height: 39px; padding: 0 10px; font-size: 12px; }
+  #search-status { margin-top: 4px; font-size: 9px; }
+  #search-results { gap: 5px; margin-top: 6px; }
+  .search-result { padding: 8px 9px; }
+  .search-result-title { font-size: 11px; }
+  .search-result-meta { font-size: 8px; }
+  .search-result-why { font-size: 8px; }
+  .search-result-excerpt { font-size: 10px; }
   #quiz-browser { grid-template-columns: 1fr 1fr; gap: 7px; }
   .menu-level { padding: 8px 7px; }
   .menu-level h2 { font-size: 8px; }

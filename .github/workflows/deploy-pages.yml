@@ -25,17 +25,17 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v6
       - name: Set up Python
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         uses: actions/setup-python@v7
         with:
           python-version: '3.13'
       - name: Parse newest quizzes
         if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: python "DQV Quizkarte/tools/parse_dqv.py"
+      - name: Build intro and question search index
+        run: python "DQV Quizkarte/tools/build_search_index.py"
       - name: Commit quiz archive updates
-        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
         run: |
-          git add -- "DQV Quizkarte/data/manifest.json" "DQV Quizkarte/data/quizzes/"
+          git add -- "DQV Quizkarte/data/manifest.json" "DQV Quizkarte/data/quizzes/" "DQV Quizkarte/data/search-index.json"
           if git diff --cached --quiet; then
             echo "No quiz data changes to commit."
             exit 0

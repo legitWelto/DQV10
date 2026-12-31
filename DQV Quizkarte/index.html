@@ -33,7 +33,7 @@
               <div>
                 <p class="picker-kicker">QUIZ-ARCHIV</p>
                 <h1 id="picker-heading">Quiz auswählen</h1>
-                <p class="picker-description">Wähle Jahr, Monat und Quiz. Die Fragen werden erst nach deiner Auswahl geladen.</p>
+                <p class="picker-description">Suche nach Thema, Stichwort oder Frage oder wähle Jahr, Monat und Quiz.</p>
               </div>
             </div>
             <div id="scoreboard" aria-label="Dein Quizstand">
@@ -41,6 +41,12 @@
               <div class="score-tile"><strong id="total-score">0</strong><span>GESAMTPUNKTE</span></div>
               <div class="score-tile"><strong id="average-score">–</strong><span>Ø BESTWERT</span></div>
             </div>
+            <section id="quiz-search" aria-labelledby="search-heading">
+              <label id="search-heading" for="quiz-search-input">Quiz durchsuchen</label>
+              <input id="quiz-search-input" type="search" autocomplete="off" spellcheck="false" placeholder="Thema, Stichwort oder Frage …" aria-describedby="search-status" />
+              <p id="search-status" role="status" aria-live="polite">Durchsucht Einleitungen und Fragen. Treffer aktualisieren sich beim Tippen.</p>
+              <div id="search-results" aria-label="Suchergebnisse" hidden></div>
+            </section>
             <div id="quiz-browser" aria-label="Quiz-Archiv: Jahr, Monat und Quiz">
               <section class="menu-level" aria-labelledby="year-heading">
                 <h2 id="year-heading">1 · Jahr</h2>

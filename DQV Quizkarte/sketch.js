@@ -1,4 +1,5 @@
 const DATA_URL = "data/manifest.json";
+const SEARCH_INDEX_URL = "data/search-index.json";
 const PROGRESS_KEY = "dqv-quiz-progress-v1";
 const SETTINGS_KEY = "dqv-quiz-settings-v1";
 // p5 canvas text gets a single family name; the settings preview can use CSS stacks.
@@ -20,6 +21,9 @@ const COLORS = {
 };
 
 let archive = null;
+let searchIndex = null;
+let searchIndexPromise = null;
+let searchTerms = [];
 let selectedQuiz = null;
 let selectedQuizId = null;
 let questionIndex = 0;
@@ -42,6 +46,10 @@ let quizLoadRequest = 0;
 const quizCache = new Map();
 const progress = readProgress();
 const settings = readSettings();
+const searchPassageCache = new Map();
+const searchPassageRequests = new Map();
+let searchRenderVersion = 0;
+let searchEvidenceTimer = 0;
 
 function setup() {
   const canvas = createCanvas(windowWidth, canvasHeight());
@@ -59,6 +67,7 @@ function setup() {
     updatePickerToggle();
   });
   setupSettings();
+  setupSearch();
   openQuizPicker();
   loadManifest();
 }
@@ -214,6 +223,7 @@ async function loadManifest() {
     renderYears();
     renderMonths();
     renderQuizzes();
+    renderSearchResults(document.querySelector("#quiz-search-input").value);
     if (document.querySelector("#picker").open) {
       document.querySelector("#year-options button")?.focus();
     }
@@ -225,6 +235,302 @@ async function loadManifest() {
     archive = { quizzes: [] };
     setMenuStatus("Das Quiz-Manifest konnte nicht geladen werden. Bitte lade die Seite über einen lokalen Webserver.");
     console.error("Quiz-Manifest konnte nicht geladen werden:", error);
+  }
+}
+
+function setupSearch() {
+  const input = document.querySelector("#quiz-search-input");
+  input.addEventListener("input", (event) => {
+    renderSearchResults(event.currentTarget.value);
+    if (queryParts(event.currentTarget.value).length && !searchIndex) loadSearchIndex();
+  });
+}
+
+function loadSearchIndex() {
+  if (searchIndex) return Promise.resolve();
+  if (searchIndexPromise) return searchIndexPromise;
+  const status = document.querySelector("#search-status");
+  searchIndexPromise = (async () => {
+    try {
+      const response = await fetch(SEARCH_INDEX_URL);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const index = await response.json();
+      if (index.schemaVersion !== 2 || !Array.isArray(index.documents) || !index.terms) {
+        throw new Error("Unerwartetes Suchindex-Format.");
+      }
+      searchIndex = index;
+      searchTerms = Object.keys(index.terms).sort();
+      if (status) status.textContent = "Durchsucht Einleitungen und Fragen. Treffer aktualisieren sich beim Tippen.";
+      renderSearchResults(document.querySelector("#quiz-search-input").value);
+    } catch (error) {
+      searchIndexPromise = null;
+      if (status) status.textContent = "Die Suche ist gerade nicht verfügbar.";
+      console.error("Suchindex konnte nicht geladen werden:", error);
+    }
+  })();
+  return searchIndexPromise;
+}
+
+function normalizeSearchText(value) {
+  return value.normalize("NFKC").toLocaleLowerCase("de-DE").replace(/ß/g, "ss").replace(/ς/g, "σ");
+}
+
+function queryParts(value) {
+  const normalized = normalizeSearchText(value);
+  const found = [...normalized.matchAll(/[\p{L}\p{N}]+/gu)].map((match) => match[0]);
+  const trailingSpace = /\s$/u.test(value);
+  return found.map((term, index) => ({
+    term,
+    prefix: (!trailingSpace && index === found.length - 1) || term.length < 2
+  }));
+}
+
+function termsWithPrefix(prefix) {
+  let low = 0;
+  let high = searchTerms.length;
+  while (low < high) {
+    const middle = (low + high) >> 1;
+    if (searchTerms[middle] < prefix) low = middle + 1;
+    else high = middle;
+  }
+  const matches = [];
+  for (let index = low; index < searchTerms.length && searchTerms[index].startsWith(prefix); index++) {
+    matches.push(searchTerms[index]);
+  }
+  return matches;
+}
+
+function scoreIndexTerm(term) {
+  const fields = searchIndex.terms[term];
+  if (!fields) return new Map();
+  const frequencies = new Map();
+  for (const field of ["intro", "questions"]) {
+    for (const [docNumber, frequency] of fields[field] || []) {
+      let counts = frequencies.get(docNumber);
+      if (!counts) {
+        counts = { intro: 0, questions: 0 };
+        frequencies.set(docNumber, counts);
+      }
+      counts[field] = frequency;
+    }
+  }
+
+  const documentCount = searchIndex.documentCount;
+  const inverseDocumentFrequency = Math.log(1 + (documentCount - frequencies.size + 0.5) / (frequencies.size + 0.5));
+  const { k1, b, fieldWeights } = searchIndex.algorithm;
+  const scores = new Map();
+  for (const [docNumber, counts] of frequencies) {
+    const document = searchIndex.documents[docNumber];
+    let weightedFrequency = 0;
+    for (const field of ["intro", "questions"]) {
+      const length = field === "intro" ? document.introLength : document.questionsLength;
+      const averageLength = searchIndex.averageFieldLengths[field] || 1;
+      const normalization = 1 - b[field] + b[field] * (length / averageLength);
+      weightedFrequency += fieldWeights[field] * counts[field] / normalization;
+    }
+    if (weightedFrequency > 0) {
+      scores.set(docNumber, inverseDocumentFrequency * ((k1 + 1) * weightedFrequency) / (k1 + weightedFrequency));
+    }
+  }
+  return scores;
+}
+
+function rankSearchResults(parts) {
+  const scores = new Map();
+  for (const part of parts.filter((item) => !item.prefix)) {
+    const termScores = scoreIndexTerm(part.term);
+    for (const [docNumber, score] of termScores) {
+      scores.set(docNumber, (scores.get(docNumber) || 0) + score);
+    }
+  }
+
+  const prefixes = parts.filter((item) => item.prefix);
+  for (const part of prefixes) {
+    const bestPrefixScores = new Map();
+    for (const term of termsWithPrefix(part.term)) {
+      for (const [docNumber, score] of scoreIndexTerm(term)) {
+        if (score > (bestPrefixScores.get(docNumber) || 0)) bestPrefixScores.set(docNumber, score);
+      }
+    }
+    for (const [docNumber, score] of bestPrefixScores) {
+      scores.set(docNumber, (scores.get(docNumber) || 0) + score);
+    }
+  }
+
+  return [...scores]
+    .filter(([, score]) => score > 0)
+    .sort((left, right) => {
+      const scoreOrder = right[1] - left[1];
+      if (scoreOrder) return scoreOrder;
+      const leftDate = quizDate(searchIndex.documents[left[0]]);
+      const rightDate = quizDate(searchIndex.documents[right[0]]);
+      return rightDate.localeCompare(leftDate);
+    })
+    .slice(0, 5)
+    .map(([docNumber, score]) => ({ document: searchIndex.documents[docNumber], score }));
+}
+
+function passageMatchCount(text, parts) {
+  const tokens = new Set([...normalizeSearchText(text).matchAll(/[\p{L}\p{N}]+/gu)].map((match) => match[0]));
+  return parts.reduce((count, part) => {
+    const matched = part.prefix
+      ? [...tokens].some((token) => token.startsWith(part.term))
+      : tokens.has(part.term);
+    return count + (matched ? 1 : 0);
+  }, 0);
+}
+
+function passageExcerpt(text, parts, limit = 210) {
+  if (text.length <= limit) return text;
+  const matches = [...text.matchAll(/[\p{L}\p{N}]+/gu)];
+  const firstMatch = matches.find((token) => {
+    const normalizedToken = normalizeSearchText(token[0]);
+    return parts.some((part) => part.prefix
+      ? normalizedToken.startsWith(part.term)
+      : normalizedToken === part.term);
+  });
+  const center = firstMatch ? firstMatch.index : 0;
+  let start = Math.max(0, center - 65);
+  if (start > 0) {
+    const nextSpace = text.indexOf(" ", start);
+    start = nextSpace < 0 ? start : nextSpace + 1;
+  }
+  let end = Math.min(text.length, start + limit);
+  if (end < text.length) {
+    const previousSpace = text.lastIndexOf(" ", end);
+    if (previousSpace > start + limit * 0.65) end = previousSpace;
+  }
+  return `${start ? "…" : ""}${text.slice(start, end).trim()}${end < text.length ? "…" : ""}`;
+}
+
+function bestSearchEvidence(document, parts) {
+  const passages = [];
+  if (document.intro) passages.push({ text: document.intro, label: "Einleitung" });
+  for (const question of document.questions || []) {
+    if (question.text) passages.push({ text: question.text, label: `Frage ${question.number}` });
+  }
+  let best = null;
+  for (const passage of passages) {
+    const matches = passageMatchCount(passage.text, parts);
+    if (matches > (best?.matches || 0)) best = { ...passage, matches };
+  }
+  if (!best) return { label: "Quiztext", excerpt: "Dieser Quiztext passt zu deiner Suche." };
+  return { label: best.label, excerpt: passageExcerpt(best.text, parts) };
+}
+
+function loadSearchPassages(quiz) {
+  if (searchPassageCache.has(quiz.id)) return Promise.resolve(searchPassageCache.get(quiz.id));
+  if (searchPassageRequests.has(quiz.id)) return searchPassageRequests.get(quiz.id);
+  const quizUrl = new URL(quiz.file, new URL(DATA_URL, document.baseURI));
+  const request = fetch(quizUrl)
+    .then((response) => {
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      return response.json();
+    })
+    .then((data) => {
+      const passages = {
+        intro: String(data.intro || ""),
+        questions: Array.isArray(data.questions)
+          ? data.questions.filter((item) => item && typeof item === "object").map((item) => ({
+            number: item.number,
+            text: String(item.question || "")
+          }))
+          : []
+      };
+      searchPassageCache.set(quiz.id, passages);
+      return passages;
+    })
+    .finally(() => searchPassageRequests.delete(quiz.id));
+  searchPassageRequests.set(quiz.id, request);
+  return request;
+}
+
+function setSearchEvidence(why, excerpt, quizText, parts) {
+  const evidence = bestSearchEvidence(quizText, parts);
+  why.textContent = `Passt zu deiner Suche · ${evidence.label}`;
+  excerpt.textContent = evidence.excerpt;
+}
+
+function renderSearchResults(value) {
+  const renderVersion = ++searchRenderVersion;
+  const resultsBox = document.querySelector("#search-results");
+  const status = document.querySelector("#search-status");
+  const parts = queryParts(value);
+  window.clearTimeout(searchEvidenceTimer);
+  resultsBox.replaceChildren();
+  if (!parts.length) {
+    resultsBox.hidden = true;
+    if (value.trim() && status) status.textContent = "Gib mindestens ein Suchwort ein.";
+    else if (status && searchIndex) status.textContent = "Durchsucht Einleitungen und Fragen. Treffer aktualisieren sich beim Tippen.";
+    return;
+  }
+  resultsBox.hidden = false;
+  if (!searchIndex || !archive) {
+    const loading = document.createElement("p");
+    loading.className = "search-empty";
+    loading.textContent = "Suche wird geladen …";
+    resultsBox.append(loading);
+    if (status) status.textContent = "";
+    return;
+  }
+
+  const results = rankSearchResults(parts);
+  if (!results.length) {
+    const empty = document.createElement("p");
+    empty.className = "search-empty";
+    empty.textContent = "Keine passenden Quiz gefunden.";
+    resultsBox.append(empty);
+    if (status) status.textContent = "0 Treffer";
+    return;
+  }
+
+  const pendingEvidence = [];
+  for (const { document: quiz } of results) {
+    const card = document.createElement("article");
+    card.className = "search-result";
+    const heading = document.createElement("div");
+    heading.className = "search-result-heading";
+    const titleButton = document.createElement("button");
+    titleButton.type = "button";
+    titleButton.className = "search-result-title";
+    titleButton.textContent = quiz.title || "Quiz ohne Titel";
+    titleButton.title = "Dieses Quiz spielen";
+    titleButton.addEventListener("click", () => selectQuiz(quiz));
+    const meta = document.createElement("span");
+    meta.className = "search-result-meta";
+    const date = quizDate(quiz).match(/^(\d{4})-(\d{2})-(\d{2})$/);
+    const dateLabel = date ? `${date[3]}.${date[2]}.${date[1]}` : "";
+    meta.textContent = [dateLabel, `${quiz.questionCount} Fragen`].filter(Boolean).join(" · ");
+    const why = document.createElement("p");
+    why.className = "search-result-why";
+    const excerpt = document.createElement("p");
+    excerpt.className = "search-result-excerpt";
+    const cachedPassages = searchPassageCache.get(quiz.id);
+    if (cachedPassages) {
+      setSearchEvidence(why, excerpt, cachedPassages, parts);
+    } else {
+      why.textContent = "Prüfe passenden Abschnitt …";
+      pendingEvidence.push({ quiz, why, excerpt });
+    }
+    heading.append(titleButton, meta);
+    card.append(heading, why, excerpt);
+    resultsBox.append(card);
+  }
+  if (status) status.textContent = `Die besten ${results.length} Treffer`;
+  if (pendingEvidence.length) {
+    searchEvidenceTimer = window.setTimeout(() => {
+      for (const { quiz, why, excerpt } of pendingEvidence) {
+        loadSearchPassages(quiz).then((passages) => {
+          if (renderVersion !== searchRenderVersion || document.querySelector("#quiz-search-input").value !== value) return;
+          setSearchEvidence(why, excerpt, passages, parts);
+        }).catch((error) => {
+          if (renderVersion !== searchRenderVersion || document.querySelector("#quiz-search-input").value !== value) return;
+          why.textContent = "Passender Abschnitt nicht verfügbar";
+          excerpt.textContent = "Das Quiz kann weiterhin über seinen Titel geöffnet werden.";
+          console.warn("Suchergebnistext konnte nicht geladen werden:", error);
+        });
+      }
+    }, 180);
   }
 }
 

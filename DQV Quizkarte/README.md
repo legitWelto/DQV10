@@ -67,6 +67,20 @@ python tools/parse_dqv.py --repair-missing-intros
 
 Der Import erzeugt `data/manifest.json` und eine JSON-Datei pro Quiz unter `data/quizzes/`. Zum Begrenzen der neu importierten Sets kann `--limit 50` verwendet werden; mit `--output pfad/manifest.json` lässt sich ein anderes Manifest-Ziel wählen. Eine Quiz-Datei enthält Titel, Datum, Einleitung, Quellenlinks und gepaarte Fragen und Antworten. Wenn die Seitenstruktur einzelne Fragen nicht automatisch zuordnet, meldet das Skript die URL und die erkannte Anzahl, statt unvollständige Paare stillschweigend zu verbergen.
 
+## Suchindex
+
+`data/search-index.json` ist ein feldgewichteter BM25F-Index mit einem Dokument pro Quiz. Nur `intro` und `question` fließen in die Term-Postings ein; der Index enthält dafür keine Antworttexte. Einleitung und Fragen haben dasselbe Feldgewicht. Unicode wird normalisiert und kleingeschrieben; es gibt kein Stemming.
+
+Die Quiz-Auswahl zeigt während der Eingabe die fünf bestplatzierten Quiz-Sets. Das Ranking aktualisiert sich bei jedem Tastendruck; der letzte Begriff wird als Präfix gesucht. Die Indexdatei enthält nur IDs und Ranking-Daten. Für die Erklärungsausschnitte lädt die Seite nach kurzer Eingabepause die JSON-Dateien der fünf Treffer und liest daraus ausschließlich Einleitung und Fragen. Ein Klick auf den Treffer lädt das Quiz zum Spielen.
+
+GitHub Actions baut den Index nach dem täglichen Import neu und committet ihn zusammen mit Archivänderungen. Er wird außerdem bei manuellen Workflow-Starts und Pushes aktualisiert. Lokal lässt er sich so erzeugen:
+
+```sh
+python tools/build_search_index.py
+```
+
+Die Seite liest die Dokument- und Term-Postings aus und berechnet BM25F. Für jedes Suchwort ist `df` die Zahl der Quiz-Dokumente, in deren Einleitung oder Fragenfeld es vorkommt. Die IDF ist `ln(1 + (N - df + 0.5) / (df + 0.5))`. Die normalisierte Termfrequenz summiert je Feld `fieldWeight × tf / (1 - b + b × fieldLength / averageFieldLength)`; die Gewichtung und `b` stehen im Index. Der BM25-Termbeitrag lautet `IDF × ((k1 + 1) × weightedTf) / (k1 + weightedTf)`.
+
 Das mitgelieferte Archiv enthält 1.131 eingelesene Quiz-Sets (Datenstand: 29.12.2026). Bei einem früheren vollständigen Import waren sieben im Monatsarchiv verlinkte Seiten nicht erreichbar. Historische Beiträge mit weniger als zehn erkannten Frage-Antwort-Paaren bleiben mit ihrer tatsächlichen Zahl enthalten; der Parser meldet solche Abweichungen beim Import.
 
 ## JSON-Format
